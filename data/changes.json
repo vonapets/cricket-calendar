@@ -1,66 +1,79 @@
 [
  {
-  "kind": "added",
-  "id": "1549966",
-  "tour": "acc_pc",
-  "what": "Nepal v Oman",
-  "to": "2026-09-10T01:30:00Z"
+  "kind": "dropped",
+  "id": "1545778",
+  "tour": "t8897",
+  "what": "New South Wales Women v Queensland Women",
+  "from": "2026-10-01T00:00:00Z"
  },
  {
-  "kind": "moved",
-  "id": "1555418",
-  "tour": "t19482",
-  "what": "Kowloon Cricket Club v Hong Kong Cricket Club",
-  "from": "2026-11-29T01:00:00Z",
-  "to": "2026-11-29T02:00:00Z"
+  "kind": "dropped",
+  "id": "1556697",
+  "tour": "t24139",
+  "what": "Vancouver Anchors v White Rock Warriors",
+  "from": "2026-10-03T20:30:00Z"
  },
  {
-  "kind": "added",
-  "id": "1547441",
-  "tour": "t8832",
-  "what": "Police Sports Club v Colts Cricket Club",
-  "to": "2026-09-03T04:15:00Z"
+  "kind": "dropped",
+  "id": "1556880",
+  "tour": "t1556872",
+  "what": "Vancouver Warriors Women v Toronto Sixers Women",
+  "from": "2026-10-04T01:30:00Z"
  },
  {
-  "kind": "added",
-  "id": "1513503",
-  "tour": "t8335",
-  "what": "Leicestershire v Warwickshire",
-  "to": "2026-08-07T13:00:00Z"
+  "kind": "dropped",
+  "id": "1556700",
+  "tour": "t24139",
+  "what": "Mississauga Masters v Toronto Sixers",
+  "from": "2026-10-04T20:30:00Z"
  },
  {
-  "kind": "added",
-  "id": "1513505",
-  "tour": "t8335",
-  "what": "Somerset v Surrey",
-  "to": "2026-08-07T13:00:00Z"
+  "kind": "dropped",
+  "id": "1556702",
+  "tour": "t24139",
+  "what": "Toronto Sixers v Vancouver Anchors",
+  "from": "2026-10-05T03:30:00Z"
  },
  {
-  "kind": "added",
-  "id": "1513512",
-  "tour": "t8335",
-  "what": "Kent v Leicestershire",
-  "to": "2026-08-09T10:00:00Z"
+  "kind": "dropped",
+  "id": "1554979",
+  "tour": "t24796",
+  "what": "Zimbabwe Women v West Indies Women",
+  "from": "2026-10-05T10:00:00Z"
  },
  {
-  "kind": "added",
-  "id": "1513514",
-  "tour": "t8335",
-  "what": "Sussex v Hampshire",
-  "to": "2026-08-09T10:00:00Z"
+  "kind": "dropped",
+  "id": "1554980",
+  "tour": "t24796",
+  "what": "Zimbabwe Women v West Indies Women",
+  "from": "2026-10-07T10:00:00Z"
  },
  {
-  "kind": "added",
-  "id": "1551066",
-  "tour": "t24741",
-  "what": "Serbia Women v Croatia Women",
-  "to": "2026-09-04T08:00:00Z"
+  "kind": "dropped",
+  "id": "1554569",
+  "tour": "t1554555",
+  "what": "Saudi Arabia v Singapore",
+  "from": "2026-10-08T06:00:00Z"
  },
  {
-  "kind": "added",
-  "id": "1551067",
-  "tour": "t24741",
-  "what": "Bulgaria Women v Croatia Women",
-  "to": "2026-09-04T12:00:00Z"
+  "kind": "dropped",
+  "id": "1554570",
+  "tour": "t1554555",
+  "what": "Malaysia v Hong Kong",
+  "from": "2026-10-08T06:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1554572",
+  "tour": "t1554555",
+  "what": "China v Hong Kong",
+  "from": "2026-10-09T06:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1554574",
+  "tour": "t1554555",
+  "what": "Hong Kong v Saudi Arabia",
+  "from": "2026-10-11T01:15:00Z"
  }
 ]
