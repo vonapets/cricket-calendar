@@ -1,93 +1,160 @@
 [
  {
-  "kind": "added",
-  "id": "1554979",
-  "tour": "t24796",
-  "what": "Zimbabwe Women v West Indies Women",
-  "to": "2026-10-05T10:00:00Z"
+  "kind": "moved",
+  "id": "1546542",
+  "tour": "t8050",
+  "what": "Arunachal Pradesh v Nagaland",
+  "from": "2026-10-11T04:00:00Z",
+  "to": "2027-01-24T04:00:00Z"
  },
  {
   "kind": "added",
-  "id": "1554980",
-  "tour": "t24796",
-  "what": "Zimbabwe Women v West Indies Women",
-  "to": "2026-10-07T10:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556697",
-  "tour": "t24139",
-  "what": "Vancouver Anchors v White Rock Warriors",
-  "to": "2026-10-03T20:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556700",
-  "tour": "t24139",
-  "what": "Mississauga Masters v Toronto Sixers",
-  "to": "2026-10-04T20:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556702",
-  "tour": "t24139",
-  "what": "Toronto Sixers v Vancouver Anchors",
-  "to": "2026-10-05T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556880",
-  "tour": "t1556872",
-  "what": "Vancouver Warriors Women v Toronto Sixers Women",
-  "to": "2026-10-04T01:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1554569",
-  "tour": "t1554555",
-  "what": "Saudi Arabia v Singapore",
-  "to": "2026-10-08T06:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1554570",
-  "tour": "t1554555",
-  "what": "Malaysia v Hong Kong",
-  "to": "2026-10-08T06:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1554572",
-  "tour": "t1554555",
-  "what": "China v Hong Kong",
-  "to": "2026-10-09T06:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1554574",
-  "tour": "t1554555",
-  "what": "Hong Kong v Saudi Arabia",
-  "to": "2026-10-11T01:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1545778",
-  "tour": "t8897",
-  "what": "New South Wales Women v Queensland Women",
-  "to": "2026-10-01T00:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1521213",
-  "tour": "hun_w",
-  "what": "Trent Rockets (Women) v Sunrisers Leeds (Women)",
-  "from": "2026-08-02T10:00:00Z"
- },
- {
-  "kind": "dropped",
   "id": "1555261",
   "tour": "t18940",
   "what": "Brazil A Women v Costa Rica Women",
-  "from": "2026-09-27T12:00:00Z"
+  "to": "2026-09-27T12:00:00Z"
+ },
+ {
+  "kind": "moved",
+  "id": "1543984",
+  "tour": "t21284",
+  "what": "Melbourne Renegades Women v Brisbane Heat Women",
+  "from": "2026-12-01T00:00:00Z",
+  "to": "2026-12-01T08:10:00Z"
+ },
+ {
+  "kind": "moved",
+  "id": "1543985",
+  "tour": "t21284",
+  "what": "Perth Scorchers Women v TBA",
+  "from": "2026-12-03T00:00:00Z",
+  "to": "2026-12-03T08:10:00Z"
+ },
+ {
+  "kind": "moved",
+  "id": "1543986",
+  "tour": "t21284",
+  "what": "Sydney Sixers Women v TBA",
+  "from": "2026-12-05T00:00:00Z",
+  "to": "2026-12-05T08:20:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1535516",
+  "tour": "slt20",
+  "what": "Bloomfield Cricket and Athletic Club v Badureliya Sports Club",
+  "from": "2026-08-12T04:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1535515",
+  "tour": "slt20",
+  "what": "Burgher Recreation Club v Police Sports Club",
+  "from": "2026-08-12T04:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1535512",
+  "tour": "slt20",
+  "what": "Colombo Cricket Club v Nugegoda Sports Welfare Club",
+  "from": "2026-08-12T04:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1535513",
+  "tour": "slt20",
+  "what": "Panadura Sports Club v Ace Capital Cricket Club",
+  "from": "2026-08-12T08:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1535514",
+  "tour": "slt20",
+  "what": "Tamil Union Cricket and Athletic Club v Kurunegala Youth Cricket Club",
+  "from": "2026-08-12T08:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1535521",
+  "tour": "slt20",
+  "what": "Ace Capital Cricket Club v Colts Cricket Club",
+  "from": "2026-08-16T04:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1535523",
+  "tour": "slt20",
+  "what": "Kurunegala Youth Cricket Club v Moors Sports Club",
+  "from": "2026-08-16T04:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1535522",
+  "tour": "slt20",
+  "what": "Nondescripts Cricket Club v Badureliya Sports Club",
+  "from": "2026-08-16T08:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1535519",
+  "tour": "slt20",
+  "what": "Panadura Sports Club v Bloomfield Cricket and Athletic Club",
+  "from": "2026-08-16T08:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1535529",
+  "tour": "slt20",
+  "what": "Sinhalese Sports Club v Badureliya Sports Club",
+  "from": "2026-08-20T04:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1535524",
+  "tour": "slt20",
+  "what": "Burgher Recreation Club v Colombo Cricket Club",
+  "from": "2026-08-20T08:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1535535",
+  "tour": "slt20",
+  "what": "Badureliya Sports Club v Ace Capital Cricket Club",
+  "from": "2026-08-24T04:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1535531",
+  "tour": "slt20",
+  "what": "Colombo Cricket Club v Moors Sports Club",
+  "from": "2026-08-24T08:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1535499",
+  "tour": "slt20",
+  "what": "Ace Capital Cricket Club v Bloomfield Cricket and Athletic Club",
+  "from": "2026-08-28T08:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1535506",
+  "tour": "slt20",
+  "what": "Kurunegala Youth Cricket Club v Colombo Cricket Club",
+  "from": "2026-09-05T04:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1535538",
+  "tour": "slt20",
+  "what": "Moors Sports Club v Nondescripts Cricket Club",
+  "from": "2026-09-09T04:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1535541",
+  "tour": "slt20",
+  "what": "Sinhalese Sports Club v Nondescripts Cricket Club",
+  "from": "2026-09-13T13:30:00Z"
  }
 ]
