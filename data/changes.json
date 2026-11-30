@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "kind": "dropped",
+  "id": "1521216",
+  "tour": "hun_w",
+  "what": "Sunrisers Leeds (Women) v London Spirit (Women)",
+  "from": "2026-08-04T14:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1521217",
+  "tour": "hun_w",
+  "what": "Manchester Super Giants (Women) v Welsh Fire (Women)",
+  "from": "2026-08-05T10:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1521224",
+  "tour": "hun_w",
+  "what": "London Spirit (Women) v Birmingham Phoenix (Women)",
+  "from": "2026-08-09T13:30:00Z"
+ }
+]
