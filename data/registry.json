@@ -974,5 +974,13 @@
   "short": "England A Women in India 2026-27",
   "group": "Discovered",
   "color": "#7a8899"
+ },
+ "24892": {
+  "id": "24892",
+  "key": "t24892",
+  "name": "England Lions tour of South Africa 2026/27",
+  "short": "England Lions in South Africa 2026-27",
+  "group": "Discovered",
+  "color": "#7a8899"
  }
 }
