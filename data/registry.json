@@ -998,5 +998,21 @@
   "short": "PM Cup Women's National",
   "group": "Discovered",
   "color": "#7a8899"
+ },
+ "1565435": {
+  "id": "1565435",
+  "key": "t1565435",
+  "name": "Gelephu Men's T20I Series",
+  "short": "Gelephu Men's T20I Series",
+  "group": "Discovered",
+  "color": "#7a8899"
+ },
+ "21320": {
+  "id": "21320",
+  "key": "t21320",
+  "name": "ICC Cricket World Cup Qualifier Play-off",
+  "short": "CWC Qualifier Play-off",
+  "group": "Discovered",
+  "color": "#7a8899"
  }
 }
