@@ -982,5 +982,21 @@
   "short": "England Lions in South Africa 2026-27",
   "group": "Discovered",
   "color": "#7a8899"
+ },
+ "1560145": {
+  "id": "1560145",
+  "key": "t1560145",
+  "name": "Major League 4-day Tournament 2026/27",
+  "short": "Major League 4-day",
+  "group": "Discovered",
+  "color": "#7a8899"
+ },
+ "19990": {
+  "id": "19990",
+  "key": "t19990",
+  "name": "Prime Minister Cup Women's National Cricket Tournament",
+  "short": "PM Cup Women's National",
+  "group": "Discovered",
+  "color": "#7a8899"
  }
 }
