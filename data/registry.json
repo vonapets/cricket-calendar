@@ -1014,5 +1014,13 @@
   "short": "CWC Qualifier Play-off",
   "group": "Discovered",
   "color": "#7a8899"
+ },
+ "24895": {
+  "id": "24895",
+  "key": "t24895",
+  "name": "England Under-19s tour of Pakistan 2026/27",
+  "short": "England Under-19s in Pakistan 2026-27",
+  "group": "Discovered",
+  "color": "#7a8899"
  }
 }
