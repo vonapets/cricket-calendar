@@ -1,86 +1,33 @@
 [
  {
-  "kind": "added",
-  "id": "1549586",
-  "tour": "t24677",
-  "what": "India v Afghanistan",
-  "to": "2026-09-13T14:00:00Z"
+  "kind": "moved",
+  "id": "1561102",
+  "tour": "t21320",
+  "what": "Jersey v United Arab Emirates",
+  "from": "2026-12-05T03:30:00Z",
+  "to": "2026-12-05T03:15:00Z"
+ },
+ {
+  "kind": "moved",
+  "id": "1561103",
+  "tour": "t21320",
+  "what": "Canada v Kuwait",
+  "from": "2026-12-05T03:30:00Z",
+  "to": "2026-12-05T03:15:00Z"
  },
  {
   "kind": "added",
-  "id": "1552776",
-  "tour": "t22547",
-  "what": "Bangladesh v Pakistan",
-  "to": "2026-10-01T00:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1554122",
-  "tour": "t22562",
-  "what": "Kei Women v Northern Cape Women",
-  "to": "2026-10-11T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556692",
-  "tour": "t24139",
-  "what": "Toronto Sixers v White Rock Warriors",
-  "to": "2026-10-02T01:45:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551072",
-  "tour": "t24742",
-  "what": "Belgium Women v Portugal Women",
-  "to": "2026-09-04T07:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551074",
-  "tour": "t24742",
-  "what": "Czech Republic Women v Belgium Women",
-  "to": "2026-09-04T14:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1513583",
-  "tour": "t23080",
-  "what": "The Blaze Women v Durham Women",
-  "to": "2026-08-19T09:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1547895",
-  "tour": "eutpl",
-  "what": "Edinburgh Castle Rockers v Amsterdam Flames",
-  "to": "2026-09-13T09:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1547419",
-  "tour": "t8832",
-  "what": "Colts Cricket Club v Nondescripts Cricket Club",
-  "to": "2026-08-18T04:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1547418",
-  "tour": "t8832",
-  "what": "Sinhalese Sports Club v Badureliya Sports Club",
-  "to": "2026-08-18T04:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1535541",
-  "tour": "slt20",
-  "what": "Sinhalese Sports Club v Nondescripts Cricket Club",
-  "to": "2026-09-13T13:30:00Z"
- },
- {
-  "kind": "dropped",
   "id": "1554570",
   "tour": "t1554555",
   "what": "Malaysia v Hong Kong",
-  "from": "2026-10-08T06:00:00Z"
+  "to": "2026-10-08T06:00:00Z"
+ },
+ {
+  "kind": "moved",
+  "id": "1559697",
+  "tour": "t8838",
+  "what": "Mid West Rhinos v Mashonaland Eagles",
+  "from": "2026-11-22T07:30:00Z",
+  "to": "2026-11-20T07:30:00Z"
  }
 ]
