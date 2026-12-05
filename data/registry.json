@@ -1022,5 +1022,13 @@
   "short": "England Under-19s in Pakistan 2026-27",
   "group": "Discovered",
   "color": "#7a8899"
+ },
+ "23175": {
+  "id": "23175",
+  "key": "t23175",
+  "name": "Indian Street Premier League",
+  "short": "Indian Street Premier League",
+  "group": "Discovered",
+  "color": "#7a8899"
  }
 }
