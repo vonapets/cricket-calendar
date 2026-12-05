@@ -1,225 +1,352 @@
 [
  {
-  "kind": "moved",
-  "id": "1561100",
-  "tour": "t21320",
-  "what": "Nepal v Italy",
-  "from": "2026-12-04T03:30:00Z",
-  "to": "2026-12-04T03:15:00Z"
- },
- {
-  "kind": "moved",
-  "id": "1561101",
-  "tour": "t21320",
-  "what": "Namibia v Uganda",
-  "from": "2026-12-04T03:30:00Z",
-  "to": "2026-12-04T03:15:00Z"
- },
- {
-  "kind": "moved",
-  "id": "1561104",
-  "tour": "t21320",
-  "what": "Nepal v Uganda",
-  "from": "2026-12-06T03:30:00Z",
-  "to": "2026-12-06T03:15:00Z"
- },
- {
-  "kind": "moved",
-  "id": "1561105",
-  "tour": "t21320",
-  "what": "Italy v Namibia",
-  "from": "2026-12-06T03:30:00Z",
-  "to": "2026-12-06T03:15:00Z"
- },
- {
-  "kind": "moved",
-  "id": "1561107",
-  "tour": "t21320",
-  "what": "Canada v United Arab Emirates",
-  "from": "2026-12-07T03:30:00Z",
-  "to": "2026-12-07T03:15:00Z"
- },
- {
-  "kind": "moved",
-  "id": "1561106",
-  "tour": "t21320",
-  "what": "Kuwait v Jersey",
-  "from": "2026-12-07T03:30:00Z",
-  "to": "2026-12-07T03:15:00Z"
- },
- {
-  "kind": "moved",
-  "id": "1561108",
-  "tour": "t21320",
-  "what": "Canada v Italy",
-  "from": "2026-12-09T03:30:00Z",
-  "to": "2026-12-09T03:15:00Z"
- },
- {
-  "kind": "moved",
-  "id": "1561109",
-  "tour": "t21320",
-  "what": "Jersey v Uganda",
-  "from": "2026-12-09T03:30:00Z",
-  "to": "2026-12-09T03:15:00Z"
- },
- {
-  "kind": "moved",
-  "id": "1561111",
-  "tour": "t21320",
-  "what": "Kuwait v Namibia",
-  "from": "2026-12-10T03:30:00Z",
-  "to": "2026-12-10T03:15:00Z"
- },
- {
-  "kind": "moved",
-  "id": "1561110",
-  "tour": "t21320",
-  "what": "Nepal v United Arab Emirates",
-  "from": "2026-12-10T03:30:00Z",
-  "to": "2026-12-10T03:15:00Z"
- },
- {
-  "kind": "moved",
-  "id": "1561113",
-  "tour": "t21320",
-  "what": "Canada v Namibia",
-  "from": "2026-12-12T03:30:00Z",
-  "to": "2026-12-12T03:15:00Z"
- },
- {
-  "kind": "moved",
-  "id": "1561112",
-  "tour": "t21320",
-  "what": "Nepal v Jersey",
-  "from": "2026-12-12T03:30:00Z",
-  "to": "2026-12-12T03:15:00Z"
- },
- {
-  "kind": "moved",
-  "id": "1561115",
-  "tour": "t21320",
-  "what": "Italy v United Arab Emirates",
-  "from": "2026-12-13T03:30:00Z",
-  "to": "2026-12-13T03:15:00Z"
- },
- {
-  "kind": "moved",
-  "id": "1561114",
-  "tour": "t21320",
-  "what": "Kuwait v Uganda",
-  "from": "2026-12-13T03:30:00Z",
-  "to": "2026-12-13T03:15:00Z"
- },
- {
-  "kind": "moved",
-  "id": "1561117",
-  "tour": "t21320",
-  "what": "Jersey v Namibia",
-  "from": "2026-12-14T03:30:00Z",
-  "to": "2026-12-14T03:15:00Z"
- },
- {
-  "kind": "moved",
-  "id": "1561116",
-  "tour": "t21320",
-  "what": "Nepal v Canada",
-  "from": "2026-12-14T03:30:00Z",
-  "to": "2026-12-14T03:15:00Z"
- },
- {
-  "kind": "moved",
-  "id": "1561118",
-  "tour": "t21320",
-  "what": "Italy v Uganda",
-  "from": "2026-12-15T03:30:00Z",
-  "to": "2026-12-15T03:15:00Z"
- },
- {
-  "kind": "moved",
-  "id": "1561119",
-  "tour": "t21320",
-  "what": "Kuwait v United Arab Emirates",
-  "from": "2026-12-15T03:30:00Z",
-  "to": "2026-12-15T03:15:00Z"
- },
- {
-  "kind": "moved",
-  "id": "1561121",
-  "tour": "t21320",
-  "what": "Canada v Jersey",
-  "from": "2026-12-17T03:30:00Z",
-  "to": "2026-12-17T03:15:00Z"
- },
- {
-  "kind": "moved",
-  "id": "1561120",
-  "tour": "t21320",
-  "what": "Italy v Kuwait",
-  "from": "2026-12-17T03:30:00Z",
-  "to": "2026-12-17T03:15:00Z"
- },
- {
-  "kind": "moved",
-  "id": "1561122",
-  "tour": "t21320",
-  "what": "Nepal v Namibia",
-  "from": "2026-12-18T03:30:00Z",
-  "to": "2026-12-18T03:15:00Z"
- },
- {
-  "kind": "moved",
-  "id": "1561123",
-  "tour": "t21320",
-  "what": "Uganda v United Arab Emirates",
-  "from": "2026-12-18T03:30:00Z",
-  "to": "2026-12-18T03:15:00Z"
- },
- {
-  "kind": "moved",
-  "id": "1561125",
-  "tour": "t21320",
-  "what": "Italy v Jersey",
-  "from": "2026-12-20T03:30:00Z",
-  "to": "2026-12-20T03:15:00Z"
- },
- {
-  "kind": "moved",
-  "id": "1561124",
-  "tour": "t21320",
-  "what": "Namibia v United Arab Emirates",
-  "from": "2026-12-20T03:30:00Z",
-  "to": "2026-12-20T03:15:00Z"
- },
- {
-  "kind": "moved",
-  "id": "1561127",
-  "tour": "t21320",
-  "what": "Canada v Uganda",
-  "from": "2026-12-21T03:30:00Z",
-  "to": "2026-12-21T03:15:00Z"
- },
- {
-  "kind": "moved",
-  "id": "1561126",
-  "tour": "t21320",
-  "what": "Nepal v Kuwait",
-  "from": "2026-12-21T03:30:00Z",
-  "to": "2026-12-21T03:15:00Z"
- },
- {
-  "kind": "moved",
-  "id": "1561238",
-  "tour": "t1561006",
-  "what": "Peshawar Region Whites v Abbottabad Region",
-  "from": "2026-12-03T05:00:00Z",
-  "to": "2026-12-13T05:00:00Z"
- },
- {
-  "kind": "dropped",
+  "kind": "added",
   "id": "1535519",
   "tour": "slt20",
   "what": "Panadura Sports Club v Bloomfield Cricket and Athletic Club",
-  "from": "2026-08-16T08:30:00Z"
+  "to": "2026-08-16T08:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564768",
+  "tour": "t23175",
+  "what": "Chennai Singams v Tiigers Of Kolkata",
+  "to": "2026-12-06T14:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564769",
+  "tour": "t23175",
+  "what": "Ahmedabad Lions v Majhi Mumbai",
+  "to": "2026-12-07T14:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564770",
+  "tour": "t23175",
+  "what": "Bengaluru Strikers v Srinagar Ke Veer",
+  "to": "2026-12-08T12:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564771",
+  "tour": "t23175",
+  "what": "Delhi Superheros v Falcon Risers Hyderabad",
+  "to": "2026-12-08T14:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564772",
+  "tour": "t23175",
+  "what": "Ahmedabad Lions v Tiigers Of Kolkata",
+  "to": "2026-12-09T12:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564773",
+  "tour": "t23175",
+  "what": "Chennai Singams v Majhi Mumbai",
+  "to": "2026-12-09T14:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564774",
+  "tour": "t23175",
+  "what": "Falcon Risers Hyderabad v Srinagar Ke Veer",
+  "to": "2026-12-10T12:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564775",
+  "tour": "t23175",
+  "what": "Bengaluru Strikers v Delhi Superheros",
+  "to": "2026-12-10T14:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564776",
+  "tour": "t23175",
+  "what": "Ahmedabad Lions v Chennai Singams",
+  "to": "2026-12-11T12:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564777",
+  "tour": "t23175",
+  "what": "Majhi Mumbai v Tiigers Of Kolkata",
+  "to": "2026-12-11T14:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564778",
+  "tour": "t23175",
+  "what": "Delhi Superheros v Srinagar Ke Veer",
+  "to": "2026-12-12T12:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564779",
+  "tour": "t23175",
+  "what": "Bengaluru Strikers v Falcon Risers Hyderabad",
+  "to": "2026-12-12T14:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564780",
+  "tour": "t23175",
+  "what": "Srinagar Ke Veer v Tiigers Of Kolkata",
+  "to": "2026-12-13T12:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564781",
+  "tour": "t23175",
+  "what": "Bengaluru Strikers v Chennai Singams",
+  "to": "2026-12-13T14:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564782",
+  "tour": "t23175",
+  "what": "Delhi Superheros v Majhi Mumbai",
+  "to": "2026-12-14T14:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564783",
+  "tour": "t23175",
+  "what": "Ahmedabad Lions v Falcon Risers Hyderabad",
+  "to": "2026-12-15T14:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564784",
+  "tour": "t23175",
+  "what": "Delhi Superheros v Tiigers Of Kolkata",
+  "to": "2026-12-16T12:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564785",
+  "tour": "t23175",
+  "what": "Chennai Singams v Falcon Risers Hyderabad",
+  "to": "2026-12-16T14:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564786",
+  "tour": "t23175",
+  "what": "Majhi Mumbai v Srinagar Ke Veer",
+  "to": "2026-12-17T12:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564787",
+  "tour": "t23175",
+  "what": "Ahmedabad Lions v Bengaluru Strikers",
+  "to": "2026-12-17T14:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564788",
+  "tour": "t23175",
+  "what": "Falcon Risers Hyderabad v Tiigers Of Kolkata",
+  "to": "2026-12-18T12:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564789",
+  "tour": "t23175",
+  "what": "Chennai Singams v Delhi Superheros",
+  "to": "2026-12-18T14:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564790",
+  "tour": "t23175",
+  "what": "Ahmedabad Lions v Srinagar Ke Veer",
+  "to": "2026-12-19T12:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564791",
+  "tour": "t23175",
+  "what": "Falcon Risers Hyderabad v Majhi Mumbai",
+  "to": "2026-12-19T14:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564792",
+  "tour": "t23175",
+  "what": "Bengaluru Strikers v Tiigers Of Kolkata",
+  "to": "2026-12-20T12:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564793",
+  "tour": "t23175",
+  "what": "Chennai Singams v Srinagar Ke Veer",
+  "to": "2026-12-20T14:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564794",
+  "tour": "t23175",
+  "what": "Ahmedabad Lions v Delhi Superheros",
+  "to": "2026-12-21T12:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564795",
+  "tour": "t23175",
+  "what": "Falcon Risers Hyderabad v Majhi Mumbai",
+  "to": "2026-12-21T14:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564796",
+  "tour": "t23175",
+  "what": "Bengaluru Strikers v Majhi Mumbai",
+  "to": "2026-12-22T12:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564797",
+  "tour": "t23175",
+  "what": "Delhi Superheros v Tiigers Of Kolkata",
+  "to": "2026-12-22T14:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564798",
+  "tour": "t23175",
+  "what": "Ahmedabad Lions v Chennai Singams",
+  "to": "2026-12-23T12:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564799",
+  "tour": "t23175",
+  "what": "Delhi Superheros v Srinagar Ke Veer",
+  "to": "2026-12-23T14:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564800",
+  "tour": "t23175",
+  "what": "Chennai Singams v Majhi Mumbai",
+  "to": "2026-12-24T12:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564801",
+  "tour": "t23175",
+  "what": "Bengaluru Strikers v Tiigers Of Kolkata",
+  "to": "2026-12-24T14:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564802",
+  "tour": "t23175",
+  "what": "Ahmedabad Lions v Falcon Risers Hyderabad",
+  "to": "2026-12-26T12:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564803",
+  "tour": "t23175",
+  "what": "Bengaluru Strikers v Srinagar Ke Veer",
+  "to": "2026-12-26T14:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564804",
+  "tour": "t23175",
+  "what": "Ahmedabad Lions v Majhi Mumbai",
+  "to": "2026-12-27T12:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564805",
+  "tour": "t23175",
+  "what": "Bengaluru Strikers v Delhi Superheros",
+  "to": "2026-12-27T14:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564806",
+  "tour": "t23175",
+  "what": "Chennai Singams v Falcon Risers Hyderabad",
+  "to": "2026-12-28T12:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564807",
+  "tour": "t23175",
+  "what": "Srinagar Ke Veer v Tiigers Of Kolkata",
+  "to": "2026-12-28T14:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564808",
+  "tour": "t23175",
+  "what": "TBA v TBA",
+  "to": "2026-12-29T13:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564809",
+  "tour": "t23175",
+  "what": "TBA v TBA",
+  "to": "2026-12-30T13:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564810",
+  "tour": "t23175",
+  "what": "TBA v TBA",
+  "to": "2027-01-02T13:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564811",
+  "tour": "t23175",
+  "what": "TBA v TBA",
+  "to": "2027-01-03T13:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1558432",
+  "tour": "t1558428",
+  "what": "Pakistan Under-19s v United Arab Emirates Under-19s",
+  "from": "2026-11-06T05:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1558437",
+  "tour": "t1558428",
+  "what": "India Under-19s v Pakistan Under-19s",
+  "from": "2026-11-08T05:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1558441",
+  "tour": "t1558428",
+  "what": "Nepal Under-19s v Pakistan Under-19s",
+  "from": "2026-11-10T05:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1558442",
+  "tour": "t24831",
+  "what": "Bangladesh Under-19s v Pakistan Under-19s",
+  "from": "2026-11-12T05:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1558444",
+  "tour": "t1558428",
+  "what": "India Under-19s v Pakistan Under-19s",
+  "from": "2026-11-14T05:00:00Z"
  }
 ]
