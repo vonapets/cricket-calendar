@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T21:57:30Z",
+ "generated_at": "2026-12-06T04:22:39Z",
  "source": "ESPN public cricket feed (site.api.espn.com)",
  "window_start": "2026-08-01",
  "window_end": "2027-12-31",
@@ -1804,7 +1804,7 @@
    "color": "#7a8899",
    "start": "2026-11-05",
    "end": "2026-11-10",
-   "matches": 4,
+   "matches": 6,
    "india": false,
    "world": true,
    "formats": [
@@ -26193,6 +26193,28 @@
    "india": false
   },
   {
+   "id": "1558432",
+   "tour": "t1558428",
+   "utc": "2026-11-06T05:00:00Z",
+   "ts": 1793941200,
+   "status": "Final",
+   "status_long": "Final",
+   "round": "3rd Match, Group A",
+   "home": "Pakistan Under-19s",
+   "away": "United Arab Emirates Under-19s",
+   "home_score": "225/1 (37.3/50 ov, target 225)",
+   "away_score": "224",
+   "venue": "Al Amerat Cricket Ground Oman Cricket (Ministry Turf 2)",
+   "city": "Al Amarat",
+   "country": "Oman",
+   "format": "ODI",
+   "note": "Final",
+   "tbd": false,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
    "id": "1558433",
    "tour": "t1558428",
    "utc": "2026-11-06T05:00:00Z",
@@ -27767,6 +27789,28 @@
    "home_score": "309/7",
    "away_score": "239 (50 ov, target 310)",
    "venue": "Al Amerat Cricket Ground Oman Cricket (Ministry Turf 2)",
+   "city": "Al Amarat",
+   "country": "Oman",
+   "format": "ODI",
+   "note": "Final",
+   "tbd": false,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
+   "id": "1558441",
+   "tour": "t1558428",
+   "utc": "2026-11-10T05:00:00Z",
+   "ts": 1794286800,
+   "status": "Final",
+   "status_long": "Final",
+   "round": "12th Match, Group A",
+   "home": "Nepal Under-19s",
+   "away": "Pakistan Under-19s",
+   "home_score": "174 (43.4/50 ov, target 276)",
+   "away_score": "275/7",
+   "venue": "Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1)",
    "city": "Al Amarat",
    "country": "Oman",
    "format": "ODI",
@@ -37461,18 +37505,18 @@
    "tour": "t8043",
    "utc": "2026-12-02T23:30:00Z",
    "ts": 1796254200,
-   "status": "Live",
-   "status_long": "Live",
+   "status": "Final",
+   "status_long": "Final",
    "round": "16th Match",
    "home": "New South Wales",
    "away": "Western Australia",
-   "home_score": "405 & 64/4 (16 ov)",
-   "away_score": "451",
+   "home_score": "405 & 136",
+   "away_score": "451 & 91/1 (22.5 ov, target 91)",
    "venue": "Sydney Cricket Ground",
    "city": "Sydney",
    "country": "Australia",
    "format": "Test",
-   "note": "Live",
+   "note": "Final",
    "tbd": false,
    "disrupted": false,
    "finished": false,
@@ -37511,7 +37555,7 @@
    "home": "South Australia",
    "away": "Tasmania",
    "home_score": "281 & 256",
-   "away_score": "221 & 0/1 (1 ov, target 317)",
+   "away_score": "221 & 144/6 (46.3 ov, target 317)",
    "venue": "Adelaide Oval",
    "city": "Adelaide",
    "country": "Australia",
@@ -38583,18 +38627,18 @@
    "tour": "t1564156",
    "utc": "2026-12-06T03:15:00Z",
    "ts": 1796526900,
-   "status": "Schedu",
-   "status_long": "Scheduled",
+   "status": "Live",
+   "status_long": "Live",
    "round": "16th Match",
    "home": "Gandaki Province Under-19s",
    "away": "Lumbini Province Under-19s",
-   "home_score": "",
+   "home_score": "38/2 (8.5/50 ov)",
    "away_score": "",
    "venue": "Fapla International Cricket Ground, Dhangadi",
    "city": "Dhangadi",
    "country": "Nepal",
    "format": "ODI",
-   "note": "Scheduled",
+   "note": "Live",
    "tbd": false,
    "disrupted": false,
    "finished": false,
@@ -38605,62 +38649,18 @@
    "tour": "t1564156",
    "utc": "2026-12-06T03:15:00Z",
    "ts": 1796526900,
-   "status": "Schedu",
-   "status_long": "Scheduled",
+   "status": "Live",
+   "status_long": "Live",
    "round": "17th Match",
    "home": "Karnali Province Under-19s",
    "away": "Koshi Province Under-19s",
-   "home_score": "",
+   "home_score": "22/1 (9.4/50 ov)",
    "away_score": "",
    "venue": "Mahendranagar Cricket Ground, Mahendranagar",
    "city": "Mahendranagar",
    "country": "Nepal",
    "format": "ODI",
-   "note": "Scheduled",
-   "tbd": false,
-   "disrupted": false,
-   "finished": false,
-   "india": false
-  },
-  {
-   "id": "1565339",
-   "tour": "t19990",
-   "utc": "2026-12-06T03:15:00Z",
-   "ts": 1796526900,
-   "status": "Schedu",
-   "status_long": "Scheduled",
-   "round": "10th Match",
-   "home": "Gandaki Province Women",
-   "away": "Koshi Province Women",
-   "home_score": "",
-   "away_score": "",
-   "venue": "Pokhara Rangasala, Pokhara",
-   "city": "Pokhara",
-   "country": "Nepal",
-   "format": "T20",
-   "note": "Scheduled",
-   "tbd": false,
-   "disrupted": false,
-   "finished": false,
-   "india": false
-  },
-  {
-   "id": "1565340",
-   "tour": "t19990",
-   "utc": "2026-12-06T03:15:00Z",
-   "ts": 1796526900,
-   "status": "Schedu",
-   "status_long": "Scheduled",
-   "round": "11th Match",
-   "home": "Lumbini Province Women",
-   "away": "Madhesh Province Women",
-   "home_score": "",
-   "away_score": "",
-   "venue": "Nawa Jagaran Cricket Rangshala, Nawalpur",
-   "city": "Nawalpur",
-   "country": "Nepal",
-   "format": "T20",
-   "note": "Scheduled",
+   "note": "Live",
    "tbd": false,
    "disrupted": false,
    "finished": false,
@@ -38671,18 +38671,18 @@
    "tour": "t21320",
    "utc": "2026-12-06T03:15:00Z",
    "ts": 1796526900,
-   "status": "Schedu",
-   "status_long": "Scheduled",
+   "status": "Live",
+   "status_long": "Live",
    "round": "5th Match",
    "home": "Nepal",
    "away": "Uganda",
-   "home_score": "",
+   "home_score": "56/2 (10.1/50 ov)",
    "away_score": "",
    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
    "city": "Kirtipur",
    "country": "Nepal",
    "format": "ODI",
-   "note": "Scheduled",
+   "note": "Live",
    "tbd": false,
    "disrupted": false,
    "finished": false,
@@ -38693,8 +38693,8 @@
    "tour": "t21320",
    "utc": "2026-12-06T03:15:00Z",
    "ts": 1796526900,
-   "status": "Schedu",
-   "status_long": "Scheduled",
+   "status": "Live",
+   "status_long": "Live",
    "round": "6th Match",
    "home": "Italy",
    "away": "Namibia",
@@ -38704,7 +38704,51 @@
    "city": "Kathmandu",
    "country": "Nepal",
    "format": "ODI",
-   "note": "Scheduled",
+   "note": "Live",
+   "tbd": false,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
+   "id": "1565339",
+   "tour": "t19990",
+   "utc": "2026-12-06T03:30:00Z",
+   "ts": 1796527800,
+   "status": "Live",
+   "status_long": "Live",
+   "round": "10th Match",
+   "home": "Gandaki Province Women",
+   "away": "Koshi Province Women",
+   "home_score": "35/3 (9.2/20 ov)",
+   "away_score": "",
+   "venue": "Pokhara Rangasala, Pokhara",
+   "city": "Pokhara",
+   "country": "Nepal",
+   "format": "T20",
+   "note": "Live",
+   "tbd": false,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
+   "id": "1565340",
+   "tour": "t19990",
+   "utc": "2026-12-06T03:45:00Z",
+   "ts": 1796528700,
+   "status": "Live",
+   "status_long": "Live",
+   "round": "11th Match",
+   "home": "Lumbini Province Women",
+   "away": "Madhesh Province Women",
+   "home_score": "",
+   "away_score": "38/0 (5/20 ov)",
+   "venue": "Nawa Jagaran Cricket Rangshala, Nawalpur",
+   "city": "Nawalpur",
+   "country": "Nepal",
+   "format": "T20",
+   "note": "Live",
    "tbd": false,
    "disrupted": false,
    "finished": false,
@@ -38799,10 +38843,32 @@
    "india": false
   },
   {
+   "id": "1554116",
+   "tour": "t1554058",
+   "utc": "2026-12-06T07:30:00Z",
+   "ts": 1796542200,
+   "status": "Schedu",
+   "status_long": "Scheduled",
+   "round": "28th Match",
+   "home": "Dolphins Women",
+   "away": "Western Province Women",
+   "home_score": "",
+   "away_score": "",
+   "venue": "Kingsmead, Durban",
+   "city": "Durban",
+   "country": "South Africa",
+   "format": "ODI",
+   "note": "Scheduled",
+   "tbd": false,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
    "id": "1565341",
    "tour": "t19990",
-   "utc": "2026-12-06T07:15:00Z",
-   "ts": 1796541300,
+   "utc": "2026-12-06T07:30:00Z",
+   "ts": 1796542200,
    "status": "Schedu",
    "status_long": "Scheduled",
    "round": "12th Match",
@@ -38823,8 +38889,8 @@
   {
    "id": "1565342",
    "tour": "t19990",
-   "utc": "2026-12-06T07:15:00Z",
-   "ts": 1796541300,
+   "utc": "2026-12-06T07:30:00Z",
+   "ts": 1796542200,
    "status": "Schedu",
    "status_long": "Scheduled",
    "round": "13th Match",
@@ -38836,28 +38902,6 @@
    "city": "Nawalpur",
    "country": "Nepal",
    "format": "T20",
-   "note": "Scheduled",
-   "tbd": false,
-   "disrupted": false,
-   "finished": false,
-   "india": false
-  },
-  {
-   "id": "1554116",
-   "tour": "t1554058",
-   "utc": "2026-12-06T07:30:00Z",
-   "ts": 1796542200,
-   "status": "Schedu",
-   "status_long": "Scheduled",
-   "round": "28th Match",
-   "home": "Dolphins Women",
-   "away": "Western Province Women",
-   "home_score": "",
-   "away_score": "",
-   "venue": "Kingsmead, Durban",
-   "city": "Durban",
-   "country": "South Africa",
-   "format": "ODI",
    "note": "Scheduled",
    "tbd": false,
    "disrupted": false,
@@ -54884,358 +54928,54 @@
  "changes": [
   {
    "kind": "added",
-   "id": "1535519",
-   "tour": "slt20",
-   "what": "Panadura Sports Club v Bloomfield Cricket and Athletic Club",
-   "to": "2026-08-16T08:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564768",
-   "tour": "t23175",
-   "what": "Chennai Singams v Tiigers Of Kolkata",
-   "to": "2026-12-06T14:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564769",
-   "tour": "t23175",
-   "what": "Ahmedabad Lions v Majhi Mumbai",
-   "to": "2026-12-07T14:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564770",
-   "tour": "t23175",
-   "what": "Bengaluru Strikers v Srinagar Ke Veer",
-   "to": "2026-12-08T12:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564771",
-   "tour": "t23175",
-   "what": "Delhi Superheros v Falcon Risers Hyderabad",
-   "to": "2026-12-08T14:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564772",
-   "tour": "t23175",
-   "what": "Ahmedabad Lions v Tiigers Of Kolkata",
-   "to": "2026-12-09T12:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564773",
-   "tour": "t23175",
-   "what": "Chennai Singams v Majhi Mumbai",
-   "to": "2026-12-09T14:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564774",
-   "tour": "t23175",
-   "what": "Falcon Risers Hyderabad v Srinagar Ke Veer",
-   "to": "2026-12-10T12:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564775",
-   "tour": "t23175",
-   "what": "Bengaluru Strikers v Delhi Superheros",
-   "to": "2026-12-10T14:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564776",
-   "tour": "t23175",
-   "what": "Ahmedabad Lions v Chennai Singams",
-   "to": "2026-12-11T12:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564777",
-   "tour": "t23175",
-   "what": "Majhi Mumbai v Tiigers Of Kolkata",
-   "to": "2026-12-11T14:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564778",
-   "tour": "t23175",
-   "what": "Delhi Superheros v Srinagar Ke Veer",
-   "to": "2026-12-12T12:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564779",
-   "tour": "t23175",
-   "what": "Bengaluru Strikers v Falcon Risers Hyderabad",
-   "to": "2026-12-12T14:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564780",
-   "tour": "t23175",
-   "what": "Srinagar Ke Veer v Tiigers Of Kolkata",
-   "to": "2026-12-13T12:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564781",
-   "tour": "t23175",
-   "what": "Bengaluru Strikers v Chennai Singams",
-   "to": "2026-12-13T14:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564782",
-   "tour": "t23175",
-   "what": "Delhi Superheros v Majhi Mumbai",
-   "to": "2026-12-14T14:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564783",
-   "tour": "t23175",
-   "what": "Ahmedabad Lions v Falcon Risers Hyderabad",
-   "to": "2026-12-15T14:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564784",
-   "tour": "t23175",
-   "what": "Delhi Superheros v Tiigers Of Kolkata",
-   "to": "2026-12-16T12:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564785",
-   "tour": "t23175",
-   "what": "Chennai Singams v Falcon Risers Hyderabad",
-   "to": "2026-12-16T14:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564786",
-   "tour": "t23175",
-   "what": "Majhi Mumbai v Srinagar Ke Veer",
-   "to": "2026-12-17T12:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564787",
-   "tour": "t23175",
-   "what": "Ahmedabad Lions v Bengaluru Strikers",
-   "to": "2026-12-17T14:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564788",
-   "tour": "t23175",
-   "what": "Falcon Risers Hyderabad v Tiigers Of Kolkata",
-   "to": "2026-12-18T12:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564789",
-   "tour": "t23175",
-   "what": "Chennai Singams v Delhi Superheros",
-   "to": "2026-12-18T14:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564790",
-   "tour": "t23175",
-   "what": "Ahmedabad Lions v Srinagar Ke Veer",
-   "to": "2026-12-19T12:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564791",
-   "tour": "t23175",
-   "what": "Falcon Risers Hyderabad v Majhi Mumbai",
-   "to": "2026-12-19T14:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564792",
-   "tour": "t23175",
-   "what": "Bengaluru Strikers v Tiigers Of Kolkata",
-   "to": "2026-12-20T12:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564793",
-   "tour": "t23175",
-   "what": "Chennai Singams v Srinagar Ke Veer",
-   "to": "2026-12-20T14:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564794",
-   "tour": "t23175",
-   "what": "Ahmedabad Lions v Delhi Superheros",
-   "to": "2026-12-21T12:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564795",
-   "tour": "t23175",
-   "what": "Falcon Risers Hyderabad v Majhi Mumbai",
-   "to": "2026-12-21T14:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564796",
-   "tour": "t23175",
-   "what": "Bengaluru Strikers v Majhi Mumbai",
-   "to": "2026-12-22T12:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564797",
-   "tour": "t23175",
-   "what": "Delhi Superheros v Tiigers Of Kolkata",
-   "to": "2026-12-22T14:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564798",
-   "tour": "t23175",
-   "what": "Ahmedabad Lions v Chennai Singams",
-   "to": "2026-12-23T12:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564799",
-   "tour": "t23175",
-   "what": "Delhi Superheros v Srinagar Ke Veer",
-   "to": "2026-12-23T14:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564800",
-   "tour": "t23175",
-   "what": "Chennai Singams v Majhi Mumbai",
-   "to": "2026-12-24T12:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564801",
-   "tour": "t23175",
-   "what": "Bengaluru Strikers v Tiigers Of Kolkata",
-   "to": "2026-12-24T14:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564802",
-   "tour": "t23175",
-   "what": "Ahmedabad Lions v Falcon Risers Hyderabad",
-   "to": "2026-12-26T12:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564803",
-   "tour": "t23175",
-   "what": "Bengaluru Strikers v Srinagar Ke Veer",
-   "to": "2026-12-26T14:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564804",
-   "tour": "t23175",
-   "what": "Ahmedabad Lions v Majhi Mumbai",
-   "to": "2026-12-27T12:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564805",
-   "tour": "t23175",
-   "what": "Bengaluru Strikers v Delhi Superheros",
-   "to": "2026-12-27T14:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564806",
-   "tour": "t23175",
-   "what": "Chennai Singams v Falcon Risers Hyderabad",
-   "to": "2026-12-28T12:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564807",
-   "tour": "t23175",
-   "what": "Srinagar Ke Veer v Tiigers Of Kolkata",
-   "to": "2026-12-28T14:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564808",
-   "tour": "t23175",
-   "what": "TBA v TBA",
-   "to": "2026-12-29T13:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564809",
-   "tour": "t23175",
-   "what": "TBA v TBA",
-   "to": "2026-12-30T13:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564810",
-   "tour": "t23175",
-   "what": "TBA v TBA",
-   "to": "2027-01-02T13:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1564811",
-   "tour": "t23175",
-   "what": "TBA v TBA",
-   "to": "2027-01-03T13:30:00Z"
-  },
-  {
-   "kind": "dropped",
    "id": "1558432",
    "tour": "t1558428",
    "what": "Pakistan Under-19s v United Arab Emirates Under-19s",
-   "from": "2026-11-06T05:00:00Z"
+   "to": "2026-11-06T05:00:00Z"
   },
   {
-   "kind": "dropped",
-   "id": "1558437",
-   "tour": "t1558428",
-   "what": "India Under-19s v Pakistan Under-19s",
-   "from": "2026-11-08T05:00:00Z"
-  },
-  {
-   "kind": "dropped",
+   "kind": "added",
    "id": "1558441",
    "tour": "t1558428",
    "what": "Nepal Under-19s v Pakistan Under-19s",
-   "from": "2026-11-10T05:00:00Z"
+   "to": "2026-11-10T05:00:00Z"
   },
   {
-   "kind": "dropped",
-   "id": "1558442",
-   "tour": "t24831",
-   "what": "Bangladesh Under-19s v Pakistan Under-19s",
-   "from": "2026-11-12T05:00:00Z"
+   "kind": "moved",
+   "id": "1565339",
+   "tour": "t19990",
+   "what": "Gandaki Province Women v Koshi Province Women",
+   "from": "2026-12-06T03:15:00Z",
+   "to": "2026-12-06T03:30:00Z"
   },
   {
-   "kind": "dropped",
-   "id": "1558444",
-   "tour": "t1558428",
-   "what": "India Under-19s v Pakistan Under-19s",
-   "from": "2026-11-14T05:00:00Z"
+   "kind": "moved",
+   "id": "1565340",
+   "tour": "t19990",
+   "what": "Lumbini Province Women v Madhesh Province Women",
+   "from": "2026-12-06T03:15:00Z",
+   "to": "2026-12-06T03:45:00Z"
+  },
+  {
+   "kind": "moved",
+   "id": "1565341",
+   "tour": "t19990",
+   "what": "Armed Police Force Women v Tribhuwan Army Club Women",
+   "from": "2026-12-06T07:15:00Z",
+   "to": "2026-12-06T07:30:00Z"
+  },
+  {
+   "kind": "moved",
+   "id": "1565342",
+   "tour": "t19990",
+   "what": "Bagmati Province Women v Sudur Paschim Province Women",
+   "from": "2026-12-06T07:15:00Z",
+   "to": "2026-12-06T07:30:00Z"
   }
  ],
  "counts": {
   "tournaments": 131,
-  "fixtures": 2380,
+  "fixtures": 2382,
   "india": 60,
   "major": 42,
   "projected": 5,
@@ -55367,7 +55107,7 @@
   {
    "id": "20978",
    "name": "SLC Major League Tournament",
-   "matches": 42,
+   "matches": 43,
    "last_seen": "2026-01-02 to 2026-03-28"
   }
  ],
