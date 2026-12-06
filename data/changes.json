@@ -1,48 +1,101 @@
 [
  {
   "kind": "added",
-  "id": "1558432",
-  "tour": "t1558428",
-  "what": "Pakistan Under-19s v United Arab Emirates Under-19s",
-  "to": "2026-11-06T05:00:00Z"
+  "id": "1558442",
+  "tour": "t24831",
+  "what": "Bangladesh Under-19s v Pakistan Under-19s",
+  "to": "2026-11-12T05:00:00Z"
  },
  {
   "kind": "added",
-  "id": "1558441",
+  "id": "1558437",
   "tour": "t1558428",
-  "what": "Nepal Under-19s v Pakistan Under-19s",
-  "to": "2026-11-10T05:00:00Z"
+  "what": "India Under-19s v Pakistan Under-19s",
+  "to": "2026-11-08T05:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1558444",
+  "tour": "t1558428",
+  "what": "India Under-19s v Pakistan Under-19s",
+  "to": "2026-11-14T05:00:00Z"
  },
  {
   "kind": "moved",
-  "id": "1565339",
-  "tour": "t19990",
-  "what": "Gandaki Province Women v Koshi Province Women",
-  "from": "2026-12-06T03:15:00Z",
-  "to": "2026-12-06T03:30:00Z"
+  "id": "1559697",
+  "tour": "t8838",
+  "what": "Mid West Rhinos v Mashonaland Eagles",
+  "from": "2026-11-20T07:30:00Z",
+  "to": "2026-11-22T07:30:00Z"
  },
  {
-  "kind": "moved",
-  "id": "1565340",
-  "tour": "t19990",
-  "what": "Lumbini Province Women v Madhesh Province Women",
-  "from": "2026-12-06T03:15:00Z",
-  "to": "2026-12-06T03:45:00Z"
+  "kind": "dropped",
+  "id": "1534399",
+  "tour": "t8859",
+  "what": "Derbyshire 2nd XI v Northamptonshire 2nd XI",
+  "from": "2026-08-17T10:00:00Z"
  },
  {
-  "kind": "moved",
-  "id": "1565341",
-  "tour": "t19990",
-  "what": "Armed Police Force Women v Tribhuwan Army Club Women",
-  "from": "2026-12-06T07:15:00Z",
-  "to": "2026-12-06T07:30:00Z"
+  "kind": "dropped",
+  "id": "1534402",
+  "tour": "t8859",
+  "what": "Warwickshire 2nd XI v Lancashire 2nd XI",
+  "from": "2026-08-17T10:00:00Z"
  },
  {
-  "kind": "moved",
-  "id": "1565342",
-  "tour": "t19990",
-  "what": "Bagmati Province Women v Sudur Paschim Province Women",
-  "from": "2026-12-06T07:15:00Z",
-  "to": "2026-12-06T07:30:00Z"
+  "kind": "dropped",
+  "id": "1534401",
+  "tour": "t8859",
+  "what": "Middlesex 2nd XI v Sussex 2nd XI",
+  "from": "2026-08-18T10:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1549968",
+  "tour": "acc_pc",
+  "what": "Hong Kong v Oman",
+  "from": "2026-09-12T01:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1554411",
+  "tour": "t19439",
+  "what": "United States of America v Namibia",
+  "from": "2026-10-07T15:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1554416",
+  "tour": "t19439",
+  "what": "Canada v Nepal",
+  "from": "2026-10-11T06:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1554413",
+  "tour": "t19439",
+  "what": "United States of America v United Arab Emirates",
+  "from": "2026-10-11T15:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1554420",
+  "tour": "t19439",
+  "what": "Oman v Nepal",
+  "from": "2026-10-19T06:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565071",
+  "tour": "t8335",
+  "what": "Warwickshire v Worcestershire",
+  "from": "2027-08-08T10:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565094",
+  "tour": "t8335",
+  "what": "Worcestershire v Glamorgan",
+  "from": "2027-08-15T10:00:00Z"
  }
 ]
