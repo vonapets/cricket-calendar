@@ -1030,5 +1030,13 @@
   "short": "Indian Street Premier League",
   "group": "Discovered",
   "color": "#7a8899"
+ },
+ "24904": {
+  "id": "24904",
+  "key": "t24904",
+  "name": "Pakistan Women tour of West Indies 2026/27",
+  "short": "Pakistan Women in West Indies 2026-27",
+  "group": "Discovered",
+  "color": "#7a8899"
  }
 }

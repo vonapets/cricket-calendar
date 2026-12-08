@@ -1,93 +1,51 @@
 [
  {
   "kind": "added",
-  "id": "1554135",
-  "tour": "t22562",
-  "what": "KwaZulu-Natal Inland Women v Limpopo Women",
-  "to": "2027-02-21T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1553790",
-  "tour": "t8836",
-  "what": "Khan Research Laboratories v Hyderabad Kingsmen Academy",
-  "to": "2026-09-30T05:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1553796",
-  "tour": "t8836",
-  "what": "Hyderabad Kingsmen Academy v Sui Northern Gas Pipelines Limited",
-  "to": "2026-10-06T05:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1553794",
-  "tour": "t8836",
-  "what": "Khan Research Laboratories v State Bank of Pakistan",
-  "to": "2026-10-06T05:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1534400",
-  "tour": "t8859",
-  "what": "Glamorgan 2nd XI v Essex 2nd XI",
-  "to": "2026-08-17T10:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1534402",
-  "tour": "t8859",
-  "what": "Warwickshire 2nd XI v Lancashire 2nd XI",
-  "to": "2026-08-17T10:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1534407",
-  "tour": "t8859",
-  "what": "Derbyshire 2nd XI v Middlesex 2nd XI",
-  "to": "2026-08-24T10:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1534408",
-  "tour": "t8859",
-  "what": "Durham 2nd XI v Nottinghamshire 2nd XI",
-  "to": "2026-08-24T10:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1534410",
-  "tour": "t8859",
-  "what": "Kent 2nd XI v Gloucestershire 2nd XI",
-  "to": "2026-08-24T10:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1534412",
-  "tour": "t8859",
-  "what": "Sussex 2nd XI v Warwickshire 2nd XI",
-  "to": "2026-08-24T10:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1534413",
-  "tour": "t8859",
-  "what": "Somerset 2nd XI v Surrey 2nd XI",
-  "to": "2026-08-25T10:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1534414",
-  "tour": "t8859",
-  "what": "Worcestershire 2nd XI v Yorkshire 2nd XI",
-  "to": "2026-08-25T10:00:00Z"
- },
- {
-  "kind": "dropped",
   "id": "1537349",
   "tour": "lpl",
   "what": "Colombo Kaps v Galle Gallants",
-  "from": "2026-08-01T14:00:00Z"
+  "to": "2026-08-01T14:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564608",
+  "tour": "t24904",
+  "what": "West Indies Women v Pakistan Women",
+  "to": "2026-12-08T22:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564609",
+  "tour": "t24904",
+  "what": "West Indies Women v Pakistan Women",
+  "to": "2026-12-10T22:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564610",
+  "tour": "t24904",
+  "what": "West Indies Women v Pakistan Women",
+  "to": "2026-12-12T22:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564611",
+  "tour": "t24904",
+  "what": "West Indies Women v Pakistan Women",
+  "to": "2026-12-15T18:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564612",
+  "tour": "t24904",
+  "what": "West Indies Women v Pakistan Women",
+  "to": "2026-12-17T18:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564613",
+  "tour": "t24904",
+  "what": "West Indies Women v Pakistan Women",
+  "to": "2026-12-20T18:00:00Z"
  }
 ]
