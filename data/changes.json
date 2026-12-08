@@ -1,61 +1,109 @@
 [
  {
   "kind": "moved",
-  "id": "1554119",
-  "tour": "t1554058",
-  "what": "Dolphins Women v South Western Districts Women",
-  "from": "2026-12-13T07:30:00Z",
-  "to": "2027-03-13T07:30:00Z"
+  "id": "1525668",
+  "tour": "t24484",
+  "what": "South Africa v Bangladesh",
+  "from": "2026-12-12T12:30:00Z",
+  "to": "2026-12-12T16:00:00Z"
  },
  {
   "kind": "moved",
-  "id": "1554120",
-  "tour": "t1554058",
-  "what": "Titans Women v Eastern Province Women",
-  "from": "2026-12-13T08:00:00Z",
-  "to": "2027-03-13T08:00:00Z"
+  "id": "1525669",
+  "tour": "t24484",
+  "what": "South Africa v Bangladesh",
+  "from": "2026-12-13T12:30:00Z",
+  "to": "2026-12-13T16:00:00Z"
  },
  {
-  "kind": "moved",
-  "id": "1554118",
-  "tour": "t1554058",
-  "what": "Western Province Women v Lions Women",
-  "from": "2026-12-13T08:00:00Z",
-  "to": "2027-03-13T08:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1513582",
-  "tour": "t23080",
-  "what": "Surrey Women v Hampshire Women",
-  "from": "2026-08-19T09:30:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1534413",
-  "tour": "t8859",
-  "what": "Somerset 2nd XI v Surrey 2nd XI",
-  "from": "2026-08-25T10:00:00Z"
- },
- {
-  "kind": "dropped",
+  "kind": "added",
   "id": "1513594",
   "tour": "t23080",
   "what": "Essex Women v Surrey Women",
-  "from": "2026-09-06T09:30:00Z"
+  "to": "2026-09-06T09:30:00Z"
  },
  {
-  "kind": "dropped",
+  "kind": "added",
+  "id": "1534413",
+  "tour": "t8859",
+  "what": "Somerset 2nd XI v Surrey 2nd XI",
+  "to": "2026-08-25T10:00:00Z"
+ },
+ {
+  "kind": "added",
   "id": "1555255",
   "tour": "t18940",
   "what": "Brazil A Women v Chile Women",
-  "from": "2026-09-23T12:00:00Z"
+  "to": "2026-09-23T12:00:00Z"
  },
  {
-  "kind": "dropped",
+  "kind": "added",
   "id": "1555256",
   "tour": "t18940",
   "what": "Chile Women v Costa Rica Women",
-  "from": "2026-09-23T16:00:00Z"
+  "to": "2026-09-23T16:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1545361",
+  "tour": "t24580",
+  "what": "Nepal v India A",
+  "to": "2026-12-09T04:15:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1545362",
+  "tour": "t24580",
+  "what": "Nepal v India A",
+  "to": "2026-12-11T04:15:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1545363",
+  "tour": "t24580",
+  "what": "Nepal v India A",
+  "to": "2026-12-13T04:15:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564828",
+  "tour": "t24906",
+  "what": "Singapore v Uzbekistan",
+  "to": "2026-12-09T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564829",
+  "tour": "t24906",
+  "what": "Singapore v Uzbekistan",
+  "to": "2026-12-11T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1564830",
+  "tour": "t24906",
+  "what": "Singapore v Uzbekistan",
+  "to": "2026-12-13T10:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1535498",
+  "tour": "slt20",
+  "what": "Nugegoda Sports Welfare Club v Tamil Union Cricket and Athletic Club",
+  "from": "2026-08-28T04:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1552924",
+  "tour": "t1552900",
+  "what": "Kenya v Uganda",
+  "from": "2026-09-18T07:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1547902",
+  "tour": "eutpl",
+  "what": "Belfast Wolves v Amsterdam Flames",
+  "from": "2026-09-19T13:15:00Z"
  }
 ]

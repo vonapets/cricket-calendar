@@ -1038,5 +1038,21 @@
   "short": "Pakistan Women in West Indies 2026-27",
   "group": "Discovered",
   "color": "#7a8899"
+ },
+ "24580": {
+  "id": "24580",
+  "key": "t24580",
+  "name": "India A tour of Nepal 2026/27",
+  "short": "India A in Nepal 2026-27",
+  "group": "Discovered",
+  "color": "#7a8899"
+ },
+ "24906": {
+  "id": "24906",
+  "key": "t24906",
+  "name": "Uzbekistan tour of Singapore 2026/27",
+  "short": "Uzbekistan in Singapore 2026-27",
+  "group": "Discovered",
+  "color": "#7a8899"
  }
 }
