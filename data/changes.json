@@ -1,51 +1,61 @@
 [
  {
-  "kind": "added",
-  "id": "1537349",
-  "tour": "lpl",
-  "what": "Colombo Kaps v Galle Gallants",
-  "to": "2026-08-01T14:00:00Z"
+  "kind": "moved",
+  "id": "1554119",
+  "tour": "t1554058",
+  "what": "Dolphins Women v South Western Districts Women",
+  "from": "2026-12-13T07:30:00Z",
+  "to": "2027-03-13T07:30:00Z"
  },
  {
-  "kind": "added",
-  "id": "1564608",
-  "tour": "t24904",
-  "what": "West Indies Women v Pakistan Women",
-  "to": "2026-12-08T22:30:00Z"
+  "kind": "moved",
+  "id": "1554120",
+  "tour": "t1554058",
+  "what": "Titans Women v Eastern Province Women",
+  "from": "2026-12-13T08:00:00Z",
+  "to": "2027-03-13T08:00:00Z"
  },
  {
-  "kind": "added",
-  "id": "1564609",
-  "tour": "t24904",
-  "what": "West Indies Women v Pakistan Women",
-  "to": "2026-12-10T22:30:00Z"
+  "kind": "moved",
+  "id": "1554118",
+  "tour": "t1554058",
+  "what": "Western Province Women v Lions Women",
+  "from": "2026-12-13T08:00:00Z",
+  "to": "2027-03-13T08:00:00Z"
  },
  {
-  "kind": "added",
-  "id": "1564610",
-  "tour": "t24904",
-  "what": "West Indies Women v Pakistan Women",
-  "to": "2026-12-12T22:30:00Z"
+  "kind": "dropped",
+  "id": "1513582",
+  "tour": "t23080",
+  "what": "Surrey Women v Hampshire Women",
+  "from": "2026-08-19T09:30:00Z"
  },
  {
-  "kind": "added",
-  "id": "1564611",
-  "tour": "t24904",
-  "what": "West Indies Women v Pakistan Women",
-  "to": "2026-12-15T18:00:00Z"
+  "kind": "dropped",
+  "id": "1534413",
+  "tour": "t8859",
+  "what": "Somerset 2nd XI v Surrey 2nd XI",
+  "from": "2026-08-25T10:00:00Z"
  },
  {
-  "kind": "added",
-  "id": "1564612",
-  "tour": "t24904",
-  "what": "West Indies Women v Pakistan Women",
-  "to": "2026-12-17T18:00:00Z"
+  "kind": "dropped",
+  "id": "1513594",
+  "tour": "t23080",
+  "what": "Essex Women v Surrey Women",
+  "from": "2026-09-06T09:30:00Z"
  },
  {
-  "kind": "added",
-  "id": "1564613",
-  "tour": "t24904",
-  "what": "West Indies Women v Pakistan Women",
-  "to": "2026-12-20T18:00:00Z"
+  "kind": "dropped",
+  "id": "1555255",
+  "tour": "t18940",
+  "what": "Brazil A Women v Chile Women",
+  "from": "2026-09-23T12:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1555256",
+  "tour": "t18940",
+  "what": "Chile Women v Costa Rica Women",
+  "from": "2026-09-23T16:00:00Z"
  }
 ]
