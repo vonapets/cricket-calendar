@@ -1054,5 +1054,21 @@
   "short": "Uzbekistan in Singapore 2026-27",
   "group": "Discovered",
   "color": "#7a8899"
+ },
+ "24559": {
+  "id": "24559",
+  "key": "t24559",
+  "name": "India Women tour of South Africa 2026/27",
+  "short": "India Women in South Africa 2026-27",
+  "group": "Discovered",
+  "color": "#7a8899"
+ },
+ "8794": {
+  "id": "8794",
+  "key": "t8794",
+  "name": "Logan Cup",
+  "short": "Logan Cup",
+  "group": "Discovered",
+  "color": "#7a8899"
  }
 }
