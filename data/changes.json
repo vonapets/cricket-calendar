@@ -1,107 +1,265 @@
 [
  {
-  "kind": "added",
-  "id": "1513582",
-  "tour": "t23080",
-  "what": "Surrey Women v Hampshire Women",
-  "to": "2026-08-19T09:30:00Z"
+  "kind": "moved",
+  "id": "1565347",
+  "tour": "t19990",
+  "what": "Karnali Province Women v Tribhuwan Army Club Women",
+  "from": "2026-12-09T03:15:00Z",
+  "to": "2026-12-09T03:30:00Z"
  },
  {
-  "kind": "added",
-  "id": "1547902",
-  "tour": "eutpl",
-  "what": "Belfast Wolves v Amsterdam Flames",
-  "to": "2026-09-19T13:15:00Z"
+  "kind": "moved",
+  "id": "1565348",
+  "tour": "t19990",
+  "what": "Bagmati Province Women v Lumbini Province Women",
+  "from": "2026-12-09T03:15:00Z",
+  "to": "2026-12-09T03:45:00Z"
  },
  {
-  "kind": "added",
-  "id": "1552924",
-  "tour": "t1552900",
-  "what": "Kenya v Uganda",
-  "to": "2026-09-18T07:30:00Z"
+  "kind": "moved",
+  "id": "1565349",
+  "tour": "t19990",
+  "what": "Madhesh Province Women v Sudur Paschim Province Women",
+  "from": "2026-12-09T07:15:00Z",
+  "to": "2026-12-09T07:30:00Z"
  },
  {
-  "kind": "added",
-  "id": "1535498",
+  "kind": "moved",
+  "id": "1565350",
+  "tour": "t19990",
+  "what": "Armed Police Force Women v Gandaki Province Women",
+  "from": "2026-12-09T07:15:00Z",
+  "to": "2026-12-09T07:45:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1535516",
   "tour": "slt20",
-  "what": "Nugegoda Sports Welfare Club v Tamil Union Cricket and Athletic Club",
-  "to": "2026-08-28T04:15:00Z"
+  "what": "Bloomfield Cricket and Athletic Club v Badureliya Sports Club",
+  "from": "2026-08-12T04:15:00Z"
  },
  {
-  "kind": "added",
-  "id": "1543896",
-  "tour": "t24559",
-  "what": "South Africa Women v India Women",
-  "to": "2026-12-09T08:00:00Z"
+  "kind": "dropped",
+  "id": "1513584",
+  "tour": "t23080",
+  "what": "Essex Women v Somerset Women",
+  "from": "2026-08-19T09:30:00Z"
  },
  {
-  "kind": "added",
-  "id": "1543893",
-  "tour": "t24559",
-  "what": "South Africa Women v India Women",
-  "to": "2026-12-16T08:00:00Z"
+  "kind": "dropped",
+  "id": "1513587",
+  "tour": "t23080",
+  "what": "Yorkshire Women v Surrey Women",
+  "from": "2026-08-26T09:30:00Z"
  },
  {
-  "kind": "added",
-  "id": "1543894",
-  "tour": "t24559",
-  "what": "South Africa Women v India Women",
-  "to": "2026-12-19T12:00:00Z"
+  "kind": "dropped",
+  "id": "1548891",
+  "tour": "asia_w",
+  "what": "Hong Kong Women v Thailand Women",
+  "from": "2026-08-28T14:30:00Z"
  },
  {
-  "kind": "added",
-  "id": "1543895",
-  "tour": "t24559",
-  "what": "South Africa Women v India Women",
-  "to": "2026-12-22T12:00:00Z"
+  "kind": "dropped",
+  "id": "1549946",
+  "tour": "acc_pc",
+  "what": "Oman v Singapore",
+  "from": "2026-08-30T01:30:00Z"
  },
  {
-  "kind": "added",
-  "id": "1548868",
-  "tour": "t24559",
-  "what": "South Africa Women v India Women",
-  "to": "2026-12-26T16:00:00Z"
+  "kind": "dropped",
+  "id": "1513593",
+  "tour": "t23080",
+  "what": "Warwickshire Women v Essex Women",
+  "from": "2026-09-03T09:30:00Z"
  },
  {
-  "kind": "added",
-  "id": "1548869",
-  "tour": "t24559",
-  "what": "South Africa Women v India Women",
-  "to": "2026-12-29T16:00:00Z"
+  "kind": "dropped",
+  "id": "1550138",
+  "tour": "t24694",
+  "what": "South Africa A v Bangladesh A",
+  "from": "2026-09-06T07:30:00Z"
  },
  {
-  "kind": "added",
-  "id": "1548870",
-  "tour": "t24559",
-  "what": "South Africa Women v India Women",
-  "to": "2026-12-30T16:00:00Z"
+  "kind": "dropped",
+  "id": "1551078",
+  "tour": "t24742",
+  "what": "Belgium Women v Portugal Women",
+  "from": "2026-09-06T07:30:00Z"
  },
  {
-  "kind": "added",
-  "id": "1559789",
-  "tour": "t8794",
-  "what": "Mashonaland Eagles v Southern Rocks",
-  "to": "2026-12-09T08:00:00Z"
+  "kind": "dropped",
+  "id": "1513595",
+  "tour": "t23080",
+  "what": "Lancashire Women v Durham Women",
+  "from": "2026-09-06T09:30:00Z"
  },
  {
-  "kind": "added",
-  "id": "1559788",
-  "tour": "t8794",
-  "what": "Mountaineers v Matabeleland Tuskers",
-  "to": "2026-12-09T08:00:00Z"
+  "kind": "dropped",
+  "id": "1552907",
+  "tour": "t1552900",
+  "what": "Kenya v Sierra Leone",
+  "from": "2026-09-08T11:30:00Z"
  },
  {
-  "kind": "added",
-  "id": "1559791",
-  "tour": "t8794",
-  "what": "Matabeleland Tuskers v Mashonaland Eagles",
-  "to": "2026-12-17T08:00:00Z"
+  "kind": "dropped",
+  "id": "1552908",
+  "tour": "t1552900",
+  "what": "Sierra Leone v Uganda",
+  "from": "2026-09-09T07:30:00Z"
  },
  {
-  "kind": "added",
-  "id": "1559790",
-  "tour": "t8794",
-  "what": "Mountaineers v Mid West Rhinos",
-  "to": "2026-12-17T08:00:00Z"
+  "kind": "dropped",
+  "id": "1513598",
+  "tour": "t23080",
+  "what": "Surrey Women v Warwickshire Women",
+  "from": "2026-09-09T09:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1513599",
+  "tour": "t23080",
+  "what": "Somerset Women v Lancashire Women",
+  "from": "2026-09-09T09:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1551337",
+  "tour": "t18479",
+  "what": "Pamir Legends v Mah-e-Par Stars",
+  "from": "2026-09-10T05:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1552912",
+  "tour": "t1552900",
+  "what": "Rwanda v Uganda",
+  "from": "2026-09-11T07:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1552913",
+  "tour": "t1552900",
+  "what": "Botswana v Kenya",
+  "from": "2026-09-11T11:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1552916",
+  "tour": "t1552900",
+  "what": "Kenya v Sierra Leone",
+  "from": "2026-09-13T07:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1552918",
+  "tour": "t1552900",
+  "what": "Sierra Leone v Uganda",
+  "from": "2026-09-15T07:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1552919",
+  "tour": "t1552900",
+  "what": "Rwanda v Kenya",
+  "from": "2026-09-15T11:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1552922",
+  "tour": "t1552900",
+  "what": "Rwanda v Uganda",
+  "from": "2026-09-17T07:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1552923",
+  "tour": "t1552900",
+  "what": "Botswana v Kenya",
+  "from": "2026-09-17T11:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1556876",
+  "tour": "t1556872",
+  "what": "Vancouver Warriors Women v Toronto Sixers Women",
+  "from": "2026-09-29T20:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1554569",
+  "tour": "t1554555",
+  "what": "Saudi Arabia v Singapore",
+  "from": "2026-10-08T06:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1554570",
+  "tour": "t1554555",
+  "what": "Malaysia v Hong Kong",
+  "from": "2026-10-08T06:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1535675",
+  "tour": "t24375",
+  "what": "India A v Australia A",
+  "from": "2026-10-09T04:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1554712",
+  "tour": "t1554704",
+  "what": "Pakistan Women Under-19s v Sri Lanka Women Under-19s",
+  "from": "2026-10-09T05:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1546553",
+  "tour": "t8050",
+  "what": "Services v Bengal",
+  "from": "2026-10-18T04:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1558406",
+  "tour": "t22804",
+  "what": "Sydney Sixers Women v Melbourne Stars Women",
+  "from": "2026-10-18T08:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1546588",
+  "tour": "t8050",
+  "what": "Tripura v Saurashtra",
+  "from": "2026-11-02T03:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1546585",
+  "tour": "t8050",
+  "what": "Chhattisgarh v Hyderabad (India)",
+  "from": "2026-11-02T04:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1546590",
+  "tour": "t8050",
+  "what": "Gujarat v Keralam",
+  "from": "2026-11-02T04:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1545810",
+  "tour": "t8897",
+  "what": "Australian Capital Territory Women v Tasmania Women",
+  "from": "2027-03-10T00:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1545811",
+  "tour": "t8897",
+  "what": "South Australia Women v Queensland Women",
+  "from": "2027-03-10T04:00:00Z"
  }
 ]
