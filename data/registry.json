@@ -1070,5 +1070,13 @@
   "short": "Logan Cup",
   "group": "Discovered",
   "color": "#7a8899"
+ },
+ "24465": {
+  "id": "24465",
+  "key": "t24465",
+  "name": "Bangladesh Women tour of New Zealand 2026/27",
+  "short": "Bangladesh Women tour of New Zealand 2026-27",
+  "group": "Discovered",
+  "color": "#7a8899"
  }
 }
