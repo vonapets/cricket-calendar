@@ -1,1080 +1,429 @@
 [
  {
   "kind": "added",
-  "id": "1549586",
-  "tour": "t24677",
-  "what": "India v Afghanistan",
-  "to": "2026-09-13T14:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1528550",
-  "tour": "t24263",
-  "what": "Ireland v Afghanistan",
-  "to": "2026-08-05T09:45:00Z"
- },
- {
-  "kind": "added",
-  "id": "1552307",
-  "tour": "t24735",
-  "what": "Japan v Hong Kong",
-  "to": "2026-09-20T01:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1549967",
-  "tour": "t24681",
-  "what": "Hong Kong v United Arab Emirates",
-  "to": "2026-09-10T01:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1535652",
-  "tour": "t24371",
-  "what": "India Women v Zimbabwe Women",
-  "to": "2026-10-16T13:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1535653",
-  "tour": "t24371",
-  "what": "India Women v Zimbabwe Women",
-  "to": "2026-10-18T13:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1535654",
-  "tour": "t24371",
-  "what": "India Women v Zimbabwe Women",
-  "to": "2026-10-20T13:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1549952",
-  "tour": "acc_pc",
-  "what": "Bahrain v Hong Kong",
-  "to": "2026-09-02T01:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1549956",
-  "tour": "acc_pc",
-  "what": "Qatar v Singapore",
-  "to": "2026-09-04T01:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1549958",
-  "tour": "acc_pc",
-  "what": "Kuwait v Oman",
-  "to": "2026-09-05T01:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1549962",
-  "tour": "acc_pc",
-  "what": "Malaysia v Bahrain",
-  "to": "2026-09-07T01:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1549968",
-  "tour": "acc_pc",
-  "what": "Hong Kong v Oman",
-  "to": "2026-09-12T01:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551332",
-  "tour": "t18479",
-  "what": "Maiwand Champions v Mah-e-Par Stars",
-  "to": "2026-08-29T05:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551333",
-  "tour": "t18479",
-  "what": "Hindukush Strikers v Pamir Legends",
-  "to": "2026-08-29T05:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551334",
-  "tour": "t18479",
-  "what": "Maiwand Champions v Mah-e-Par Stars",
-  "to": "2026-09-04T05:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551335",
-  "tour": "t18479",
-  "what": "Hindukush Strikers v Pamir Legends",
-  "to": "2026-09-04T05:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551337",
-  "tour": "t18479",
-  "what": "Pamir Legends v Mah-e-Par Stars",
-  "to": "2026-09-10T05:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551342",
-  "tour": "t18479",
-  "what": "Maiwand Champions v Pamir Legends",
-  "to": "2026-09-28T05:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1558433",
-  "tour": "t1558428",
-  "what": "India Under-19s v Nepal Under-19s",
-  "to": "2026-11-06T05:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556685",
-  "tour": "t24139",
-  "what": "Brampton Blitz v White Rock Warriors",
-  "to": "2026-09-29T23:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556686",
-  "tour": "t24139",
-  "what": "Montreal Royal Tigers v Toronto Sixers",
-  "to": "2026-09-30T01:45:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556687",
-  "tour": "t24139",
-  "what": "Vancouver Anchors v Mississauga Masters",
-  "to": "2026-09-30T05:45:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556691",
-  "tour": "t24139",
-  "what": "Vancouver Anchors v Brampton Blitz",
-  "to": "2026-10-01T23:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556692",
-  "tour": "t24139",
-  "what": "Toronto Sixers v White Rock Warriors",
-  "to": "2026-10-02T01:45:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556693",
-  "tour": "t24139",
-  "what": "Mississauga Masters v Montreal Royal Tigers",
-  "to": "2026-10-02T05:45:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556695",
-  "tour": "t24139",
-  "what": "Montreal Royal Tigers v White Rock Warriors",
-  "to": "2026-10-03T01:45:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556696",
-  "tour": "t24139",
-  "what": "Brampton Blitz v Mississauga Masters",
-  "to": "2026-10-03T05:45:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556697",
-  "tour": "t24139",
-  "what": "Vancouver Anchors v White Rock Warriors",
-  "to": "2026-10-03T20:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556699",
-  "tour": "t24139",
-  "what": "Brampton Blitz v Montreal Royal Tigers",
-  "to": "2026-10-04T05:45:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556700",
-  "tour": "t24139",
-  "what": "Mississauga Masters v Toronto Sixers",
-  "to": "2026-10-04T20:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556701",
-  "tour": "t24139",
-  "what": "Vancouver Anchors v Brampton Blitz",
-  "to": "2026-10-04T23:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556702",
-  "tour": "t24139",
-  "what": "Toronto Sixers v Vancouver Anchors",
-  "to": "2026-10-05T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546437",
-  "tour": "duleep",
-  "what": "East Zone v North East Zone",
-  "to": "2026-08-23T04:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546438",
-  "tour": "duleep",
-  "what": "North Zone v West Zone",
-  "to": "2026-08-23T04:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546440",
-  "tour": "duleep",
-  "what": "South Zone v North Zone",
-  "to": "2026-08-30T04:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1513582",
-  "tour": "t23080",
-  "what": "Surrey Women v Hampshire Women",
-  "to": "2026-08-19T09:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1513594",
-  "tour": "t23080",
-  "what": "Essex Women v Surrey Women",
-  "to": "2026-09-06T09:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1552906",
-  "tour": "t1552900",
-  "what": "Rwanda v Botswana",
-  "to": "2026-09-08T07:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1552908",
-  "tour": "t1552900",
-  "what": "Sierra Leone v Uganda",
+  "id": "1550139",
+  "tour": "t24694",
+  "what": "South Africa A v Bangladesh A",
   "to": "2026-09-09T07:30:00Z"
  },
  {
   "kind": "added",
-  "id": "1552909",
-  "tour": "t1552900",
-  "what": "Rwanda v Kenya",
-  "to": "2026-09-09T11:30:00Z"
+  "id": "1552306",
+  "tour": "t24735",
+  "what": "Japan v Hong Kong",
+  "to": "2026-09-19T01:00:00Z"
  },
  {
   "kind": "added",
-  "id": "1552912",
-  "tour": "t1552900",
-  "what": "Rwanda v Uganda",
-  "to": "2026-09-11T07:30:00Z"
+  "id": "1496553",
+  "tour": "t23803",
+  "what": "England Women v Ireland Women",
+  "to": "2026-09-03T12:00:00Z"
  },
  {
   "kind": "added",
-  "id": "1552913",
-  "tour": "t1552900",
-  "what": "Botswana v Kenya",
-  "to": "2026-09-11T11:30:00Z"
+  "id": "1549954",
+  "tour": "t24681",
+  "what": "Kuwait v United Arab Emirates",
+  "to": "2026-09-03T01:30:00Z"
  },
  {
   "kind": "added",
-  "id": "1552914",
-  "tour": "t1552900",
-  "what": "Kenya v Uganda",
-  "to": "2026-09-12T07:30:00Z"
+  "id": "1549950",
+  "tour": "acc_pc",
+  "what": "Malaysia v Saudi Arabia",
+  "to": "2026-09-01T01:30:00Z"
  },
  {
   "kind": "added",
-  "id": "1552915",
-  "tour": "t1552900",
-  "what": "Botswana v Sierra Leone",
-  "to": "2026-09-12T11:30:00Z"
+  "id": "1549951",
+  "tour": "acc_pc",
+  "what": "Kuwait v Singapore",
+  "to": "2026-09-01T01:30:00Z"
  },
  {
   "kind": "added",
-  "id": "1552917",
-  "tour": "t1552900",
-  "what": "Rwanda v Botswana",
-  "to": "2026-09-13T11:30:00Z"
+  "id": "1549953",
+  "tour": "acc_pc",
+  "what": "Oman v Qatar",
+  "to": "2026-09-02T01:30:00Z"
  },
  {
   "kind": "added",
-  "id": "1552919",
-  "tour": "t1552900",
-  "what": "Rwanda v Kenya",
-  "to": "2026-09-15T11:30:00Z"
+  "id": "1549955",
+  "tour": "acc_pc",
+  "what": "Malaysia v Nepal",
+  "to": "2026-09-03T01:30:00Z"
  },
  {
   "kind": "added",
-  "id": "1552920",
-  "tour": "t1552900",
-  "what": "Botswana v Uganda",
-  "to": "2026-09-16T07:30:00Z"
+  "id": "1549959",
+  "tour": "acc_pc",
+  "what": "Malaysia v Hong Kong",
+  "to": "2026-09-05T01:30:00Z"
  },
  {
   "kind": "added",
-  "id": "1552922",
-  "tour": "t1552900",
-  "what": "Rwanda v Uganda",
-  "to": "2026-09-17T07:30:00Z"
+  "id": "1549963",
+  "tour": "acc_pc",
+  "what": "Kuwait v Qatar",
+  "to": "2026-09-07T01:30:00Z"
  },
  {
   "kind": "added",
-  "id": "1552923",
-  "tour": "t1552900",
-  "what": "Botswana v Kenya",
-  "to": "2026-09-17T11:30:00Z"
+  "id": "1564999",
+  "tour": "t8204",
+  "what": "Derbyshire v Gloucestershire",
+  "to": "2027-04-09T10:00:00Z"
  },
  {
   "kind": "added",
-  "id": "1554585",
-  "tour": "t1554562",
-  "what": "Ghana v Sierra Leone",
-  "to": "2026-09-22T09:00:00Z"
+  "id": "1565006",
+  "tour": "t8204",
+  "what": "Lancashire v Leicestershire",
+  "to": "2027-04-23T10:00:00Z"
  },
  {
   "kind": "added",
-  "id": "1554586",
-  "tour": "t1554562",
-  "what": "Nigeria v Nigeria A",
-  "to": "2026-09-22T13:00:00Z"
+  "id": "1565036",
+  "tour": "t8204",
+  "what": "Northamptonshire v Leicestershire",
+  "to": "2027-09-01T10:00:00Z"
  },
  {
   "kind": "added",
-  "id": "1554588",
-  "tour": "t1554562",
-  "what": "Nigeria A v Ghana",
-  "to": "2026-09-23T13:00:00Z"
+  "id": "1551077",
+  "tour": "t24742",
+  "what": "Czech Republic Women v Portugal Women",
+  "to": "2026-09-05T14:30:00Z"
  },
  {
   "kind": "added",
-  "id": "1554711",
-  "tour": "t1554704",
-  "what": "Bangladesh Women Under-19s v Sri Lanka Women Under-19s",
-  "to": "2026-10-08T05:00:00Z"
+  "id": "1513590",
+  "tour": "t23080",
+  "what": "Durham Women v Hampshire Women",
+  "to": "2026-09-03T09:30:00Z"
  },
  {
   "kind": "added",
-  "id": "1547427",
+  "id": "1513593",
+  "tour": "t23080",
+  "what": "Warwickshire Women v Essex Women",
+  "to": "2026-09-03T09:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1513595",
+  "tour": "t23080",
+  "what": "Lancashire Women v Durham Women",
+  "to": "2026-09-06T09:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1547439",
   "tour": "t8832",
-  "what": "Moors Sports Club v Colombo Cricket Club",
-  "to": "2026-08-26T04:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1547438",
-  "tour": "t8832",
-  "what": "Colombo Cricket Club v Tamil Union Cricket and Athletic Club",
+  "what": "Panadura Sports Club v Kurunegala Youth Cricket Club",
   "to": "2026-09-03T04:15:00Z"
  },
  {
   "kind": "added",
-  "id": "1535535",
+  "id": "1565054",
+  "tour": "t8335",
+  "what": "Gloucestershire v Leicestershire",
+  "to": "2027-08-03T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565055",
+  "tour": "t8335",
+  "what": "Worcestershire v Lancashire",
+  "to": "2027-08-03T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565058",
+  "tour": "t8335",
+  "what": "Glamorgan v Kent",
+  "to": "2027-08-04T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565056",
+  "tour": "t8335",
+  "what": "Surrey v Middlesex",
+  "to": "2027-08-04T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565057",
+  "tour": "t8335",
+  "what": "Warwickshire v Durham",
+  "to": "2027-08-04T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565072",
+  "tour": "t8335",
+  "what": "Durham v Kent",
+  "to": "2027-08-08T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565068",
+  "tour": "t8335",
+  "what": "Middlesex v Essex",
+  "to": "2027-08-08T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565076",
+  "tour": "t8335",
+  "what": "Kent v Warwickshire",
+  "to": "2027-08-11T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565077",
+  "tour": "t8335",
+  "what": "Nottinghamshire v Hampshire",
+  "to": "2027-08-11T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565084",
+  "tour": "t8335",
+  "what": "Durham v Worcestershire",
+  "to": "2027-08-13T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565079",
+  "tour": "t8335",
+  "what": "Essex v Nottinghamshire",
+  "to": "2027-08-13T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565083",
+  "tour": "t8335",
+  "what": "Gloucestershire v Glamorgan",
+  "to": "2027-08-13T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565080",
+  "tour": "t8335",
+  "what": "Middlesex v Derbyshire",
+  "to": "2027-08-13T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565082",
+  "tour": "t8335",
+  "what": "Warwickshire v Leicestershire",
+  "to": "2027-08-13T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565087",
+  "tour": "t8335",
+  "what": "Leicestershire v Lancashire",
+  "to": "2027-08-15T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565090",
+  "tour": "t8335",
+  "what": "Sussex v Essex",
+  "to": "2027-08-15T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565094",
+  "tour": "t8335",
+  "what": "Worcestershire v Glamorgan",
+  "to": "2027-08-15T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565096",
+  "tour": "t8335",
+  "what": "Durham v Glamorgan",
+  "to": "2027-08-17T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565097",
+  "tour": "t8335",
+  "what": "Nottinghamshire v Sussex",
+  "to": "2027-08-17T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565098",
+  "tour": "t8335",
+  "what": "Yorkshire v Hampshire",
+  "to": "2027-08-17T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565101",
+  "tour": "t8335",
+  "what": "Nottinghamshire v Surrey",
+  "to": "2027-08-19T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565100",
+  "tour": "t8335",
+  "what": "Yorkshire v Somerset",
+  "to": "2027-08-19T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565104",
+  "tour": "t8335",
+  "what": "Northamptonshire v Gloucestershire",
+  "to": "2027-08-20T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565106",
+  "tour": "t8335",
+  "what": "Sussex v Derbyshire",
+  "to": "2027-08-20T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565103",
+  "tour": "t8335",
+  "what": "Worcestershire v Kent",
+  "to": "2027-08-20T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565115",
+  "tour": "t8335",
+  "what": "Essex v Somerset",
+  "to": "2027-08-24T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565117",
+  "tour": "t8335",
+  "what": "Hampshire v Middlesex",
+  "to": "2027-08-24T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565118",
+  "tour": "t8335",
+  "what": "Lancashire v Kent",
+  "to": "2027-08-24T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565121",
+  "tour": "t8335",
+  "what": "Leicestershire v Worcestershire",
+  "to": "2027-08-24T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565119",
+  "tour": "t8335",
+  "what": "Northamptonshire v Durham",
+  "to": "2027-08-24T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565122",
+  "tour": "t8335",
+  "what": "Surrey v Derbyshire",
+  "to": "2027-08-24T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565116",
+  "tour": "t8335",
+  "what": "Sussex v Yorkshire",
+  "to": "2027-08-24T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565123",
+  "tour": "t8335",
+  "what": "TBA v TBA",
+  "to": "2027-08-27T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565125",
+  "tour": "t8335",
+  "what": "TBA v TBA",
+  "to": "2027-08-29T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1535504",
   "tour": "slt20",
-  "what": "Badureliya Sports Club v Ace Capital Cricket Club",
-  "to": "2026-08-24T04:15:00Z"
+  "what": "Tamil Union Cricket and Athletic Club v Burgher Recreation Club",
+  "to": "2026-09-01T04:15:00Z"
  },
  {
   "kind": "added",
-  "id": "1535531",
-  "tour": "slt20",
-  "what": "Colombo Cricket Club v Moors Sports Club",
-  "to": "2026-08-24T08:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1535534",
-  "tour": "slt20",
-  "what": "Kurunegala Youth Cricket Club v Nugegoda Sports Welfare Club",
-  "to": "2026-08-24T08:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1535497",
-  "tour": "slt20",
-  "what": "Badureliya Sports Club v Colts Cricket Club",
-  "to": "2026-08-28T08:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1535495",
-  "tour": "slt20",
-  "what": "Sinhalese Sports Club v Nondescripts Cricket Club",
-  "to": "2026-08-28T08:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1535503",
-  "tour": "slt20",
-  "what": "Ace Capital Cricket Club v Nondescripts Cricket Club",
-  "to": "2026-09-01T08:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1535507",
-  "tour": "slt20",
-  "what": "Badureliya Sports Club v Panadura Sports Club",
-  "to": "2026-09-05T08:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1535538",
-  "tour": "slt20",
-  "what": "Moors Sports Club v Nondescripts Cricket Club",
-  "to": "2026-09-09T04:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1535537",
-  "tour": "slt20",
-  "what": "Sinhalese Sports Club v Police Sports Club",
-  "to": "2026-09-09T08:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1535539",
-  "tour": "slt20",
-  "what": "Ace Capital Cricket Club v Colombo Cricket Club",
-  "to": "2026-09-09T08:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1534408",
+  "id": "1534402",
   "tour": "t8859",
-  "what": "Durham 2nd XI v Nottinghamshire 2nd XI",
-  "to": "2026-08-24T10:00:00Z"
+  "what": "Warwickshire 2nd XI v Lancashire 2nd XI",
+  "to": "2026-08-17T10:00:00Z"
  },
  {
   "kind": "added",
-  "id": "1534409",
+  "id": "1534419",
   "tour": "t8859",
-  "what": "Essex 2nd XI v Hampshire 2nd XI",
-  "to": "2026-08-24T10:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1534411",
-  "tour": "t8859",
-  "what": "Leicestershire 2nd XI v Glamorgan 2nd XI",
-  "to": "2026-08-24T10:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1534412",
-  "tour": "t8859",
-  "what": "Sussex 2nd XI v Warwickshire 2nd XI",
-  "to": "2026-08-24T10:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1534413",
-  "tour": "t8859",
-  "what": "Somerset 2nd XI v Surrey 2nd XI",
-  "to": "2026-08-25T10:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1534414",
-  "tour": "t8859",
-  "what": "Worcestershire 2nd XI v Yorkshire 2nd XI",
-  "to": "2026-08-25T10:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1534416",
-  "tour": "t8859",
-  "what": "Essex 2nd XI v Worcestershire 2nd XI",
-  "to": "2026-08-31T10:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1534417",
-  "tour": "t8859",
-  "what": "Northamptonshire 2nd XI v Middlesex 2nd XI",
-  "to": "2026-08-31T10:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1534418",
-  "tour": "t8859",
-  "what": "Warwickshire 2nd XI v Derbyshire 2nd XI",
-  "to": "2026-08-31T10:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1534415",
-  "tour": "t8859",
-  "what": "Durham 2nd XI v Somerset 2nd XI",
+  "what": "Glamorgan 2nd XI v Hampshire 2nd XI",
   "to": "2026-09-01T10:00:00Z"
  },
  {
   "kind": "added",
-  "id": "1558397",
-  "tour": "t22804",
-  "what": "Adelaide Strikers Women v Hobart Hurricanes Women",
-  "to": "2026-10-14T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1558398",
-  "tour": "t22804",
-  "what": "Australian Capital Territory Women v Brisbane Heat Women",
-  "to": "2026-10-16T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1558399",
-  "tour": "t22804",
-  "what": "Sydney Thunder Women v Melbourne Renegades Women",
-  "to": "2026-10-16T23:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1558400",
-  "tour": "t22804",
-  "what": "Hobart Hurricanes Women v Perth Scorchers Women",
-  "to": "2026-10-16T23:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1558401",
-  "tour": "t22804",
-  "what": "Sydney Sixers Women v Adelaide Strikers Women",
-  "to": "2026-10-17T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1558402",
-  "tour": "t22804",
-  "what": "Australian Capital Territory Women v Melbourne Stars Women",
-  "to": "2026-10-17T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1558404",
-  "tour": "t22804",
-  "what": "Adelaide Strikers Women v Brisbane Heat Women",
-  "to": "2026-10-18T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1558405",
-  "tour": "t22804",
-  "what": "Sydney Thunder Women v Perth Scorchers Women",
-  "to": "2026-10-18T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1558407",
-  "tour": "t22804",
-  "what": "Adelaide Strikers Women v Perth Scorchers Women",
-  "to": "2026-10-19T23:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1558408",
-  "tour": "t22804",
-  "what": "Sydney Thunder Women v Sydney Sixers Women",
-  "to": "2026-10-20T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1558409",
-  "tour": "t22804",
-  "what": "Perth Scorchers Women v Sydney Sixers Women",
-  "to": "2026-10-21T03:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1560723",
-  "tour": "t21353",
-  "what": "Uganda Women v United States of America Women",
-  "to": "2026-11-08T11:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1540213",
-  "tour": "t20898",
-  "what": "Barbados Tridents Women v Trinbago Knight Riders Women",
-  "to": "2026-09-05T19:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1540214",
-  "tour": "t20898",
-  "what": "Guyana Amazon Warriors Women v Jamaica Empress Women",
-  "to": "2026-09-06T14:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1540218",
-  "tour": "t20898",
-  "what": "Barbados Tridents Women v Guyana Amazon Warriors Women",
-  "to": "2026-09-13T18:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1545777",
-  "tour": "t8897",
-  "what": "Victoria Women v South Australia Women",
-  "to": "2026-10-01T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1565669",
-  "tour": "t24919",
-  "what": "Indonesia v Cambodia",
-  "to": "2026-12-10T01:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1565670",
-  "tour": "t24919",
-  "what": "Indonesia v Cambodia",
-  "to": "2026-12-11T01:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1565671",
-  "tour": "t24919",
-  "what": "Indonesia v Cambodia",
-  "to": "2026-12-11T06:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1565672",
-  "tour": "t24919",
-  "what": "Indonesia v Cambodia",
-  "to": "2026-12-13T01:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1565673",
-  "tour": "t24919",
-  "what": "Indonesia v Cambodia",
-  "to": "2026-12-14T01:30:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1549951",
-  "tour": "acc_pc",
-  "what": "Kuwait v Singapore",
-  "from": "2026-09-01T01:30:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1535504",
-  "tour": "slt20",
-  "what": "Tamil Union Cricket and Athletic Club v Burgher Recreation Club",
-  "from": "2026-09-01T04:15:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1534419",
-  "tour": "t8859",
-  "what": "Glamorgan 2nd XI v Hampshire 2nd XI",
-  "from": "2026-09-01T10:00:00Z"
- },
- {
-  "kind": "dropped",
   "id": "1534420",
   "tour": "t8859",
   "what": "Gloucestershire 2nd XI v Surrey 2nd XI",
-  "from": "2026-09-01T10:00:00Z"
+  "to": "2026-09-01T10:00:00Z"
  },
  {
-  "kind": "dropped",
+  "kind": "added",
   "id": "1534421",
   "tour": "t8859",
   "what": "Nottinghamshire 2nd XI v Kent 2nd XI",
-  "from": "2026-09-01T10:00:00Z"
+  "to": "2026-09-01T10:00:00Z"
  },
  {
-  "kind": "dropped",
-  "id": "1548895",
-  "tour": "asia_w",
-  "what": "Pakistan Women v Thailand Women",
-  "from": "2026-09-01T14:30:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1549953",
-  "tour": "acc_pc",
-  "what": "Oman v Qatar",
-  "from": "2026-09-02T01:30:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1548896",
-  "tour": "asia_w",
-  "what": "Indonesia Women v Sri Lanka Women",
-  "from": "2026-09-02T14:30:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1549955",
-  "tour": "acc_pc",
-  "what": "Malaysia v Nepal",
-  "from": "2026-09-03T01:30:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1549954",
-  "tour": "t24681",
-  "what": "Kuwait v United Arab Emirates",
-  "from": "2026-09-03T01:30:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1547439",
-  "tour": "t8832",
-  "what": "Panadura Sports Club v Kurunegala Youth Cricket Club",
-  "from": "2026-09-03T04:15:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1513590",
-  "tour": "t23080",
-  "what": "Durham Women v Hampshire Women",
-  "from": "2026-09-03T09:30:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1513593",
-  "tour": "t23080",
-  "what": "Warwickshire Women v Essex Women",
-  "from": "2026-09-03T09:30:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1496553",
-  "tour": "t23803",
-  "what": "England Women v Ireland Women",
-  "from": "2026-09-03T12:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1548897",
-  "tour": "asia_w",
-  "what": "Hong Kong Women v India Women",
-  "from": "2026-09-03T14:30:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1549959",
-  "tour": "acc_pc",
-  "what": "Malaysia v Hong Kong",
-  "from": "2026-09-05T01:30:00Z"
- },
- {
-  "kind": "dropped",
+  "kind": "added",
   "id": "1551068",
   "tour": "t24741",
   "what": "Bulgaria Women v Croatia Women",
-  "from": "2026-09-05T08:00:00Z"
+  "to": "2026-09-05T08:00:00Z"
  },
  {
-  "kind": "dropped",
-  "id": "1551077",
-  "tour": "t24742",
-  "what": "Czech Republic Women v Portugal Women",
-  "from": "2026-09-05T14:30:00Z"
+  "kind": "added",
+  "id": "1548895",
+  "tour": "asia_w",
+  "what": "Pakistan Women v Thailand Women",
+  "to": "2026-09-01T14:30:00Z"
  },
  {
-  "kind": "dropped",
-  "id": "1513595",
-  "tour": "t23080",
-  "what": "Lancashire Women v Durham Women",
-  "from": "2026-09-06T09:30:00Z"
+  "kind": "added",
+  "id": "1548896",
+  "tour": "asia_w",
+  "what": "Indonesia Women v Sri Lanka Women",
+  "to": "2026-09-02T14:30:00Z"
  },
  {
-  "kind": "dropped",
-  "id": "1550139",
-  "tour": "t24694",
-  "what": "South Africa A v Bangladesh A",
-  "from": "2026-09-09T07:30:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1552306",
-  "tour": "t24735",
-  "what": "Japan v Hong Kong",
-  "from": "2026-09-19T01:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1564999",
-  "tour": "t8204",
-  "what": "Derbyshire v Gloucestershire",
-  "from": "2027-04-09T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565006",
-  "tour": "t8204",
-  "what": "Lancashire v Leicestershire",
-  "from": "2027-04-23T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565054",
-  "tour": "t8335",
-  "what": "Gloucestershire v Leicestershire",
-  "from": "2027-08-03T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565055",
-  "tour": "t8335",
-  "what": "Worcestershire v Lancashire",
-  "from": "2027-08-03T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565058",
-  "tour": "t8335",
-  "what": "Glamorgan v Kent",
-  "from": "2027-08-04T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565056",
-  "tour": "t8335",
-  "what": "Surrey v Middlesex",
-  "from": "2027-08-04T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565057",
-  "tour": "t8335",
-  "what": "Warwickshire v Durham",
-  "from": "2027-08-04T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565072",
-  "tour": "t8335",
-  "what": "Durham v Kent",
-  "from": "2027-08-08T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565068",
-  "tour": "t8335",
-  "what": "Middlesex v Essex",
-  "from": "2027-08-08T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565076",
-  "tour": "t8335",
-  "what": "Kent v Warwickshire",
-  "from": "2027-08-11T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565077",
-  "tour": "t8335",
-  "what": "Nottinghamshire v Hampshire",
-  "from": "2027-08-11T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565084",
-  "tour": "t8335",
-  "what": "Durham v Worcestershire",
-  "from": "2027-08-13T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565079",
-  "tour": "t8335",
-  "what": "Essex v Nottinghamshire",
-  "from": "2027-08-13T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565083",
-  "tour": "t8335",
-  "what": "Gloucestershire v Glamorgan",
-  "from": "2027-08-13T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565080",
-  "tour": "t8335",
-  "what": "Middlesex v Derbyshire",
-  "from": "2027-08-13T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565082",
-  "tour": "t8335",
-  "what": "Warwickshire v Leicestershire",
-  "from": "2027-08-13T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565087",
-  "tour": "t8335",
-  "what": "Leicestershire v Lancashire",
-  "from": "2027-08-15T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565090",
-  "tour": "t8335",
-  "what": "Sussex v Essex",
-  "from": "2027-08-15T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565094",
-  "tour": "t8335",
-  "what": "Worcestershire v Glamorgan",
-  "from": "2027-08-15T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565096",
-  "tour": "t8335",
-  "what": "Durham v Glamorgan",
-  "from": "2027-08-17T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565097",
-  "tour": "t8335",
-  "what": "Nottinghamshire v Sussex",
-  "from": "2027-08-17T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565098",
-  "tour": "t8335",
-  "what": "Yorkshire v Hampshire",
-  "from": "2027-08-17T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565101",
-  "tour": "t8335",
-  "what": "Nottinghamshire v Surrey",
-  "from": "2027-08-19T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565100",
-  "tour": "t8335",
-  "what": "Yorkshire v Somerset",
-  "from": "2027-08-19T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565104",
-  "tour": "t8335",
-  "what": "Northamptonshire v Gloucestershire",
-  "from": "2027-08-20T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565106",
-  "tour": "t8335",
-  "what": "Sussex v Derbyshire",
-  "from": "2027-08-20T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565103",
-  "tour": "t8335",
-  "what": "Worcestershire v Kent",
-  "from": "2027-08-20T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565115",
-  "tour": "t8335",
-  "what": "Essex v Somerset",
-  "from": "2027-08-24T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565117",
-  "tour": "t8335",
-  "what": "Hampshire v Middlesex",
-  "from": "2027-08-24T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565118",
-  "tour": "t8335",
-  "what": "Lancashire v Kent",
-  "from": "2027-08-24T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565121",
-  "tour": "t8335",
-  "what": "Leicestershire v Worcestershire",
-  "from": "2027-08-24T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565119",
-  "tour": "t8335",
-  "what": "Northamptonshire v Durham",
-  "from": "2027-08-24T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565122",
-  "tour": "t8335",
-  "what": "Surrey v Derbyshire",
-  "from": "2027-08-24T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565116",
-  "tour": "t8335",
-  "what": "Sussex v Yorkshire",
-  "from": "2027-08-24T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565123",
-  "tour": "t8335",
-  "what": "TBA v TBA",
-  "from": "2027-08-27T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565125",
-  "tour": "t8335",
-  "what": "TBA v TBA",
-  "from": "2027-08-29T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565036",
-  "tour": "t8204",
-  "what": "Northamptonshire v Leicestershire",
-  "from": "2027-09-01T10:00:00Z"
+  "kind": "added",
+  "id": "1548897",
+  "tour": "asia_w",
+  "what": "Hong Kong Women v India Women",
+  "to": "2026-09-03T14:30:00Z"
  }
 ]
