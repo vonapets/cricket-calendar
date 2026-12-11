@@ -1086,5 +1086,21 @@
   "short": "Cambodia in Indonesia 2026-27",
   "group": "Discovered",
   "color": "#7a8899"
+ },
+ "21109": {
+  "id": "21109",
+  "key": "t21109",
+  "name": "Hong Kong Women's All Stars T20 Series",
+  "short": "HKG Women's All Stars T20",
+  "group": "Discovered",
+  "color": "#7a8899"
+ },
+ "23106": {
+  "id": "23106",
+  "key": "t23106",
+  "name": "Under-19 Women's T20 Asia Cup",
+  "short": "Under-19 Women's T20 Asia Cup",
+  "group": "Discovered",
+  "color": "#7a8899"
  }
 }
