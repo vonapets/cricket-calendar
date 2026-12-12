@@ -1102,5 +1102,21 @@
   "short": "Under-19 Women's T20 Asia Cup",
   "group": "Discovered",
   "color": "#7a8899"
+ },
+ "24889": {
+  "id": "24889",
+  "key": "t24889",
+  "name": "Mali tour of Gambia 2026/27",
+  "short": "Mali in Gambia 2026-27",
+  "group": "Discovered",
+  "color": "#7a8899"
+ },
+ "8044": {
+  "id": "8044",
+  "key": "t8044",
+  "name": "Big Bash League",
+  "short": "BBL",
+  "group": "Discovered",
+  "color": "#7a8899"
  }
 }
