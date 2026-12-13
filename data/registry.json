@@ -1118,5 +1118,13 @@
   "short": "BBL",
   "group": "Discovered",
   "color": "#7a8899"
+ },
+ "8890": {
+  "id": "8890",
+  "key": "t8890",
+  "name": "Vijay Hazare Trophy",
+  "short": "Vijay Hazare Trophy",
+  "group": "Discovered",
+  "color": "#7a8899"
  }
 }
