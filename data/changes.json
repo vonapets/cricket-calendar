@@ -1,1353 +1,311 @@
 [
  {
   "kind": "added",
-  "id": "1554123",
-  "tour": "t22562",
-  "what": "Easterns Women v North West Women",
-  "to": "2026-10-11T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1554122",
-  "tour": "t22562",
-  "what": "Kei Women v Northern Cape Women",
-  "to": "2026-10-11T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1554125",
-  "tour": "t22562",
-  "what": "KwaZulu-Natal Inland Women v Mpumalanga Women",
-  "to": "2026-10-18T07:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1554124",
-  "tour": "t22562",
-  "what": "Border Women v Boland Women",
-  "to": "2026-10-18T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1554127",
-  "tour": "t22562",
-  "what": "Limpopo Women v North West Women",
-  "to": "2026-10-25T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1554126",
-  "tour": "t22562",
-  "what": "Northern Cape Women v Free State Women",
-  "to": "2026-10-25T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1554129",
-  "tour": "t22562",
-  "what": "Mpumalanga Women v Easterns Women",
-  "to": "2026-11-08T07:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1554128",
-  "tour": "t22562",
-  "what": "Boland Women v Kei Women",
-  "to": "2026-11-08T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1554130",
-  "tour": "t22562",
-  "what": "Free State Women v Border Women",
-  "to": "2026-11-15T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1554131",
-  "tour": "t22562",
-  "what": "North West Women v KwaZulu-Natal Inland Women",
-  "to": "2026-11-15T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556688",
-  "tour": "t24139",
-  "what": "Brampton Blitz v Toronto Sixers",
-  "to": "2026-09-30T20:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1554412",
-  "tour": "t19439",
-  "what": "Namibia v United Arab Emirates",
-  "to": "2026-10-09T15:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1554553",
-  "tour": "t1554524",
-  "what": "Bhutan v Thailand",
-  "to": "2026-10-14T06:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1554584",
-  "tour": "t1554562",
-  "what": "Nigeria A v Sierra Leone",
-  "to": "2026-09-21T09:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1554588",
-  "tour": "t1554562",
-  "what": "Nigeria A v Ghana",
-  "to": "2026-09-23T13:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1553794",
-  "tour": "t8836",
-  "what": "Khan Research Laboratories v State Bank of Pakistan",
-  "to": "2026-10-06T05:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1565067",
-  "tour": "t8335",
-  "what": "Hampshire v Sussex",
-  "to": "2027-08-08T10:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1565086",
-  "tour": "t8335",
-  "what": "Surrey v Hampshire",
-  "to": "2027-08-13T10:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1535506",
-  "tour": "slt20",
-  "what": "Kurunegala Youth Cricket Club v Colombo Cricket Club",
-  "to": "2026-09-05T04:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1521220",
-  "tour": "hun_w",
-  "what": "Birmingham Phoenix (Women) v Sunrisers Leeds (Women)",
-  "to": "2026-08-07T14:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546812",
-  "tour": "t8890",
-  "what": "Assam v Keralam",
-  "to": "2026-12-14T03:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546813",
-  "tour": "t8890",
-  "what": "Karnataka v Tripura",
-  "to": "2026-12-14T03:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546814",
-  "tour": "t8890",
-  "what": "Puducherry v Odisha",
-  "to": "2026-12-14T03:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546815",
-  "tour": "t8890",
-  "what": "Uttar Pradesh v Bengal",
-  "to": "2026-12-14T03:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546818",
-  "tour": "t8890",
-  "what": "Arunachal Pradesh v Manipur",
-  "to": "2026-12-14T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546800",
-  "tour": "t8890",
-  "what": "Baroda v Vidarbha",
-  "to": "2026-12-14T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546810",
-  "tour": "t8890",
-  "what": "Chandigarh v Rajasthan",
-  "to": "2026-12-14T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546811",
-  "tour": "t8890",
-  "what": "Goa v Delhi",
-  "to": "2026-12-14T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546804",
-  "tour": "t8890",
-  "what": "Haryana v Hyderabad (India)",
-  "to": "2026-12-14T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546805",
-  "tour": "t8890",
-  "what": "Jammu & Kashmir v Gujarat",
-  "to": "2026-12-14T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546803",
-  "tour": "t8890",
-  "what": "Madhya Pradesh v Andhra",
-  "to": "2026-12-14T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546808",
-  "tour": "t8890",
-  "what": "Maharashtra v Chhattisgarh",
-  "to": "2026-12-14T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546817",
-  "tour": "t8890",
-  "what": "Meghalaya v Nagaland",
-  "to": "2026-12-14T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546809",
-  "tour": "t8890",
-  "what": "Punjab v Himachal Pradesh",
-  "to": "2026-12-14T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546801",
-  "tour": "t8890",
-  "what": "Railways v Uttarakhand",
-  "to": "2026-12-14T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546806",
-  "tour": "t8890",
-  "what": "Saurashtra v Jharkhand",
-  "to": "2026-12-14T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546807",
-  "tour": "t8890",
-  "what": "Services v Mumbai",
-  "to": "2026-12-14T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546816",
-  "tour": "t8890",
-  "what": "Sikkim v Mizoram",
-  "to": "2026-12-14T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546802",
-  "tour": "t8890",
-  "what": "Tamil Nadu v Bihar",
-  "to": "2026-12-14T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546834",
-  "tour": "t8890",
-  "what": "Assam v Odisha",
-  "to": "2026-12-16T03:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546831",
-  "tour": "t8890",
-  "what": "Karnataka v Bengal",
-  "to": "2026-12-16T03:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546832",
-  "tour": "t8890",
-  "what": "Tripura v Puducherry",
-  "to": "2026-12-16T03:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546833",
-  "tour": "t8890",
-  "what": "Uttar Pradesh v Keralam",
-  "to": "2026-12-16T03:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546822",
-  "tour": "t8890",
-  "what": "Baroda v Bihar",
-  "to": "2026-12-16T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546829",
-  "tour": "t8890",
-  "what": "Goa v Chhattisgarh",
-  "to": "2026-12-16T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546824",
-  "tour": "t8890",
-  "what": "Gujarat v Saurashtra",
-  "to": "2026-12-16T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546826",
-  "tour": "t8890",
-  "what": "Haryana v Jharkhand",
-  "to": "2026-12-16T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546828",
-  "tour": "t8890",
-  "what": "Himachal Pradesh v Chandigarh",
-  "to": "2026-12-16T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546823",
-  "tour": "t8890",
-  "what": "Jammu & Kashmir v Mumbai",
-  "to": "2026-12-16T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546821",
-  "tour": "t8890",
-  "what": "Madhya Pradesh v Vidarbha",
-  "to": "2026-12-16T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546830",
-  "tour": "t8890",
-  "what": "Maharashtra v Rajasthan",
-  "to": "2026-12-16T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546836",
-  "tour": "t8890",
-  "what": "Meghalaya v Mizoram",
-  "to": "2026-12-16T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546835",
-  "tour": "t8890",
-  "what": "Nagaland v Arunachal Pradesh",
-  "to": "2026-12-16T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546827",
-  "tour": "t8890",
-  "what": "Punjab v Delhi",
-  "to": "2026-12-16T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546819",
-  "tour": "t8890",
-  "what": "Railways v Andhra",
-  "to": "2026-12-16T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546825",
-  "tour": "t8890",
-  "what": "Services v Hyderabad (India)",
-  "to": "2026-12-16T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546837",
-  "tour": "t8890",
-  "what": "Sikkim v Manipur",
-  "to": "2026-12-16T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546820",
-  "tour": "t8890",
-  "what": "Uttarakhand v Tamil Nadu",
-  "to": "2026-12-16T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546853",
-  "tour": "t8890",
-  "what": "Bengal v Odisha",
-  "to": "2026-12-19T03:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546851",
-  "tour": "t8890",
-  "what": "Karnataka v Assam",
-  "to": "2026-12-19T03:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546854",
-  "tour": "t8890",
-  "what": "Nagaland v Sikkim",
-  "to": "2026-12-19T03:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546852",
-  "tour": "t8890",
-  "what": "Tripura v Keralam",
-  "to": "2026-12-19T03:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546841",
-  "tour": "t8890",
-  "what": "Andhra v Bihar",
-  "to": "2026-12-19T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546846",
-  "tour": "t8890",
-  "what": "Chandigarh v Goa",
-  "to": "2026-12-19T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546849",
-  "tour": "t8890",
-  "what": "Delhi v Rajasthan",
-  "to": "2026-12-19T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546844",
-  "tour": "t8890",
-  "what": "Gujarat v Hyderabad (India)",
-  "to": "2026-12-19T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546848",
-  "tour": "t8890",
-  "what": "Himachal Pradesh v Chhattisgarh",
-  "to": "2026-12-19T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546843",
-  "tour": "t8890",
-  "what": "Jammu & Kashmir v Haryana",
-  "to": "2026-12-19T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546856",
-  "tour": "t8890",
-  "what": "Meghalaya v Arunachal Pradesh",
-  "to": "2026-12-19T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546855",
-  "tour": "t8890",
-  "what": "Mizoram v Manipur",
-  "to": "2026-12-19T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546845",
-  "tour": "t8890",
-  "what": "Mumbai v Jharkhand",
-  "to": "2026-12-19T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546850",
-  "tour": "t8890",
-  "what": "Puducherry v Uttar Pradesh",
-  "to": "2026-12-19T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546847",
-  "tour": "t8890",
-  "what": "Punjab v Maharashtra",
-  "to": "2026-12-19T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546839",
-  "tour": "t8890",
-  "what": "Railways v Baroda",
-  "to": "2026-12-19T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546842",
-  "tour": "t8890",
-  "what": "Saurashtra v Services",
-  "to": "2026-12-19T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546838",
-  "tour": "t8890",
-  "what": "Tamil Nadu v Madhya Pradesh",
-  "to": "2026-12-19T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546840",
-  "tour": "t8890",
-  "what": "Uttarakhand v Vidarbha",
-  "to": "2026-12-19T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546869",
-  "tour": "t8890",
-  "what": "Karnataka v Keralam",
-  "to": "2026-12-21T03:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546871",
-  "tour": "t8890",
-  "what": "Puducherry v Bengal",
-  "to": "2026-12-21T03:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546872",
-  "tour": "t8890",
-  "what": "Tripura v Assam",
-  "to": "2026-12-21T03:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546870",
-  "tour": "t8890",
-  "what": "Uttar Pradesh v Odisha",
-  "to": "2026-12-21T03:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546873",
-  "tour": "t8890",
-  "what": "Arunachal Pradesh v Mizoram",
-  "to": "2026-12-21T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546867",
-  "tour": "t8890",
-  "what": "Chandigarh v Delhi",
-  "to": "2026-12-21T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546866",
-  "tour": "t8890",
-  "what": "Goa v Rajasthan",
-  "to": "2026-12-21T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546864",
-  "tour": "t8890",
-  "what": "Gujarat v Haryana",
-  "to": "2026-12-21T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546868",
-  "tour": "t8890",
-  "what": "Himachal Pradesh v Maharashtra",
-  "to": "2026-12-21T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546861",
-  "tour": "t8890",
-  "what": "Jammu & Kashmir v Hyderabad (India)",
-  "to": "2026-12-21T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546858",
-  "tour": "t8890",
-  "what": "Madhya Pradesh v Bihar",
-  "to": "2026-12-21T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546875",
-  "tour": "t8890",
-  "what": "Meghalaya v Sikkim",
-  "to": "2026-12-21T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546874",
-  "tour": "t8890",
-  "what": "Nagaland v Manipur",
-  "to": "2026-12-21T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546865",
-  "tour": "t8890",
-  "what": "Punjab v Chhattisgarh",
-  "to": "2026-12-21T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546857",
-  "tour": "t8890",
-  "what": "Railways v Vidarbha",
-  "to": "2026-12-21T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546863",
-  "tour": "t8890",
-  "what": "Saurashtra v Mumbai",
-  "to": "2026-12-21T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546862",
-  "tour": "t8890",
-  "what": "Services v Jharkhand",
-  "to": "2026-12-21T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546859",
-  "tour": "t8890",
-  "what": "Tamil Nadu v Andhra",
-  "to": "2026-12-21T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546860",
-  "tour": "t8890",
-  "what": "Uttarakhand v Baroda",
-  "to": "2026-12-21T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546889",
-  "tour": "t8890",
-  "what": "Bengal v Keralam",
-  "to": "2026-12-24T03:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546891",
-  "tour": "t8890",
-  "what": "Karnataka v Puducherry",
-  "to": "2026-12-24T03:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546888",
-  "tour": "t8890",
-  "what": "Tripura v Odisha",
-  "to": "2026-12-24T03:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546890",
-  "tour": "t8890",
-  "what": "Uttar Pradesh v Assam",
-  "to": "2026-12-24T03:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546877",
-  "tour": "t8890",
-  "what": "Andhra v Vidarbha",
-  "to": "2026-12-24T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546893",
-  "tour": "t8890",
-  "what": "Arunachal Pradesh v Sikkim",
-  "to": "2026-12-24T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546885",
-  "tour": "t8890",
-  "what": "Delhi v Chhattisgarh",
-  "to": "2026-12-24T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546886",
-  "tour": "t8890",
-  "what": "Goa v Maharashtra",
-  "to": "2026-12-24T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546880",
-  "tour": "t8890",
-  "what": "Gujarat v Jharkhand",
-  "to": "2026-12-24T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546884",
-  "tour": "t8890",
-  "what": "Himachal Pradesh v Rajasthan",
-  "to": "2026-12-24T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546883",
-  "tour": "t8890",
-  "what": "Jammu & Kashmir v Saurashtra",
-  "to": "2026-12-24T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546878",
-  "tour": "t8890",
-  "what": "Madhya Pradesh v Baroda",
-  "to": "2026-12-24T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546892",
-  "tour": "t8890",
-  "what": "Meghalaya v Manipur",
-  "to": "2026-12-24T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546881",
-  "tour": "t8890",
-  "what": "Mumbai v Hyderabad (India)",
-  "to": "2026-12-24T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546894",
-  "tour": "t8890",
-  "what": "Nagaland v Mizoram",
-  "to": "2026-12-24T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546887",
-  "tour": "t8890",
-  "what": "Punjab v Chandigarh",
-  "to": "2026-12-24T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546879",
-  "tour": "t8890",
-  "what": "Railways v Tamil Nadu",
-  "to": "2026-12-24T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546882",
-  "tour": "t8890",
-  "what": "Services v Haryana",
-  "to": "2026-12-24T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546876",
-  "tour": "t8890",
-  "what": "Uttarakhand v Bihar",
-  "to": "2026-12-24T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546910",
-  "tour": "t8890",
-  "what": "Karnataka v Uttar Pradesh",
-  "to": "2026-12-27T03:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546908",
-  "tour": "t8890",
-  "what": "Keralam v Odisha",
-  "to": "2026-12-27T03:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546907",
-  "tour": "t8890",
-  "what": "Puducherry v Assam",
-  "to": "2026-12-27T03:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546909",
-  "tour": "t8890",
-  "what": "Tripura v Bengal",
-  "to": "2026-12-27T03:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546903",
-  "tour": "t8890",
-  "what": "Chandigarh v Maharashtra",
-  "to": "2026-12-27T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546904",
-  "tour": "t8890",
-  "what": "Chhattisgarh v Rajasthan",
-  "to": "2026-12-27T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546901",
-  "tour": "t8890",
-  "what": "Gujarat v Mumbai",
-  "to": "2026-12-27T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546905",
-  "tour": "t8890",
-  "what": "Himachal Pradesh v Delhi",
-  "to": "2026-12-27T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546900",
-  "tour": "t8890",
-  "what": "Hyderabad (India) v Jharkhand",
-  "to": "2026-12-27T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546902",
-  "tour": "t8890",
-  "what": "Jammu & Kashmir v Services",
-  "to": "2026-12-27T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546906",
-  "tour": "t8890",
-  "what": "Punjab v Goa",
-  "to": "2026-12-27T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546898",
-  "tour": "t8890",
-  "what": "Railways v Madhya Pradesh",
-  "to": "2026-12-27T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546899",
-  "tour": "t8890",
-  "what": "Saurashtra v Haryana",
-  "to": "2026-12-27T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546895",
-  "tour": "t8890",
-  "what": "Tamil Nadu v Baroda",
-  "to": "2026-12-27T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546911",
-  "tour": "t8890",
-  "what": "TBA v TBA",
-  "to": "2026-12-27T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546897",
-  "tour": "t8890",
-  "what": "Uttarakhand v Andhra",
-  "to": "2026-12-27T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546896",
-  "tour": "t8890",
-  "what": "Vidarbha v Bihar",
-  "to": "2026-12-27T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546925",
-  "tour": "t8890",
-  "what": "Assam v Bengal",
-  "to": "2026-12-29T03:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546926",
-  "tour": "t8890",
-  "what": "Karnataka v Odisha",
-  "to": "2026-12-29T03:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546927",
-  "tour": "t8890",
-  "what": "Puducherry v Keralam",
-  "to": "2026-12-29T03:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546924",
-  "tour": "t8890",
-  "what": "Tripura v Uttar Pradesh",
-  "to": "2026-12-29T03:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546913",
-  "tour": "t8890",
-  "what": "Baroda v Andhra",
-  "to": "2026-12-29T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546920",
-  "tour": "t8890",
-  "what": "Chandigarh v Chhattisgarh",
-  "to": "2026-12-29T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546916",
-  "tour": "t8890",
-  "what": "Gujarat v Services",
-  "to": "2026-12-29T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546917",
-  "tour": "t8890",
-  "what": "Haryana v Mumbai",
-  "to": "2026-12-29T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546921",
-  "tour": "t8890",
-  "what": "Himachal Pradesh v Goa",
-  "to": "2026-12-29T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546918",
-  "tour": "t8890",
-  "what": "Jammu & Kashmir v Jharkhand",
-  "to": "2026-12-29T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546922",
-  "tour": "t8890",
-  "what": "Maharashtra v Delhi",
-  "to": "2026-12-29T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546923",
-  "tour": "t8890",
-  "what": "Punjab v Rajasthan",
-  "to": "2026-12-29T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546914",
-  "tour": "t8890",
-  "what": "Railways v Bihar",
-  "to": "2026-12-29T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546919",
-  "tour": "t8890",
-  "what": "Saurashtra v Hyderabad (India)",
-  "to": "2026-12-29T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546915",
-  "tour": "t8890",
-  "what": "Tamil Nadu v Vidarbha",
-  "to": "2026-12-29T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546912",
-  "tour": "t8890",
-  "what": "Uttarakhand v Madhya Pradesh",
-  "to": "2026-12-29T03:30:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1547407",
-  "tour": "t8832",
-  "what": "Badureliya Sports Club v Bloomfield Cricket and Athletic Club",
-  "from": "2026-08-10T04:15:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1547405",
-  "tour": "t8832",
-  "what": "Colts Cricket Club v Sinhalese Sports Club",
-  "from": "2026-08-10T04:15:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1547402",
-  "tour": "t8832",
-  "what": "Kurunegala Youth Cricket Club v Tamil Union Cricket and Athletic Club",
-  "from": "2026-08-10T04:15:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1547406",
-  "tour": "t8832",
-  "what": "Nondescripts Cricket Club v Burgher Recreation Club",
-  "from": "2026-08-10T04:15:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1547403",
-  "tour": "t8832",
-  "what": "Nugegoda Sports Welfare Club v Moors Sports Club",
-  "from": "2026-08-10T04:15:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1547412",
-  "tour": "t8832",
-  "what": "Badureliya Sports Club v Colts Cricket Club",
-  "from": "2026-08-14T04:15:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1547410",
-  "tour": "t8832",
-  "what": "Panadura Sports Club v Moors Sports Club",
-  "from": "2026-08-14T04:15:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1547411",
-  "tour": "t8832",
-  "what": "Sinhalese Sports Club v Police Sports Club",
-  "from": "2026-08-14T04:15:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1547417",
-  "tour": "t8832",
-  "what": "Burgher Recreation Club v Police Sports Club",
-  "from": "2026-08-18T04:15:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1547419",
-  "tour": "t8832",
-  "what": "Colts Cricket Club v Nondescripts Cricket Club",
-  "from": "2026-08-18T04:15:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1547415",
-  "tour": "t8832",
-  "what": "Kurunegala Youth Cricket Club v Ace Capital Cricket Club",
-  "from": "2026-08-18T04:15:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1547418",
-  "tour": "t8832",
-  "what": "Sinhalese Sports Club v Badureliya Sports Club",
-  "from": "2026-08-18T04:15:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1535528",
-  "tour": "slt20",
-  "what": "Police Sports Club v Kurunegala Youth Cricket Club",
-  "from": "2026-08-20T08:30:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1547420",
-  "tour": "t8832",
-  "what": "Ace Capital Cricket Club v Colombo Cricket Club",
-  "from": "2026-08-21T04:15:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1547421",
-  "tour": "t8832",
-  "what": "Nugegoda Sports Welfare Club v Panadura Sports Club",
-  "from": "2026-08-21T04:15:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1547422",
-  "tour": "t8832",
-  "what": "Moors Sports Club v Kurunegala Youth Cricket Club",
-  "from": "2026-08-22T04:15:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1547423",
-  "tour": "t8832",
-  "what": "Police Sports Club v Badureliya Sports Club",
-  "from": "2026-08-22T04:15:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1547426",
-  "tour": "t8832",
-  "what": "Nugegoda Sports Welfare Club v Kurunegala Youth Cricket Club",
-  "from": "2026-08-25T04:15:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1549526",
-  "tour": "t1549518",
-  "what": "Namibia v Zimbabwe",
-  "from": "2026-08-31T12:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1547440",
-  "tour": "t8832",
-  "what": "Ace Capital Cricket Club v Nugegoda Sports Welfare Club",
-  "from": "2026-09-03T04:15:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1547442",
-  "tour": "t8832",
-  "what": "Bloomfield Cricket and Athletic Club v Sinhalese Sports Club",
-  "from": "2026-09-03T04:15:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1547443",
-  "tour": "t8832",
-  "what": "Burgher Recreation Club v Badureliya Sports Club",
-  "from": "2026-09-03T04:15:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1547438",
-  "tour": "t8832",
-  "what": "Colombo Cricket Club v Tamil Union Cricket and Athletic Club",
-  "from": "2026-09-03T04:15:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1547439",
-  "tour": "t8832",
-  "what": "Panadura Sports Club v Kurunegala Youth Cricket Club",
-  "from": "2026-09-03T04:15:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1547441",
-  "tour": "t8832",
-  "what": "Police Sports Club v Colts Cricket Club",
-  "from": "2026-09-03T04:15:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1549528",
-  "tour": "t1549518",
-  "what": "Namibia v Zimbabwe",
-  "from": "2026-09-03T12:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1551078",
-  "tour": "t24742",
-  "what": "Belgium Women v Portugal Women",
-  "from": "2026-09-06T07:30:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1513596",
-  "tour": "t23080",
-  "what": "The Blaze Women v Somerset Women",
-  "from": "2026-09-06T09:30:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1549963",
-  "tour": "acc_pc",
-  "what": "Kuwait v Qatar",
-  "from": "2026-09-07T01:30:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1547444",
-  "tour": "t8832",
-  "what": "Colombo Cricket Club v Sinhalese Sports Club",
-  "from": "2026-09-07T04:15:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1547445",
-  "tour": "t8832",
-  "what": "Moors Sports Club v Colts Cricket Club",
-  "from": "2026-09-07T04:15:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1549964",
-  "tour": "acc_pc",
-  "what": "Hong Kong v Nepal",
-  "from": "2026-09-08T01:30:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1547446",
-  "tour": "t8832",
-  "what": "Moors Sports Club v Sinhalese Sports Club",
-  "from": "2026-09-11T09:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1513603",
-  "tour": "t23080",
-  "what": "Durham Women v Warwickshire Women",
-  "from": "2026-09-12T09:30:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1535540",
-  "tour": "slt20",
-  "what": "Tamil Union Cricket and Athletic Club v Colombo Cricket Club",
-  "from": "2026-09-13T13:30:00Z"
- },
- {
-  "kind": "dropped",
   "id": "1552896",
   "tour": "t24681",
   "what": "Malaysia v United Arab Emirates",
-  "from": "2026-09-16T02:00:00Z"
+  "to": "2026-09-16T02:00:00Z"
  },
  {
-  "kind": "dropped",
+  "kind": "added",
+  "id": "1549963",
+  "tour": "acc_pc",
+  "what": "Kuwait v Qatar",
+  "to": "2026-09-07T01:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1549964",
+  "tour": "acc_pc",
+  "what": "Hong Kong v Nepal",
+  "to": "2026-09-08T01:30:00Z"
+ },
+ {
+  "kind": "added",
   "id": "1551339",
   "tour": "t18479",
   "what": "Pamir Legends v Mah-e-Par Stars",
-  "from": "2026-09-16T05:30:00Z"
+  "to": "2026-09-16T05:30:00Z"
  },
  {
-  "kind": "dropped",
-  "id": "1513607",
-  "tour": "t23080",
-  "what": "Hampshire Women v The Blaze Women",
-  "from": "2026-09-19T09:30:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565030",
-  "tour": "t8204",
-  "what": "Lancashire v Middlesex",
-  "from": "2027-07-20T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565054",
-  "tour": "t8335",
-  "what": "Gloucestershire v Leicestershire",
-  "from": "2027-08-03T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565062",
-  "tour": "t8335",
-  "what": "Derbyshire v Essex",
-  "from": "2027-08-06T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565064",
-  "tour": "t8335",
-  "what": "Gloucestershire v Worcestershire",
-  "from": "2027-08-06T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565065",
-  "tour": "t8335",
-  "what": "Leicestershire v Durham",
-  "from": "2027-08-06T10:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1565061",
-  "tour": "t8335",
-  "what": "Somerset v Hampshire",
-  "from": "2027-08-06T10:00:00Z"
- },
- {
-  "kind": "dropped",
+  "kind": "added",
   "id": "1564979",
   "tour": "cc1",
   "what": "Essex v Nottinghamshire",
-  "from": "2027-09-01T10:00:00Z"
+  "to": "2027-09-01T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565030",
+  "tour": "t8204",
+  "what": "Lancashire v Middlesex",
+  "to": "2027-07-20T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1513596",
+  "tour": "t23080",
+  "what": "The Blaze Women v Somerset Women",
+  "to": "2026-09-06T09:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1513603",
+  "tour": "t23080",
+  "what": "Durham Women v Warwickshire Women",
+  "to": "2026-09-12T09:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1513607",
+  "tour": "t23080",
+  "what": "Hampshire Women v The Blaze Women",
+  "to": "2026-09-19T09:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1549528",
+  "tour": "t1549518",
+  "what": "Namibia v Zimbabwe",
+  "to": "2026-09-03T12:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1547407",
+  "tour": "t8832",
+  "what": "Badureliya Sports Club v Bloomfield Cricket and Athletic Club",
+  "to": "2026-08-10T04:15:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1547405",
+  "tour": "t8832",
+  "what": "Colts Cricket Club v Sinhalese Sports Club",
+  "to": "2026-08-10T04:15:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1547402",
+  "tour": "t8832",
+  "what": "Kurunegala Youth Cricket Club v Tamil Union Cricket and Athletic Club",
+  "to": "2026-08-10T04:15:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1547406",
+  "tour": "t8832",
+  "what": "Nondescripts Cricket Club v Burgher Recreation Club",
+  "to": "2026-08-10T04:15:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1547403",
+  "tour": "t8832",
+  "what": "Nugegoda Sports Welfare Club v Moors Sports Club",
+  "to": "2026-08-10T04:15:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1547412",
+  "tour": "t8832",
+  "what": "Badureliya Sports Club v Colts Cricket Club",
+  "to": "2026-08-14T04:15:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1547410",
+  "tour": "t8832",
+  "what": "Panadura Sports Club v Moors Sports Club",
+  "to": "2026-08-14T04:15:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1547411",
+  "tour": "t8832",
+  "what": "Sinhalese Sports Club v Police Sports Club",
+  "to": "2026-08-14T04:15:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1547417",
+  "tour": "t8832",
+  "what": "Burgher Recreation Club v Police Sports Club",
+  "to": "2026-08-18T04:15:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1547419",
+  "tour": "t8832",
+  "what": "Colts Cricket Club v Nondescripts Cricket Club",
+  "to": "2026-08-18T04:15:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1547415",
+  "tour": "t8832",
+  "what": "Kurunegala Youth Cricket Club v Ace Capital Cricket Club",
+  "to": "2026-08-18T04:15:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1547418",
+  "tour": "t8832",
+  "what": "Sinhalese Sports Club v Badureliya Sports Club",
+  "to": "2026-08-18T04:15:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1547420",
+  "tour": "t8832",
+  "what": "Ace Capital Cricket Club v Colombo Cricket Club",
+  "to": "2026-08-21T04:15:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1547421",
+  "tour": "t8832",
+  "what": "Nugegoda Sports Welfare Club v Panadura Sports Club",
+  "to": "2026-08-21T04:15:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1547422",
+  "tour": "t8832",
+  "what": "Moors Sports Club v Kurunegala Youth Cricket Club",
+  "to": "2026-08-22T04:15:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1547423",
+  "tour": "t8832",
+  "what": "Police Sports Club v Badureliya Sports Club",
+  "to": "2026-08-22T04:15:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1547426",
+  "tour": "t8832",
+  "what": "Nugegoda Sports Welfare Club v Kurunegala Youth Cricket Club",
+  "to": "2026-08-25T04:15:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1547440",
+  "tour": "t8832",
+  "what": "Ace Capital Cricket Club v Nugegoda Sports Welfare Club",
+  "to": "2026-09-03T04:15:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1547442",
+  "tour": "t8832",
+  "what": "Bloomfield Cricket and Athletic Club v Sinhalese Sports Club",
+  "to": "2026-09-03T04:15:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1547443",
+  "tour": "t8832",
+  "what": "Burgher Recreation Club v Badureliya Sports Club",
+  "to": "2026-09-03T04:15:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1547438",
+  "tour": "t8832",
+  "what": "Colombo Cricket Club v Tamil Union Cricket and Athletic Club",
+  "to": "2026-09-03T04:15:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1547439",
+  "tour": "t8832",
+  "what": "Panadura Sports Club v Kurunegala Youth Cricket Club",
+  "to": "2026-09-03T04:15:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1547441",
+  "tour": "t8832",
+  "what": "Police Sports Club v Colts Cricket Club",
+  "to": "2026-09-03T04:15:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1547444",
+  "tour": "t8832",
+  "what": "Colombo Cricket Club v Sinhalese Sports Club",
+  "to": "2026-09-07T04:15:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1547445",
+  "tour": "t8832",
+  "what": "Moors Sports Club v Colts Cricket Club",
+  "to": "2026-09-07T04:15:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1547446",
+  "tour": "t8832",
+  "what": "Moors Sports Club v Sinhalese Sports Club",
+  "to": "2026-09-11T09:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565054",
+  "tour": "t8335",
+  "what": "Gloucestershire v Leicestershire",
+  "to": "2027-08-03T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565062",
+  "tour": "t8335",
+  "what": "Derbyshire v Essex",
+  "to": "2027-08-06T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565064",
+  "tour": "t8335",
+  "what": "Gloucestershire v Worcestershire",
+  "to": "2027-08-06T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565065",
+  "tour": "t8335",
+  "what": "Leicestershire v Durham",
+  "to": "2027-08-06T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1565061",
+  "tour": "t8335",
+  "what": "Somerset v Hampshire",
+  "to": "2027-08-06T10:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1535540",
+  "tour": "slt20",
+  "what": "Tamil Union Cricket and Athletic Club v Colombo Cricket Club",
+  "to": "2026-09-13T13:30:00Z"
+ },
+ {
+  "kind": "moved",
+  "id": "1566122",
+  "tour": "t23106",
+  "what": "United Arab Emirates Women Under-19s v Sri Lanka Women Under-19s",
+  "from": "2026-12-14T04:30:00Z",
+  "to": "2026-12-14T05:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1535519",
+  "tour": "slt20",
+  "what": "Panadura Sports Club v Bloomfield Cricket and Athletic Club",
+  "from": "2026-08-16T08:30:00Z"
  }
 ]
