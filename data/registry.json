@@ -1126,5 +1126,21 @@
   "short": "Vijay Hazare Trophy",
   "group": "Discovered",
   "color": "#7a8899"
+ },
+ "24887": {
+  "id": "24887",
+  "key": "t24887",
+  "name": "Australia Women tour of Sri Lanka 2026/27",
+  "short": "Australia Women in Sri Lanka 2026-27",
+  "group": "Discovered",
+  "color": "#7a8899"
+ },
+ "1565655": {
+  "id": "1565655",
+  "key": "t1565655",
+  "name": "Bhutan Tri-Nation T20I Series 2026/27",
+  "short": "Bhutan Tri-Nation ",
+  "group": "Discovered",
+  "color": "#7a8899"
  }
 }
