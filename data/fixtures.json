@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T11:32:59Z",
+ "generated_at": "2026-12-15T17:07:21Z",
  "source": "ESPN public cricket feed (site.api.espn.com)",
  "window_start": "2026-08-01",
  "window_end": "2027-12-31",
@@ -81,6 +81,25 @@
    "planned": false
   },
   {
+   "key": "t24231",
+   "id": "24231",
+   "name": "Bangladesh tour of Australia 2026",
+   "short": "BAN in AUS",
+   "group": "International",
+   "color": "#a8321f",
+   "start": "2026-08-06",
+   "end": "2026-08-22",
+   "matches": 3,
+   "india": false,
+   "world": false,
+   "formats": [
+    "Test"
+   ],
+   "in_india": false,
+   "tier": "major",
+   "planned": false
+  },
+  {
    "key": "cpl",
    "id": "8623",
    "name": "Caribbean Premier League",
@@ -138,25 +157,6 @@
    "planned": false
   },
   {
-   "key": "t24231",
-   "id": "24231",
-   "name": "Bangladesh tour of Australia 2026",
-   "short": "BAN in AUS",
-   "group": "International",
-   "color": "#a8321f",
-   "start": "2026-08-13",
-   "end": "2026-08-22",
-   "matches": 2,
-   "india": false,
-   "world": false,
-   "formats": [
-    "Test"
-   ],
-   "in_india": false,
-   "tier": "major",
-   "planned": false
-  },
-  {
    "key": "t23806",
    "id": "23806",
    "name": "Pakistan tour of England 2026",
@@ -182,9 +182,9 @@
    "short": "Second Eleven Championship",
    "group": "Discovered",
    "color": "#7a8899",
-   "start": "2026-08-17",
+   "start": "2026-08-18",
    "end": "2026-09-08",
-   "matches": 13,
+   "matches": 16,
    "india": false,
    "world": false,
    "formats": [
@@ -203,7 +203,7 @@
    "color": "#7a8899",
    "start": "2026-08-19",
    "end": "2026-09-19",
-   "matches": 26,
+   "matches": 20,
    "india": false,
    "world": false,
    "formats": [
@@ -357,7 +357,7 @@
    "color": "#c8801a",
    "start": "2026-08-30",
    "end": "2026-09-12",
-   "matches": 18,
+   "matches": 19,
    "india": false,
    "world": false,
    "formats": [
@@ -395,7 +395,7 @@
    "color": "#7a8899",
    "start": "2026-08-31",
    "end": "2026-09-17",
-   "matches": 9,
+   "matches": 8,
    "india": false,
    "world": false,
    "formats": [
@@ -493,7 +493,7 @@
    "color": "#7a8899",
    "start": "2026-09-05",
    "end": "2026-09-17",
-   "matches": 8,
+   "matches": 7,
    "india": false,
    "world": false,
    "formats": [
@@ -870,6 +870,25 @@
    "planned": false
   },
   {
+   "key": "t18940",
+   "id": "18940",
+   "name": "South American Women's Championships",
+   "short": "SAW Championships",
+   "group": "Discovered",
+   "color": "#7a8899",
+   "start": "2026-09-23",
+   "end": "2026-09-27",
+   "matches": 7,
+   "india": false,
+   "world": false,
+   "formats": [
+    "T20"
+   ],
+   "in_india": false,
+   "tier": "minor",
+   "planned": false
+  },
+  {
    "key": "t22547",
    "id": "22547",
    "name": "Asian Games Men's Cricket Competition",
@@ -906,25 +925,6 @@
    ],
    "in_india": false,
    "tier": "major",
-   "planned": false
-  },
-  {
-   "key": "t18940",
-   "id": "18940",
-   "name": "South American Women's Championships",
-   "short": "SAW Championships",
-   "group": "Discovered",
-   "color": "#7a8899",
-   "start": "2026-09-24",
-   "end": "2026-09-27",
-   "matches": 5,
-   "india": false,
-   "world": false,
-   "formats": [
-    "T20"
-   ],
-   "in_india": false,
-   "tier": "minor",
    "planned": false
   },
   {
@@ -1177,25 +1177,6 @@
    "planned": false
   },
   {
-   "key": "t1554524",
-   "id": "1554524",
-   "name": "ICC Men's T20 World Cup Sub Regional Asia Qualifier A 2026/27",
-   "short": "ICC Men's T20 Worl",
-   "group": "Discovered",
-   "color": "#7a8899",
-   "start": "2026-10-05",
-   "end": "2026-10-14",
-   "matches": 11,
-   "india": false,
-   "world": true,
-   "formats": [
-    "T20"
-   ],
-   "in_india": false,
-   "tier": "major",
-   "planned": false
-  },
-  {
    "key": "t24276",
    "id": "24276",
    "name": "Bangladesh Women tour of Australia 2026/27",
@@ -1222,8 +1203,8 @@
    "group": "Discovered",
    "color": "#7a8899",
    "start": "2026-10-06",
-   "end": "2026-12-03",
-   "matches": 18,
+   "end": "2027-03-25",
+   "matches": 31,
    "india": false,
    "world": false,
    "formats": [
@@ -1294,6 +1275,25 @@
    "planned": true
   },
   {
+   "key": "t1554524",
+   "id": "1554524",
+   "name": "ICC Men's T20 World Cup Sub Regional Asia Qualifier A 2026/27",
+   "short": "ICC Men's T20 Worl",
+   "group": "Discovered",
+   "color": "#7a8899",
+   "start": "2026-10-09",
+   "end": "2026-10-14",
+   "matches": 7,
+   "india": false,
+   "world": true,
+   "formats": [
+    "T20"
+   ],
+   "in_india": false,
+   "tier": "major",
+   "planned": false
+  },
+  {
    "key": "t24707",
    "id": "24707",
    "name": "Sri Lanka tour of Pakistan 2026/27",
@@ -1361,7 +1361,7 @@
    "color": "#7a8899",
    "start": "2026-10-12",
    "end": "2026-10-21",
-   "matches": 19,
+   "matches": 18,
    "india": false,
    "world": false,
    "formats": [
@@ -1478,7 +1478,7 @@
    "color": "#7a8899",
    "start": "2026-10-20",
    "end": "2026-10-25",
-   "matches": 15,
+   "matches": 14,
    "india": false,
    "world": true,
    "formats": [
@@ -2760,7 +2760,7 @@
    "color": "#7a8899",
    "start": "2027-08-03",
    "end": "2027-09-18",
-   "matches": 69,
+   "matches": 75,
    "india": false,
    "world": false,
    "formats": [],
@@ -3094,6 +3094,28 @@
    "city": "Colombo",
    "country": "Sri Lanka",
    "format": "T20",
+   "note": "Final",
+   "tbd": false,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
+   "id": "1548361",
+   "tour": "t24231",
+   "utc": "2026-08-06T00:30:00Z",
+   "ts": 1785976200,
+   "status": "Final",
+   "status_long": "Final",
+   "round": "Tour Match",
+   "home": "Cricket Australia XI",
+   "away": "Bangladesh",
+   "home_score": "355",
+   "away_score": "263 & 54 (22 ov)",
+   "venue": "Marrara Oval, Darwin",
+   "city": "Darwin",
+   "country": "Australia",
+   "format": "Test",
    "note": "Final",
    "tbd": false,
    "disrupted": false,
@@ -4355,28 +4377,6 @@
    "india": false
   },
   {
-   "id": "1534399",
-   "tour": "t8859",
-   "utc": "2026-08-17T10:00:00Z",
-   "ts": 1786960800,
-   "status": "Final",
-   "status_long": "Final",
-   "round": "Group 1",
-   "home": "Derbyshire 2nd XI",
-   "away": "Northamptonshire 2nd XI",
-   "home_score": "156 & 42/1 (13.1 ov, target 368)",
-   "away_score": "191 & 332",
-   "venue": "Repton School Ground",
-   "city": "Repton",
-   "country": "England",
-   "format": "Test",
-   "note": "Final",
-   "tbd": false,
-   "disrupted": false,
-   "finished": false,
-   "india": false
-  },
-  {
    "id": "1547417",
    "tour": "t8832",
    "utc": "2026-08-18T04:15:00Z",
@@ -4553,28 +4553,6 @@
    "india": false
   },
   {
-   "id": "1534401",
-   "tour": "t8859",
-   "utc": "2026-08-18T10:00:00Z",
-   "ts": 1787047200,
-   "status": "Final",
-   "status_long": "Final",
-   "round": "Group 1",
-   "home": "Middlesex 2nd XI",
-   "away": "Sussex 2nd XI",
-   "home_score": "379 & 422",
-   "away_score": "457 & 254 (47.1 ov, target 345)",
-   "venue": "Brunton Memorial Ground, Radlett",
-   "city": "Radlett",
-   "country": "England",
-   "format": "Test",
-   "note": "Final",
-   "tbd": false,
-   "disrupted": false,
-   "finished": false,
-   "india": false
-  },
-  {
    "id": "1534405",
    "tour": "t8859",
    "utc": "2026-08-18T10:00:00Z",
@@ -4634,28 +4612,6 @@
    "city": "Kingston",
    "country": "West Indies",
    "format": "T20",
-   "note": "Final",
-   "tbd": false,
-   "disrupted": false,
-   "finished": false,
-   "india": false
-  },
-  {
-   "id": "1513582",
-   "tour": "t23080",
-   "utc": "2026-08-19T09:30:00Z",
-   "ts": 1787131800,
-   "status": "Final",
-   "status_long": "Final",
-   "round": "49th Match",
-   "home": "Surrey Women",
-   "away": "Hampshire Women",
-   "home_score": "228",
-   "away_score": "229/6 (41.3/50 ov, target 229)",
-   "venue": "Woodbridge Road, Guildford",
-   "city": "Guildford",
-   "country": "England",
-   "format": "ODI",
    "note": "Final",
    "tbd": false,
    "disrupted": false,
@@ -5411,6 +5367,28 @@
    "india": false
   },
   {
+   "id": "1534411",
+   "tour": "t8859",
+   "utc": "2026-08-24T10:00:00Z",
+   "ts": 1787565600,
+   "status": "Final",
+   "status_long": "Final",
+   "round": "Group 2",
+   "home": "Leicestershire 2nd XI",
+   "away": "Glamorgan 2nd XI",
+   "home_score": "433 & 13/1 (5 ov, target 258)",
+   "away_score": "215 & 475",
+   "venue": "Park Road Ground, Loughborough",
+   "city": "Loughborough",
+   "country": "England",
+   "format": "Test",
+   "note": "Final",
+   "tbd": false,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
    "id": "1547426",
    "tour": "t8832",
    "utc": "2026-08-25T04:15:00Z",
@@ -5426,6 +5404,28 @@
    "city": "Colombo",
    "country": "Sri Lanka",
    "format": "ODI",
+   "note": "Final",
+   "tbd": false,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
+   "id": "1534414",
+   "tour": "t8859",
+   "utc": "2026-08-25T10:00:00Z",
+   "ts": 1787652000,
+   "status": "Final",
+   "status_long": "Final",
+   "round": "Group 2",
+   "home": "Worcestershire 2nd XI",
+   "away": "Yorkshire 2nd XI",
+   "home_score": "363/4 (81.1 ov)",
+   "away_score": "492/7d",
+   "venue": "Chester Road North Ground, Kidderminster",
+   "city": "Kidderminster",
+   "country": "England",
+   "format": "Test",
    "note": "Final",
    "tbd": false,
    "disrupted": false,
@@ -5557,28 +5557,6 @@
    "venue": "Police Park Ground, Colombo",
    "city": "Colombo",
    "country": "Sri Lanka",
-   "format": "ODI",
-   "note": "Final",
-   "tbd": false,
-   "disrupted": false,
-   "finished": false,
-   "india": false
-  },
-  {
-   "id": "1513586",
-   "tour": "t23080",
-   "utc": "2026-08-26T09:30:00Z",
-   "ts": 1787736600,
-   "status": "Final",
-   "status_long": "Final",
-   "round": "53rd Match",
-   "home": "Warwickshire Women",
-   "away": "The Blaze Women",
-   "home_score": "212 (43.3/50 ov, target 283)",
-   "away_score": "282/7",
-   "venue": "Edgbaston, Birmingham",
-   "city": "Birmingham",
-   "country": "England",
    "format": "ODI",
    "note": "Final",
    "tbd": false,
@@ -6885,6 +6863,28 @@
    "india": false
   },
   {
+   "id": "1534419",
+   "tour": "t8859",
+   "utc": "2026-09-01T10:00:00Z",
+   "ts": 1788256800,
+   "status": "Final",
+   "status_long": "Final",
+   "round": "Group 2",
+   "home": "Glamorgan 2nd XI",
+   "away": "Hampshire 2nd XI",
+   "home_score": "128 & 70/4 (20.5 ov, target 70)",
+   "away_score": "54 & 143",
+   "venue": "Spytty Park, Newport",
+   "city": "Newport",
+   "country": "England",
+   "format": "Test",
+   "note": "Final",
+   "tbd": false,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
    "id": "1534420",
    "tour": "t8859",
    "utc": "2026-09-01T10:00:00Z",
@@ -6898,6 +6898,50 @@
    "away_score": "308 & 59/1 (7 ov, target 57)",
    "venue": "The Ship Field, Alveston",
    "city": "Alveston",
+   "country": "England",
+   "format": "Test",
+   "note": "Final",
+   "tbd": false,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
+   "id": "1534421",
+   "tour": "t8859",
+   "utc": "2026-09-01T10:00:00Z",
+   "ts": 1788256800,
+   "status": "Final",
+   "status_long": "Final",
+   "round": "Group 3",
+   "home": "Nottinghamshire 2nd XI",
+   "away": "Kent 2nd XI",
+   "home_score": "259",
+   "away_score": "192 & 164/6 (41 ov)",
+   "venue": "Nottinghamshire Sports Ground, Nottingham",
+   "city": "Nottingham",
+   "country": "England",
+   "format": "Test",
+   "note": "Final",
+   "tbd": false,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
+   "id": "1534423",
+   "tour": "t8859",
+   "utc": "2026-09-01T10:00:00Z",
+   "ts": 1788256800,
+   "status": "Final",
+   "status_long": "Final",
+   "round": "Group 2",
+   "home": "Yorkshire 2nd XI",
+   "away": "Leicestershire 2nd XI",
+   "home_score": "232",
+   "away_score": "274 & 84/4 (23 ov)",
+   "venue": "Weetwood Playing Fields, Leeds",
+   "city": "Leeds",
    "country": "England",
    "format": "Test",
    "note": "Final",
@@ -7382,28 +7426,6 @@
    "away_score": "167/6 (38 ov, target 178)",
    "venue": "Old Trafford, Manchester",
    "city": "Manchester",
-   "country": "England",
-   "format": "ODI",
-   "note": "Final",
-   "tbd": false,
-   "disrupted": false,
-   "finished": false,
-   "india": false
-  },
-  {
-   "id": "1513592",
-   "tour": "t23080",
-   "utc": "2026-09-03T09:30:00Z",
-   "ts": 1788427800,
-   "status": "Final",
-   "status_long": "Final",
-   "round": "59th Match",
-   "home": "Yorkshire Women",
-   "away": "Somerset Women",
-   "home_score": "125 (27.4/50 ov, target 131)",
-   "away_score": "130",
-   "venue": "Headingley, Leeds",
-   "city": "Leeds",
    "country": "England",
    "format": "ODI",
    "note": "Final",
@@ -8381,28 +8403,6 @@
    "india": false
   },
   {
-   "id": "1513594",
-   "tour": "t23080",
-   "utc": "2026-09-06T09:30:00Z",
-   "ts": 1788687000,
-   "status": "Final",
-   "status_long": "Final",
-   "round": "61st Match",
-   "home": "Essex Women",
-   "away": "Surrey Women",
-   "home_score": "226 (45.5/50 ov, target 345)",
-   "away_score": "344/7",
-   "venue": "County Ground, Chelmsford",
-   "city": "Chelmsford",
-   "country": "England",
-   "format": "ODI",
-   "note": "Final",
-   "tbd": false,
-   "disrupted": false,
-   "finished": false,
-   "india": false
-  },
-  {
    "id": "1513595",
    "tour": "t23080",
    "utc": "2026-09-06T09:30:00Z",
@@ -8438,28 +8438,6 @@
    "away_score": "192",
    "venue": "Trent Bridge, Nottingham",
    "city": "Nottingham",
-   "country": "England",
-   "format": "ODI",
-   "note": "Final",
-   "tbd": false,
-   "disrupted": false,
-   "finished": false,
-   "india": false
-  },
-  {
-   "id": "1513597",
-   "tour": "t23080",
-   "utc": "2026-09-06T09:30:00Z",
-   "ts": 1788687000,
-   "status": "Final",
-   "status_long": "Final",
-   "round": "64th Match",
-   "home": "Hampshire Women",
-   "away": "Yorkshire Women",
-   "home_score": "170/3 (38.1/50 ov, target 167)",
-   "away_score": "166",
-   "venue": "The Rose Bowl, Southampton",
-   "city": "Southampton",
    "country": "England",
    "format": "ODI",
    "note": "Final",
@@ -9306,7 +9284,7 @@
   },
   {
    "id": "1549967",
-   "tour": "t24681",
+   "tour": "acc_pc",
    "utc": "2026-09-10T01:30:00Z",
    "ts": 1789003800,
    "status": "Final",
@@ -9606,28 +9584,6 @@
    "city": "Dublin",
    "country": "Ireland",
    "format": "T20",
-   "note": "Final",
-   "tbd": false,
-   "disrupted": false,
-   "finished": false,
-   "india": false
-  },
-  {
-   "id": "1540215",
-   "tour": "t20898",
-   "utc": "2026-09-10T14:00:00Z",
-   "ts": 1789048800,
-   "status": "Final",
-   "status_long": "Final",
-   "round": "3rd Match",
-   "home": "Jamaica Empress Women",
-   "away": "Trinbago Knight Riders Women",
-   "home_score": "100/8",
-   "away_score": "104/1 (11.1/20 ov, target 101)",
-   "venue": "Kensington Oval, Bridgetown, Barbados",
-   "city": "Bridgetown",
-   "country": "West Indies",
-   "format": "Women's T20",
    "note": "Final",
    "tbd": false,
    "disrupted": false,
@@ -11058,28 +11014,6 @@
    "city": "Kigali City",
    "country": "Rwanda",
    "format": "T20",
-   "note": "Final",
-   "tbd": false,
-   "disrupted": false,
-   "finished": false,
-   "india": false
-  },
-  {
-   "id": "1513606",
-   "tour": "t23080",
-   "utc": "2026-09-16T09:30:00Z",
-   "ts": 1789551000,
-   "status": "Final",
-   "status_long": "Final",
-   "round": "Eliminator",
-   "home": "Hampshire Women",
-   "away": "Surrey Women",
-   "home_score": "303/5",
-   "away_score": "109 (27.3/50 ov, target 304)",
-   "venue": "The Rose Bowl, Southampton",
-   "city": "Southampton",
-   "country": "England",
-   "format": "ODI",
    "note": "Final",
    "tbd": false,
    "disrupted": false,
@@ -12693,6 +12627,28 @@
    "india": false
   },
   {
+   "id": "1555255",
+   "tour": "t18940",
+   "utc": "2026-09-23T12:00:00Z",
+   "ts": 1790164800,
+   "status": "Final",
+   "status_long": "Final",
+   "round": "1st Match",
+   "home": "Brazil A Women",
+   "away": "Chile Women",
+   "home_score": "53/1 (5/20 ov, target 53)",
+   "away_score": "52",
+   "venue": "Pocos Oval, Pocos de Caldas",
+   "city": "Minas Gerias",
+   "country": "Brazil",
+   "format": "T20",
+   "note": "Final",
+   "tbd": false,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
    "id": "1554588",
    "tour": "t1554562",
    "utc": "2026-09-23T13:00:00Z",
@@ -12729,6 +12685,28 @@
    "venue": "Jimmy Powell Oval, George Town",
    "city": "George Town",
    "country": "Cayman Islands",
+   "format": "T20",
+   "note": "Final",
+   "tbd": false,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
+   "id": "1555256",
+   "tour": "t18940",
+   "utc": "2026-09-23T16:00:00Z",
+   "ts": 1790179200,
+   "status": "Final",
+   "status_long": "Final",
+   "round": "2nd Match",
+   "home": "Chile Women",
+   "away": "Costa Rica Women",
+   "home_score": "86/8",
+   "away_score": "87/1 (16.4/20 ov, target 87)",
+   "venue": "Pocos Oval, Pocos de Caldas",
+   "city": "Minas Gerias",
+   "country": "Brazil",
    "format": "T20",
    "note": "Final",
    "tbd": false,
@@ -15531,28 +15509,6 @@
    "india": false
   },
   {
-   "id": "1554534",
-   "tour": "t1554524",
-   "utc": "2026-10-05T01:15:00Z",
-   "ts": 1791162900,
-   "status": "Final",
-   "status_long": "Final",
-   "round": "2nd Match",
-   "home": "Bahrain",
-   "away": "Thailand",
-   "home_score": "104/6",
-   "away_score": "97/8 (20 ov, target 105)",
-   "venue": "YSD-UKM Cricket Oval, Bangi",
-   "city": "Bangi",
-   "country": "Malaysia",
-   "format": "T20",
-   "note": "Final",
-   "tbd": false,
-   "disrupted": false,
-   "finished": false,
-   "india": false
-  },
-  {
    "id": "1556702",
    "tour": "t24139",
    "utc": "2026-10-05T03:30:00Z",
@@ -16059,28 +16015,6 @@
    "india": false
   },
   {
-   "id": "1554541",
-   "tour": "t1554524",
-   "utc": "2026-10-08T01:15:00Z",
-   "ts": 1791422100,
-   "status": "Final",
-   "status_long": "Final",
-   "round": "9th Match",
-   "home": "Bahrain",
-   "away": "Myanmar",
-   "home_score": "73/2 (11.2/20 ov, target 71)",
-   "away_score": "70/9",
-   "venue": "Selangor Turf Club, Kuala Lumpur",
-   "city": "Kuala Lumpur",
-   "country": "Malaysia",
-   "format": "T20",
-   "note": "Final",
-   "tbd": false,
-   "disrupted": false,
-   "finished": false,
-   "india": false
-  },
-  {
    "id": "1544866",
    "tour": "t8043",
    "utc": "2026-10-08T02:30:00Z",
@@ -16227,28 +16161,6 @@
    "venue": "St George's Park, Gqeberha",
    "city": "Gqeberha",
    "country": "South Africa",
-   "format": "T20",
-   "note": "Final",
-   "tbd": false,
-   "disrupted": false,
-   "finished": false,
-   "india": false
-  },
-  {
-   "id": "1554542",
-   "tour": "t1554524",
-   "utc": "2026-10-09T01:15:00Z",
-   "ts": 1791508500,
-   "status": "Final",
-   "status_long": "Final",
-   "round": "10th Match",
-   "home": "Mongolia",
-   "away": "Thailand",
-   "home_score": "13 (11.3/20 ov, target 197)",
-   "away_score": "196/2",
-   "venue": "Bayuemas Oval, Kuala Lumpur",
-   "city": "Kuala Lumpur",
-   "country": "Malaysia",
    "format": "T20",
    "note": "Final",
    "tbd": false,
@@ -17313,28 +17225,6 @@
    "india": false
   },
   {
-   "id": "1554546",
-   "tour": "t1554524",
-   "utc": "2026-10-11T06:00:00Z",
-   "ts": 1791698400,
-   "status": "Final",
-   "status_long": "Final",
-   "round": "14th Match",
-   "home": "Bhutan",
-   "away": "Qatar",
-   "home_score": "64",
-   "away_score": "65/1 (5.4/20 ov, target 65)",
-   "venue": "YSD-UKM Cricket Oval, Bangi",
-   "city": "Bangi",
-   "country": "Malaysia",
-   "format": "T20",
-   "note": "Final",
-   "tbd": false,
-   "disrupted": false,
-   "finished": false,
-   "india": false
-  },
-  {
    "id": "1554416",
    "tour": "t19439",
    "utc": "2026-10-11T06:00:00Z",
@@ -17591,28 +17481,6 @@
    "venue": "Selangor Turf Club, Kuala Lumpur",
    "city": "Kuala Lumpur",
    "country": "Malaysia",
-   "format": "T20",
-   "note": "Final",
-   "tbd": false,
-   "disrupted": false,
-   "finished": false,
-   "india": false
-  },
-  {
-   "id": "1558391",
-   "tour": "t22804",
-   "utc": "2026-10-12T03:30:00Z",
-   "ts": 1791775800,
-   "status": "Final",
-   "status_long": "Final",
-   "round": "3rd Match",
-   "home": "Sydney Thunder Women",
-   "away": "Melbourne Stars Women",
-   "home_score": "79/3 (9.4/20 ov, target 79)",
-   "away_score": "78",
-   "venue": "Hurstville Oval, Sydney",
-   "city": "Sydney",
-   "country": "Australia",
    "format": "T20",
    "note": "Final",
    "tbd": false,
@@ -20163,28 +20031,6 @@
    "home_score": "169/8",
    "away_score": "95 (18.2/20 ov, target 170)",
    "venue": "Nigeria Cricket Federation Oval 1, Abuja",
-   "city": "Abuja",
-   "country": "Nigeria",
-   "format": "T20",
-   "note": "Final",
-   "tbd": false,
-   "disrupted": false,
-   "finished": false,
-   "india": false
-  },
-  {
-   "id": "1557522",
-   "tour": "t23028",
-   "utc": "2026-10-20T13:00:00Z",
-   "ts": 1792501200,
-   "status": "Final",
-   "status_long": "Final",
-   "round": "3rd Match",
-   "home": "Nigeria",
-   "away": "Gambia",
-   "home_score": "262/1",
-   "away_score": "102 (17.2/20 ov, target 263)",
-   "venue": "Nigeria Cricket Federation Oval 2, Abuja",
    "city": "Abuja",
    "country": "Nigeria",
    "format": "T20",
@@ -41148,8 +40994,8 @@
    "round": "Final",
    "home": "Peshawar Region Whites",
    "away": "Abbottabad Region",
-   "home_score": "127",
-   "away_score": "100 & 330/7 (62 ov)",
+   "home_score": "127 & 126/7 (41 ov, target 338)",
+   "away_score": "100 & 364",
    "venue": "Diamond Club Ground, Islamabad",
    "city": "Islamabad",
    "country": "Pakistan",
@@ -42261,28 +42107,6 @@
    "india": false
   },
   {
-   "id": "1552543",
-   "tour": "t8828",
-   "utc": "2026-12-14T21:30:00Z",
-   "ts": 1797283800,
-   "status": "Live",
-   "status_long": "Live",
-   "round": "11th Match",
-   "home": "Canterbury",
-   "away": "Wellington",
-   "home_score": "31/2 (20 ov)",
-   "away_score": "235",
-   "venue": "Hagley Oval, Christchurch",
-   "city": "Christchurch",
-   "country": "New Zealand",
-   "format": "Test",
-   "note": "Live",
-   "tbd": false,
-   "disrupted": false,
-   "finished": false,
-   "india": false
-  },
-  {
    "id": "1552542",
    "tour": "t8828",
    "utc": "2026-12-14T21:30:00Z",
@@ -42296,6 +42120,28 @@
    "away_score": "147 & 0/0 (1 ov)",
    "venue": "McLean Park, Napier",
    "city": "Napier",
+   "country": "New Zealand",
+   "format": "Test",
+   "note": "Live",
+   "tbd": false,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
+   "id": "1552543",
+   "tour": "t8828",
+   "utc": "2026-12-14T21:30:00Z",
+   "ts": 1797283800,
+   "status": "Live",
+   "status_long": "Live",
+   "round": "11th Match",
+   "home": "Canterbury",
+   "away": "Wellington",
+   "home_score": "31/2 (20 ov)",
+   "away_score": "235",
+   "venue": "Hagley Oval, Christchurch",
+   "city": "Christchurch",
    "country": "New Zealand",
    "format": "Test",
    "note": "Live",
@@ -42331,18 +42177,18 @@
    "tour": "t8897",
    "utc": "2026-12-14T23:00:00Z",
    "ts": 1797289200,
-   "status": "Live",
-   "status_long": "Live",
+   "status": "Final",
+   "status_long": "Final",
    "round": " at Canberra",
    "home": "Australian Capital Territory Women",
    "away": "New South Wales Women",
-   "home_score": "",
-   "away_score": "",
+   "home_score": "183",
+   "away_score": "186/1 (29.3/50 ov, target 184)",
    "venue": "Phillip Oval, Canberra",
    "city": "Canberra",
    "country": "Australia",
    "format": "ODI",
-   "note": "Live",
+   "note": "Final",
    "tbd": false,
    "disrupted": false,
    "finished": false,
@@ -42397,18 +42243,18 @@
    "tour": "t21320",
    "utc": "2026-12-15T03:15:00Z",
    "ts": 1797304500,
-   "status": "Live",
-   "status_long": "Live",
+   "status": "Final",
+   "status_long": "Final",
    "round": "19th Match",
    "home": "Italy",
    "away": "Uganda",
-   "home_score": "192/4 (39.4/50 ov, target 270)",
+   "home_score": "271/6 (48.1/50 ov, target 270)",
    "away_score": "269/8",
    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
    "city": "Kirtipur",
    "country": "Nepal",
    "format": "ODI",
-   "note": "Live",
+   "note": "Final",
    "tbd": false,
    "disrupted": false,
    "finished": false,
@@ -42419,18 +42265,18 @@
    "tour": "t21320",
    "utc": "2026-12-15T03:15:00Z",
    "ts": 1797304500,
-   "status": "Live",
-   "status_long": "Live",
+   "status": "Final",
+   "status_long": "Final",
    "round": "20th Match",
    "home": "Kuwait",
    "away": "United Arab Emirates",
-   "home_score": "194/3 (29.1/50 ov, target 206)",
+   "home_score": "208/3 (29.3/50 ov, target 206)",
    "away_score": "205",
    "venue": "Mulpani Cricket Ground",
    "city": "Kathmandu",
    "country": "Nepal",
    "format": "ODI",
-   "note": "Live",
+   "note": "Final",
    "tbd": false,
    "disrupted": false,
    "finished": false,
@@ -42551,18 +42397,18 @@
    "tour": "t1565655",
    "utc": "2026-12-15T07:30:00Z",
    "ts": 1797319800,
-   "status": "Live",
-   "status_long": "Live",
+   "status": "Final",
+   "status_long": "Final",
    "round": "2nd Match",
    "home": "Bhutan",
    "away": "Bahrain",
-   "home_score": "",
-   "away_score": "",
+   "home_score": "125/7 (20 ov, target 169)",
+   "away_score": "168/4",
    "venue": "Gelephu International Cricket Ground, Gelephu",
    "city": "Gelephu",
    "country": "Bhutan",
    "format": "T20",
-   "note": "Live",
+   "note": "Final",
    "tbd": false,
    "disrupted": false,
    "finished": false,
@@ -42573,18 +42419,18 @@
    "tour": "t8044",
    "utc": "2026-12-15T08:15:00Z",
    "ts": 1797322500,
-   "status": "Live",
-   "status_long": "Live",
+   "status": "Final",
+   "status_long": "Final",
    "round": "2nd Match",
    "home": "Brisbane Heat",
    "away": "Sydney Sixers",
-   "home_score": "158/8 (16.4/20 ov, target 226)",
+   "home_score": "169 (18.4/20 ov, target 226)",
    "away_score": "225/4",
    "venue": "Brisbane Cricket Ground, Woolloongabba, Brisbane",
    "city": "Brisbane",
    "country": "Australia",
    "format": "T20",
-   "note": "Live",
+   "note": "Final",
    "tbd": false,
    "disrupted": false,
    "finished": false,
@@ -42595,18 +42441,18 @@
    "tour": "t23106",
    "utc": "2026-12-15T09:00:00Z",
    "ts": 1797325200,
-   "status": "Live",
-   "status_long": "Live",
+   "status": "Final",
+   "status_long": "Final",
    "round": "10th Match, Group A",
    "home": "Indonesia Women Under-19s",
    "away": "Pakistan Women Under-19s",
-   "home_score": "27/4 (7.2/20 ov, target 132)",
-   "away_score": "131/8",
+   "home_score": "77 (19.2/20 ov, target 132)",
+   "away_score": "131/7",
    "venue": "ICC Academy Ground No 2, Dubai",
    "city": "Dubai",
    "country": "United Arab Emirates",
    "format": "T20",
-   "note": "Live",
+   "note": "Final",
    "tbd": false,
    "disrupted": false,
    "finished": false,
@@ -42617,8 +42463,8 @@
    "tour": "t24889",
    "utc": "2026-12-15T13:00:00Z",
    "ts": 1797339600,
-   "status": "Schedu",
-   "status_long": "Scheduled",
+   "status": "Live",
+   "status_long": "Live",
    "round": "3rd T20I",
    "home": "Gambia",
    "away": "Mali",
@@ -42628,7 +42474,7 @@
    "city": "Serrekunda",
    "country": "Gambia",
    "format": "T20",
-   "note": "Scheduled",
+   "note": "Live",
    "tbd": false,
    "disrupted": false,
    "finished": false,
@@ -42639,18 +42485,18 @@
    "tour": "t23175",
    "utc": "2026-12-15T14:30:00Z",
    "ts": 1797345000,
-   "status": "Schedu",
-   "status_long": "Scheduled",
+   "status": "Final",
+   "status_long": "Final",
    "round": "16th Match",
    "home": "Ahmedabad Lions",
    "away": "Falcon Risers Hyderabad",
-   "home_score": "",
-   "away_score": "",
+   "home_score": "133/1",
+   "away_score": "134/5 (8/10 ov, target 134)",
    "venue": "1919 Sportz Cricket Stadium, Verna",
    "city": "Verna",
    "country": "India",
    "format": "ODI",
-   "note": "Scheduled",
+   "note": "Final",
    "tbd": false,
    "disrupted": false,
    "finished": false,
@@ -51743,6 +51589,72 @@
    "india": false
   },
   {
+   "id": "1544882",
+   "tour": "t8043",
+   "utc": "2027-02-08T03:30:00Z",
+   "ts": 1802057400,
+   "status": "Schedu",
+   "status_long": "Scheduled",
+   "round": "19th Match",
+   "home": "Victoria",
+   "away": "Tasmania",
+   "home_score": "",
+   "away_score": "",
+   "venue": "Melbourne Cricket Ground",
+   "city": "Melbourne",
+   "country": "Australia",
+   "format": "Test",
+   "note": "Scheduled",
+   "tbd": false,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
+   "id": "1544883",
+   "tour": "t8043",
+   "utc": "2027-02-08T04:00:00Z",
+   "ts": 1802059200,
+   "status": "Schedu",
+   "status_long": "Scheduled",
+   "round": "20th Match",
+   "home": "Queensland",
+   "away": "Western Australia",
+   "home_score": "",
+   "away_score": "",
+   "venue": "Brisbane Cricket Ground, Woolloongabba, Brisbane",
+   "city": "Brisbane",
+   "country": "Australia",
+   "format": "Test",
+   "note": "Scheduled",
+   "tbd": false,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
+   "id": "1544884",
+   "tour": "t8043",
+   "utc": "2027-02-08T04:00:00Z",
+   "ts": 1802059200,
+   "status": "Schedu",
+   "status_long": "Scheduled",
+   "round": "21st Match",
+   "home": "South Australia",
+   "away": "New South Wales",
+   "home_score": "",
+   "away_score": "",
+   "venue": "Adelaide Oval",
+   "city": "Adelaide",
+   "country": "Australia",
+   "format": "Test",
+   "note": "Scheduled",
+   "tbd": false,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
    "id": "1546652",
    "tour": "t8050",
    "utc": "2027-02-09T04:00:00Z",
@@ -52733,6 +52645,72 @@
    "india": false
   },
   {
+   "id": "1544885",
+   "tour": "t8043",
+   "utc": "2027-02-19T23:30:00Z",
+   "ts": 1803079800,
+   "status": "Schedu",
+   "status_long": "Scheduled",
+   "round": "22nd Match",
+   "home": "New South Wales",
+   "away": "Victoria",
+   "home_score": "",
+   "away_score": "",
+   "venue": "Sydney Cricket Ground",
+   "city": "Sydney",
+   "country": "Australia",
+   "format": "Test",
+   "note": "Scheduled",
+   "tbd": false,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
+   "id": "1544886",
+   "tour": "t8043",
+   "utc": "2027-02-19T23:30:00Z",
+   "ts": 1803079800,
+   "status": "Schedu",
+   "status_long": "Scheduled",
+   "round": "23rd Match",
+   "home": "Tasmania",
+   "away": "Queensland",
+   "home_score": "",
+   "away_score": "",
+   "venue": "Bellerive Oval, Hobart",
+   "city": "Hobart",
+   "country": "Australia",
+   "format": "Test",
+   "note": "Scheduled",
+   "tbd": false,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
+   "id": "1544887",
+   "tour": "t8043",
+   "utc": "2027-02-20T02:30:00Z",
+   "ts": 1803090600,
+   "status": "Schedu",
+   "status_long": "Scheduled",
+   "round": "24th Match",
+   "home": "Western Australia",
+   "away": "South Australia",
+   "home_score": "",
+   "away_score": "",
+   "venue": "W.A.C.A. Ground, Perth",
+   "city": "Perth",
+   "country": "Australia",
+   "format": "Test",
+   "note": "Scheduled",
+   "tbd": false,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
    "id": "1554110",
    "tour": "t1554058",
    "utc": "2027-02-20T08:00:00Z",
@@ -53495,6 +53473,72 @@
    "venue": "Basin Reserve, Wellington",
    "city": "Wellington",
    "country": "New Zealand",
+   "format": "Test",
+   "note": "Scheduled",
+   "tbd": false,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
+   "id": "1544888",
+   "tour": "t8043",
+   "utc": "2027-03-01T23:30:00Z",
+   "ts": 1803943800,
+   "status": "Schedu",
+   "status_long": "Scheduled",
+   "round": "25th Match",
+   "home": "Queensland",
+   "away": "New South Wales",
+   "home_score": "",
+   "away_score": "",
+   "venue": "Allan Border Field, Brisbane",
+   "city": "Brisbane",
+   "country": "Australia",
+   "format": "Test",
+   "note": "Scheduled",
+   "tbd": false,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
+   "id": "1544889",
+   "tour": "t8043",
+   "utc": "2027-03-01T23:30:00Z",
+   "ts": 1803943800,
+   "status": "Schedu",
+   "status_long": "Scheduled",
+   "round": "26th Match",
+   "home": "Tasmania",
+   "away": "South Australia",
+   "home_score": "",
+   "away_score": "",
+   "venue": "Bellerive Oval, Hobart",
+   "city": "Hobart",
+   "country": "Australia",
+   "format": "Test",
+   "note": "Scheduled",
+   "tbd": false,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
+   "id": "1544890",
+   "tour": "t8043",
+   "utc": "2027-03-02T02:30:00Z",
+   "ts": 1803954600,
+   "status": "Schedu",
+   "status_long": "Scheduled",
+   "round": "27th Match",
+   "home": "Western Australia",
+   "away": "Victoria",
+   "home_score": "",
+   "away_score": "",
+   "venue": "W.A.C.A. Ground, Perth",
+   "city": "Perth",
+   "country": "Australia",
    "format": "Test",
    "note": "Scheduled",
    "tbd": false,
@@ -54273,6 +54317,72 @@
    "india": false
   },
   {
+   "id": "1544891",
+   "tour": "t8043",
+   "utc": "2027-03-13T23:30:00Z",
+   "ts": 1804980600,
+   "status": "Schedu",
+   "status_long": "Scheduled",
+   "round": "28th Match",
+   "home": "Queensland",
+   "away": "South Australia",
+   "home_score": "",
+   "away_score": "",
+   "venue": "Allan Border Field, Brisbane",
+   "city": "Brisbane",
+   "country": "Australia",
+   "format": "Test",
+   "note": "Scheduled",
+   "tbd": false,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
+   "id": "1544893",
+   "tour": "t8043",
+   "utc": "2027-03-13T23:30:00Z",
+   "ts": 1804980600,
+   "status": "Schedu",
+   "status_long": "Scheduled",
+   "round": "30th Match",
+   "home": "Tasmania",
+   "away": "Western Australia",
+   "home_score": "",
+   "away_score": "",
+   "venue": "Bellerive Oval, Hobart",
+   "city": "Hobart",
+   "country": "Australia",
+   "format": "Test",
+   "note": "Scheduled",
+   "tbd": false,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
+   "id": "1544892",
+   "tour": "t8043",
+   "utc": "2027-03-13T23:30:00Z",
+   "ts": 1804980600,
+   "status": "Schedu",
+   "status_long": "Scheduled",
+   "round": "29th Match",
+   "home": "Victoria",
+   "away": "New South Wales",
+   "home_score": "",
+   "away_score": "",
+   "venue": "Junction Oval, Melbourne",
+   "city": "Melbourne",
+   "country": "Australia",
+   "format": "Test",
+   "note": "Scheduled",
+   "tbd": false,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
    "id": "1554086",
    "tour": "t1554057",
    "utc": "2027-03-14T07:30:00Z",
@@ -54598,6 +54708,28 @@
    "format": "ODI",
    "note": "Scheduled",
    "tbd": false,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
+   "id": "1544894",
+   "tour": "t8043",
+   "utc": "2027-03-25T00:00:00Z",
+   "ts": 1805932800,
+   "status": "Schedu",
+   "status_long": "Scheduled",
+   "round": "Final",
+   "home": "TBA",
+   "away": "TBA",
+   "home_score": "",
+   "away_score": "",
+   "venue": "",
+   "city": "",
+   "country": "",
+   "format": "Test",
+   "note": "Scheduled",
+   "tbd": true,
    "disrupted": false,
    "finished": false,
    "india": false
@@ -57265,6 +57397,28 @@
    "india": false
   },
   {
+   "id": "1565062",
+   "tour": "t8335",
+   "utc": "2027-08-06T10:00:00Z",
+   "ts": 1817546400,
+   "status": "Schedu",
+   "status_long": "Scheduled",
+   "round": "Group A",
+   "home": "Derbyshire",
+   "away": "Essex",
+   "home_score": "",
+   "away_score": "",
+   "venue": "Repton School Ground",
+   "city": "Repton",
+   "country": "England",
+   "format": "ODI",
+   "note": "Scheduled",
+   "tbd": true,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
    "id": "1565066",
    "tour": "t8335",
    "utc": "2027-08-06T10:00:00Z",
@@ -57278,6 +57432,50 @@
    "away_score": "",
    "venue": "The Gnoll, Neath",
    "city": "Neath",
+   "country": "England",
+   "format": "ODI",
+   "note": "Scheduled",
+   "tbd": true,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
+   "id": "1565064",
+   "tour": "t8335",
+   "utc": "2027-08-06T10:00:00Z",
+   "ts": 1817546400,
+   "status": "Schedu",
+   "status_long": "Scheduled",
+   "round": "Group B",
+   "home": "Gloucestershire",
+   "away": "Worcestershire",
+   "home_score": "",
+   "away_score": "",
+   "venue": "College Ground, Cheltenham",
+   "city": "Cheltenham",
+   "country": "England",
+   "format": "ODI",
+   "note": "Scheduled",
+   "tbd": true,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
+   "id": "1565063",
+   "tour": "t8335",
+   "utc": "2027-08-06T10:00:00Z",
+   "ts": 1817546400,
+   "status": "Schedu",
+   "status_long": "Scheduled",
+   "round": "Group B",
+   "home": "Kent",
+   "away": "Northamptonshire",
+   "home_score": "",
+   "away_score": "",
+   "venue": "The Kent County Cricket Ground, Beckenham",
+   "city": "Beckenham",
    "country": "England",
    "format": "ODI",
    "note": "Scheduled",
@@ -57815,6 +58013,28 @@
    "india": false
   },
   {
+   "id": "1565089",
+   "tour": "t8335",
+   "utc": "2027-08-15T10:00:00Z",
+   "ts": 1818324000,
+   "status": "Schedu",
+   "status_long": "Scheduled",
+   "round": "Group A",
+   "home": "Derbyshire",
+   "away": "Yorkshire",
+   "home_score": "",
+   "away_score": "",
+   "venue": "Queen's Park, Chesterfield",
+   "city": "Chesterfield",
+   "country": "England",
+   "format": "ODI",
+   "note": "Scheduled",
+   "tbd": true,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
    "id": "1565088",
    "tour": "t8335",
    "utc": "2027-08-15T10:00:00Z",
@@ -57850,6 +58070,50 @@
    "away_score": "",
    "venue": "Grace Road, Leicester",
    "city": "Leicester",
+   "country": "England",
+   "format": "ODI",
+   "note": "Scheduled",
+   "tbd": true,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
+   "id": "1565093",
+   "tour": "t8335",
+   "utc": "2027-08-15T10:00:00Z",
+   "ts": 1818324000,
+   "status": "Schedu",
+   "status_long": "Scheduled",
+   "round": "Group B",
+   "home": "Northamptonshire",
+   "away": "Warwickshire",
+   "home_score": "",
+   "away_score": "",
+   "venue": "County Ground, Northampton",
+   "city": "Northampton",
+   "country": "England",
+   "format": "ODI",
+   "note": "Scheduled",
+   "tbd": true,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
+   "id": "1565091",
+   "tour": "t8335",
+   "utc": "2027-08-15T10:00:00Z",
+   "ts": 1818324000,
+   "status": "Schedu",
+   "status_long": "Scheduled",
+   "round": "Group A",
+   "home": "Nottinghamshire",
+   "away": "Middlesex",
+   "home_score": "",
+   "away_score": "",
+   "venue": "Trent Bridge, Nottingham",
+   "city": "Nottingham",
    "country": "England",
    "format": "ODI",
    "note": "Scheduled",
@@ -59402,993 +59666,307 @@
  "changes": [
   {
    "kind": "added",
-   "id": "1552895",
-   "tour": "t24681",
-   "what": "Malaysia v United Arab Emirates",
-   "to": "2026-09-14T02:00:00Z"
+   "id": "1548361",
+   "tour": "t24231",
+   "what": "Cricket Australia XI v Bangladesh",
+   "to": "2026-08-06T00:30:00Z"
   },
   {
    "kind": "added",
-   "id": "1552896",
-   "tour": "t24681",
-   "what": "Malaysia v United Arab Emirates",
-   "to": "2026-09-16T02:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1552897",
-   "tour": "t24681",
-   "what": "Malaysia v United Arab Emirates",
-   "to": "2026-09-17T02:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1554123",
-   "tour": "t22562",
-   "what": "Easterns Women v North West Women",
-   "to": "2026-10-11T08:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1556694",
-   "tour": "t24139",
-   "what": "Vancouver Anchors v Toronto Sixers",
-   "to": "2026-10-02T23:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1551076",
-   "tour": "t24742",
-   "what": "Czech Republic Women v Belgium Women",
-   "to": "2026-09-05T11:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1551077",
-   "tour": "t24742",
-   "what": "Czech Republic Women v Portugal Women",
-   "to": "2026-09-05T14:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1551078",
-   "tour": "t24742",
-   "what": "Belgium Women v Portugal Women",
-   "to": "2026-09-06T07:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1558244",
-   "tour": "t1558221",
-   "what": "Austria Women v Sweden Women",
-   "to": "2026-10-15T07:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1558245",
-   "tour": "t1558221",
-   "what": "Bulgaria Women v Sweden Women",
-   "to": "2026-10-15T11:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1558246",
-   "tour": "t1558221",
-   "what": "Romania Women v Bulgaria Women",
-   "to": "2026-10-16T07:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1558247",
-   "tour": "t1558221",
-   "what": "Austria Women v Bulgaria Women",
-   "to": "2026-10-16T11:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1558248",
-   "tour": "t1558221",
-   "what": "Romania Women v Austria Women",
-   "to": "2026-10-17T07:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1558249",
-   "tour": "t1558221",
-   "what": "Romania Women v Sweden Women",
-   "to": "2026-10-17T11:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1558250",
-   "tour": "t1558221",
-   "what": "Austria Women v Sweden Women",
-   "to": "2026-10-18T07:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1558251",
-   "tour": "t1558221",
-   "what": "Romania Women v Bulgaria Women",
-   "to": "2026-10-18T11:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1513582",
-   "tour": "t23080",
-   "what": "Surrey Women v Hampshire Women",
-   "to": "2026-08-19T09:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1513586",
-   "tour": "t23080",
-   "what": "Warwickshire Women v The Blaze Women",
-   "to": "2026-08-26T09:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1513592",
-   "tour": "t23080",
-   "what": "Yorkshire Women v Somerset Women",
-   "to": "2026-09-03T09:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1513594",
-   "tour": "t23080",
-   "what": "Essex Women v Surrey Women",
-   "to": "2026-09-06T09:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1513597",
-   "tour": "t23080",
-   "what": "Hampshire Women v Yorkshire Women",
-   "to": "2026-09-06T09:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1513606",
-   "tour": "t23080",
-   "what": "Hampshire Women v Surrey Women",
-   "to": "2026-09-16T09:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1547872",
-   "tour": "eutpl",
-   "what": "Rotterdam Dockers v Amsterdam Flames",
-   "to": "2026-08-26T13:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1547873",
-   "tour": "eutpl",
-   "what": "Belfast Wolves v Dublin Guardians",
-   "to": "2026-08-27T09:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1547874",
-   "tour": "eutpl",
-   "what": "Edinburgh Castle Rockers v Glasgow Cosmic",
-   "to": "2026-08-27T13:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1547875",
-   "tour": "eutpl",
-   "what": "Amsterdam Flames v Edinburgh Castle Rockers",
-   "to": "2026-08-28T13:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1547876",
-   "tour": "eutpl",
-   "what": "Glasgow Cosmic v Dublin Guardians",
-   "to": "2026-08-29T09:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1547877",
-   "tour": "eutpl",
-   "what": "Rotterdam Dockers v Belfast Wolves",
-   "to": "2026-08-29T13:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1547878",
-   "tour": "eutpl",
-   "what": "Amsterdam Flames v Belfast Wolves",
-   "to": "2026-08-30T09:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1547879",
-   "tour": "eutpl",
-   "what": "Edinburgh Castle Rockers v Dublin Guardians",
-   "to": "2026-08-30T13:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1547880",
-   "tour": "eutpl",
-   "what": "Rotterdam Dockers v Glasgow Cosmic",
-   "to": "2026-09-01T13:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1547881",
-   "tour": "eutpl",
-   "what": "Rotterdam Dockers v Dublin Guardians",
-   "to": "2026-09-02T09:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1547882",
-   "tour": "eutpl",
-   "what": "Belfast Wolves v Edinburgh Castle Rockers",
-   "to": "2026-09-02T13:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1547883",
-   "tour": "eutpl",
-   "what": "Amsterdam Flames v Glasgow Cosmic",
-   "to": "2026-09-03T13:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1547884",
-   "tour": "eutpl",
-   "what": "Glasgow Cosmic v Belfast Wolves",
-   "to": "2026-09-04T13:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1547885",
-   "tour": "eutpl",
-   "what": "Rotterdam Dockers v Edinburgh Castle Rockers",
-   "to": "2026-09-05T09:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1547886",
-   "tour": "eutpl",
-   "what": "Amsterdam Flames v Dublin Guardians",
-   "to": "2026-09-05T13:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1547887",
-   "tour": "eutpl",
-   "what": "Glasgow Cosmic v Edinburgh Castle Rockers",
-   "to": "2026-09-06T09:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1547888",
-   "tour": "eutpl",
-   "what": "Amsterdam Flames v Rotterdam Dockers",
-   "to": "2026-09-06T13:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1547889",
-   "tour": "eutpl",
-   "what": "Dublin Guardians v Belfast Wolves",
-   "to": "2026-09-09T13:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1547892",
-   "tour": "eutpl",
-   "what": "Dublin Guardians v Edinburgh Castle Rockers",
-   "to": "2026-09-11T13:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1547894",
-   "tour": "eutpl",
-   "what": "Dublin Guardians v Glasgow Cosmic",
-   "to": "2026-09-12T13:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1547895",
-   "tour": "eutpl",
-   "what": "Edinburgh Castle Rockers v Amsterdam Flames",
-   "to": "2026-09-13T09:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1547896",
-   "tour": "eutpl",
-   "what": "Belfast Wolves v Glasgow Cosmic",
-   "to": "2026-09-13T13:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1547897",
-   "tour": "eutpl",
-   "what": "Dublin Guardians v Amsterdam Flames",
-   "to": "2026-09-15T09:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1547898",
-   "tour": "eutpl",
-   "what": "Edinburgh Castle Rockers v Rotterdam Dockers",
-   "to": "2026-09-15T13:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1547899",
-   "tour": "eutpl",
-   "what": "Glasgow Cosmic v Amsterdam Flames",
-   "to": "2026-09-16T13:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1547900",
-   "tour": "eutpl",
-   "what": "Belfast Wolves v Edinburgh Castle Rockers",
-   "to": "2026-09-17T09:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1547901",
-   "tour": "eutpl",
-   "what": "Dublin Guardians v Rotterdam Dockers",
-   "to": "2026-09-17T13:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1547902",
-   "tour": "eutpl",
-   "what": "Belfast Wolves v Amsterdam Flames",
-   "to": "2026-09-19T13:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1554413",
-   "tour": "t19439",
-   "what": "United States of America v United Arab Emirates",
-   "to": "2026-10-11T15:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1554534",
-   "tour": "t1554524",
-   "what": "Bahrain v Thailand",
-   "to": "2026-10-05T01:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1554541",
-   "tour": "t1554524",
-   "what": "Bahrain v Myanmar",
-   "to": "2026-10-08T01:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1554542",
-   "tour": "t1554524",
-   "what": "Mongolia v Thailand",
-   "to": "2026-10-09T01:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1554546",
-   "tour": "t1554524",
-   "what": "Bhutan v Qatar",
-   "to": "2026-10-11T06:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1554577",
-   "tour": "t1554555",
-   "what": "Malaysia v Singapore",
-   "to": "2026-10-12T01:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1554579",
-   "tour": "t1554555",
-   "what": "China v Saudi Arabia",
-   "to": "2026-10-12T01:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1552797",
-   "tour": "t23315",
-   "what": "Cayman Islands v Bermuda",
-   "to": "2026-09-23T19:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1565058",
+   "id": "1565062",
    "tour": "t8335",
-   "what": "Glamorgan v Kent",
-   "to": "2027-08-04T10:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1565056",
-   "tour": "t8335",
-   "what": "Surrey v Middlesex",
-   "to": "2027-08-04T10:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1565066",
-   "tour": "t8335",
-   "what": "Glamorgan v Lancashire",
+   "what": "Derbyshire v Essex",
    "to": "2027-08-06T10:00:00Z"
   },
   {
    "kind": "added",
-   "id": "1565060",
+   "id": "1565064",
    "tour": "t8335",
-   "what": "Yorkshire v Nottinghamshire",
+   "what": "Gloucestershire v Worcestershire",
    "to": "2027-08-06T10:00:00Z"
   },
   {
    "kind": "added",
-   "id": "1565069",
+   "id": "1565063",
    "tour": "t8335",
-   "what": "Lancashire v Gloucestershire",
-   "to": "2027-08-08T10:00:00Z"
+   "what": "Kent v Northamptonshire",
+   "to": "2027-08-06T10:00:00Z"
   },
   {
    "kind": "added",
-   "id": "1565070",
+   "id": "1565089",
    "tour": "t8335",
-   "what": "Northamptonshire v Leicestershire",
-   "to": "2027-08-08T10:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1565071",
-   "tour": "t8335",
-   "what": "Warwickshire v Worcestershire",
-   "to": "2027-08-08T10:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1565073",
-   "tour": "t8335",
-   "what": "Yorkshire v Surrey",
-   "to": "2027-08-08T10:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1565074",
-   "tour": "t8335",
-   "what": "Sussex v Middlesex",
-   "to": "2027-08-10T10:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1565078",
-   "tour": "t8335",
-   "what": "Glamorgan v Northamptonshire",
-   "to": "2027-08-11T10:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1565076",
-   "tour": "t8335",
-   "what": "Kent v Warwickshire",
-   "to": "2027-08-11T10:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1565077",
-   "tour": "t8335",
-   "what": "Nottinghamshire v Hampshire",
-   "to": "2027-08-11T10:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1565080",
-   "tour": "t8335",
-   "what": "Middlesex v Derbyshire",
-   "to": "2027-08-13T10:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1565085",
-   "tour": "t8335",
-   "what": "Somerset v Sussex",
-   "to": "2027-08-13T10:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1565086",
-   "tour": "t8335",
-   "what": "Surrey v Hampshire",
-   "to": "2027-08-13T10:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1565088",
-   "tour": "t8335",
-   "what": "Kent v Gloucestershire",
+   "what": "Derbyshire v Yorkshire",
    "to": "2027-08-15T10:00:00Z"
   },
   {
    "kind": "added",
-   "id": "1565102",
+   "id": "1565093",
    "tour": "t8335",
-   "what": "Hampshire v Essex",
-   "to": "2027-08-19T10:00:00Z"
+   "what": "Northamptonshire v Warwickshire",
+   "to": "2027-08-15T10:00:00Z"
   },
   {
    "kind": "added",
-   "id": "1565106",
+   "id": "1565091",
    "tour": "t8335",
-   "what": "Sussex v Derbyshire",
-   "to": "2027-08-20T10:00:00Z"
+   "what": "Nottinghamshire v Middlesex",
+   "to": "2027-08-15T10:00:00Z"
   },
   {
    "kind": "added",
-   "id": "1565112",
-   "tour": "t8335",
-   "what": "Derbyshire v Nottinghamshire",
-   "to": "2027-08-22T10:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1565114",
-   "tour": "t8335",
-   "what": "Essex v Surrey",
-   "to": "2027-08-22T10:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1565109",
-   "tour": "t8335",
-   "what": "Kent v Leicestershire",
-   "to": "2027-08-22T10:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1565113",
-   "tour": "t8335",
-   "what": "Middlesex v Yorkshire",
-   "to": "2027-08-22T10:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1565111",
-   "tour": "t8335",
-   "what": "Worcestershire v Northamptonshire",
-   "to": "2027-08-22T10:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1565115",
-   "tour": "t8335",
-   "what": "Essex v Somerset",
-   "to": "2027-08-24T10:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1565117",
-   "tour": "t8335",
-   "what": "Hampshire v Middlesex",
-   "to": "2027-08-24T10:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1565118",
-   "tour": "t8335",
-   "what": "Lancashire v Kent",
-   "to": "2027-08-24T10:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1565121",
-   "tour": "t8335",
-   "what": "Leicestershire v Worcestershire",
-   "to": "2027-08-24T10:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1565122",
-   "tour": "t8335",
-   "what": "Surrey v Derbyshire",
-   "to": "2027-08-24T10:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1535515",
-   "tour": "slt20",
-   "what": "Burgher Recreation Club v Police Sports Club",
-   "to": "2026-08-12T04:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1535512",
-   "tour": "slt20",
-   "what": "Colombo Cricket Club v Nugegoda Sports Welfare Club",
-   "to": "2026-08-12T04:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1535513",
-   "tour": "slt20",
-   "what": "Panadura Sports Club v Ace Capital Cricket Club",
-   "to": "2026-08-12T08:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1535514",
-   "tour": "slt20",
-   "what": "Tamil Union Cricket and Athletic Club v Kurunegala Youth Cricket Club",
-   "to": "2026-08-12T08:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1535521",
-   "tour": "slt20",
-   "what": "Ace Capital Cricket Club v Colts Cricket Club",
-   "to": "2026-08-16T04:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1535523",
-   "tour": "slt20",
-   "what": "Kurunegala Youth Cricket Club v Moors Sports Club",
-   "to": "2026-08-16T04:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1535519",
-   "tour": "slt20",
-   "what": "Panadura Sports Club v Bloomfield Cricket and Athletic Club",
-   "to": "2026-08-16T08:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1535520",
-   "tour": "slt20",
-   "what": "Nugegoda Sports Welfare Club v Burgher Recreation Club",
-   "to": "2026-08-17T08:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1535535",
-   "tour": "slt20",
-   "what": "Badureliya Sports Club v Ace Capital Cricket Club",
-   "to": "2026-08-24T04:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1535532",
-   "tour": "slt20",
-   "what": "Police Sports Club v Tamil Union Cricket and Athletic Club",
-   "to": "2026-08-24T04:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1535533",
-   "tour": "slt20",
-   "what": "Bloomfield Cricket and Athletic Club v Sinhalese Sports Club",
-   "to": "2026-08-24T08:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1535531",
-   "tour": "slt20",
-   "what": "Colombo Cricket Club v Moors Sports Club",
-   "to": "2026-08-24T08:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1535494",
-   "tour": "slt20",
-   "what": "Moors Sports Club v Police Sports Club",
-   "to": "2026-08-28T04:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1535499",
-   "tour": "slt20",
-   "what": "Ace Capital Cricket Club v Bloomfield Cricket and Athletic Club",
-   "to": "2026-08-28T08:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1535497",
-   "tour": "slt20",
-   "what": "Badureliya Sports Club v Colts Cricket Club",
-   "to": "2026-08-28T08:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1535502",
-   "tour": "slt20",
-   "what": "Moors Sports Club v Nugegoda Sports Welfare Club",
-   "to": "2026-09-01T04:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1535504",
-   "tour": "slt20",
-   "what": "Tamil Union Cricket and Athletic Club v Burgher Recreation Club",
-   "to": "2026-09-01T04:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1535511",
-   "tour": "slt20",
-   "what": "Colts Cricket Club v Nondescripts Cricket Club",
-   "to": "2026-09-05T04:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1535510",
-   "tour": "slt20",
-   "what": "Moors Sports Club v Burgher Recreation Club",
-   "to": "2026-09-05T08:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1535536",
-   "tour": "slt20",
-   "what": "Tamil Union Cricket and Athletic Club v Panadura Sports Club",
-   "to": "2026-09-09T04:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1535538",
-   "tour": "slt20",
-   "what": "Moors Sports Club v Nondescripts Cricket Club",
-   "to": "2026-09-09T04:15:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1535537",
-   "tour": "slt20",
-   "what": "Sinhalese Sports Club v Police Sports Club",
-   "to": "2026-09-09T08:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1535540",
-   "tour": "slt20",
-   "what": "Tamil Union Cricket and Athletic Club v Colombo Cricket Club",
-   "to": "2026-09-13T13:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1535541",
-   "tour": "slt20",
-   "what": "Sinhalese Sports Club v Nondescripts Cricket Club",
-   "to": "2026-09-13T13:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1558391",
-   "tour": "t22804",
-   "what": "Sydney Thunder Women v Melbourne Stars Women",
-   "to": "2026-10-12T03:30:00Z"
-  },
-  {
-   "kind": "dropped",
-   "id": "1548361",
-   "tour": "t24231",
-   "what": "Cricket Australia XI v Bangladesh",
-   "from": "2026-08-06T00:30:00Z"
-  },
-  {
-   "kind": "dropped",
-   "id": "1534400",
-   "tour": "t8859",
-   "what": "Glamorgan 2nd XI v Essex 2nd XI",
-   "from": "2026-08-17T10:00:00Z"
-  },
-  {
-   "kind": "dropped",
-   "id": "1534402",
-   "tour": "t8859",
-   "what": "Warwickshire 2nd XI v Lancashire 2nd XI",
-   "from": "2026-08-17T10:00:00Z"
-  },
-  {
-   "kind": "dropped",
-   "id": "1534409",
-   "tour": "t8859",
-   "what": "Essex 2nd XI v Hampshire 2nd XI",
-   "from": "2026-08-24T10:00:00Z"
-  },
-  {
-   "kind": "dropped",
    "id": "1534411",
    "tour": "t8859",
    "what": "Leicestershire 2nd XI v Glamorgan 2nd XI",
-   "from": "2026-08-24T10:00:00Z"
+   "to": "2026-08-24T10:00:00Z"
   },
   {
-   "kind": "dropped",
-   "id": "1534412",
-   "tour": "t8859",
-   "what": "Sussex 2nd XI v Warwickshire 2nd XI",
-   "from": "2026-08-24T10:00:00Z"
-  },
-  {
-   "kind": "dropped",
-   "id": "1534413",
-   "tour": "t8859",
-   "what": "Somerset 2nd XI v Surrey 2nd XI",
-   "from": "2026-08-25T10:00:00Z"
-  },
-  {
-   "kind": "dropped",
+   "kind": "added",
    "id": "1534414",
    "tour": "t8859",
    "what": "Worcestershire 2nd XI v Yorkshire 2nd XI",
-   "from": "2026-08-25T10:00:00Z"
+   "to": "2026-08-25T10:00:00Z"
   },
   {
-   "kind": "dropped",
-   "id": "1534418",
-   "tour": "t8859",
-   "what": "Warwickshire 2nd XI v Derbyshire 2nd XI",
-   "from": "2026-08-31T10:00:00Z"
-  },
-  {
-   "kind": "dropped",
-   "id": "1534415",
-   "tour": "t8859",
-   "what": "Durham 2nd XI v Somerset 2nd XI",
-   "from": "2026-09-01T10:00:00Z"
-  },
-  {
-   "kind": "dropped",
+   "kind": "added",
    "id": "1534419",
    "tour": "t8859",
    "what": "Glamorgan 2nd XI v Hampshire 2nd XI",
-   "from": "2026-09-01T10:00:00Z"
+   "to": "2026-09-01T10:00:00Z"
   },
   {
-   "kind": "dropped",
+   "kind": "added",
    "id": "1534421",
    "tour": "t8859",
    "what": "Nottinghamshire 2nd XI v Kent 2nd XI",
-   "from": "2026-09-01T10:00:00Z"
+   "to": "2026-09-01T10:00:00Z"
   },
   {
-   "kind": "dropped",
-   "id": "1534422",
-   "tour": "t8859",
-   "what": "Sussex 2nd XI v Lancashire 2nd XI",
-   "from": "2026-09-01T10:00:00Z"
-  },
-  {
-   "kind": "dropped",
+   "kind": "added",
    "id": "1534423",
    "tour": "t8859",
    "what": "Yorkshire 2nd XI v Leicestershire 2nd XI",
-   "from": "2026-09-01T10:00:00Z"
+   "to": "2026-09-01T10:00:00Z"
   },
   {
-   "kind": "dropped",
-   "id": "1555255",
-   "tour": "t18940",
-   "what": "Brazil A Women v Chile Women",
-   "from": "2026-09-23T12:00:00Z"
-  },
-  {
-   "kind": "dropped",
-   "id": "1555256",
-   "tour": "t18940",
-   "what": "Chile Women v Costa Rica Women",
-   "from": "2026-09-23T16:00:00Z"
-  },
-  {
-   "kind": "dropped",
+   "kind": "added",
    "id": "1544882",
    "tour": "t8043",
    "what": "Victoria v Tasmania",
-   "from": "2027-02-08T03:30:00Z"
+   "to": "2027-02-08T03:30:00Z"
   },
   {
-   "kind": "dropped",
+   "kind": "added",
    "id": "1544883",
    "tour": "t8043",
    "what": "Queensland v Western Australia",
-   "from": "2027-02-08T04:00:00Z"
+   "to": "2027-02-08T04:00:00Z"
   },
   {
-   "kind": "dropped",
+   "kind": "added",
    "id": "1544884",
    "tour": "t8043",
    "what": "South Australia v New South Wales",
-   "from": "2027-02-08T04:00:00Z"
+   "to": "2027-02-08T04:00:00Z"
   },
   {
-   "kind": "dropped",
+   "kind": "added",
    "id": "1544885",
    "tour": "t8043",
    "what": "New South Wales v Victoria",
-   "from": "2027-02-19T23:30:00Z"
+   "to": "2027-02-19T23:30:00Z"
   },
   {
-   "kind": "dropped",
+   "kind": "added",
    "id": "1544886",
    "tour": "t8043",
    "what": "Tasmania v Queensland",
-   "from": "2027-02-19T23:30:00Z"
+   "to": "2027-02-19T23:30:00Z"
   },
   {
-   "kind": "dropped",
+   "kind": "added",
    "id": "1544887",
    "tour": "t8043",
    "what": "Western Australia v South Australia",
-   "from": "2027-02-20T02:30:00Z"
+   "to": "2027-02-20T02:30:00Z"
   },
   {
-   "kind": "dropped",
+   "kind": "added",
    "id": "1544888",
    "tour": "t8043",
    "what": "Queensland v New South Wales",
-   "from": "2027-03-01T23:30:00Z"
+   "to": "2027-03-01T23:30:00Z"
   },
   {
-   "kind": "dropped",
+   "kind": "added",
    "id": "1544889",
    "tour": "t8043",
    "what": "Tasmania v South Australia",
-   "from": "2027-03-01T23:30:00Z"
+   "to": "2027-03-01T23:30:00Z"
   },
   {
-   "kind": "dropped",
+   "kind": "added",
    "id": "1544890",
    "tour": "t8043",
    "what": "Western Australia v Victoria",
-   "from": "2027-03-02T02:30:00Z"
+   "to": "2027-03-02T02:30:00Z"
   },
   {
-   "kind": "dropped",
+   "kind": "added",
    "id": "1544891",
    "tour": "t8043",
    "what": "Queensland v South Australia",
-   "from": "2027-03-13T23:30:00Z"
+   "to": "2027-03-13T23:30:00Z"
   },
   {
-   "kind": "dropped",
+   "kind": "added",
    "id": "1544893",
    "tour": "t8043",
    "what": "Tasmania v Western Australia",
-   "from": "2027-03-13T23:30:00Z"
+   "to": "2027-03-13T23:30:00Z"
   },
   {
-   "kind": "dropped",
+   "kind": "added",
    "id": "1544892",
    "tour": "t8043",
    "what": "Victoria v New South Wales",
-   "from": "2027-03-13T23:30:00Z"
+   "to": "2027-03-13T23:30:00Z"
   },
   {
-   "kind": "dropped",
+   "kind": "added",
    "id": "1544894",
    "tour": "t8043",
    "what": "TBA v TBA",
-   "from": "2027-03-25T00:00:00Z"
+   "to": "2027-03-25T00:00:00Z"
+  },
+  {
+   "kind": "added",
+   "id": "1555255",
+   "tour": "t18940",
+   "what": "Brazil A Women v Chile Women",
+   "to": "2026-09-23T12:00:00Z"
+  },
+  {
+   "kind": "added",
+   "id": "1555256",
+   "tour": "t18940",
+   "what": "Chile Women v Costa Rica Women",
+   "to": "2026-09-23T16:00:00Z"
+  },
+  {
+   "kind": "dropped",
+   "id": "1534399",
+   "tour": "t8859",
+   "what": "Derbyshire 2nd XI v Northamptonshire 2nd XI",
+   "from": "2026-08-17T10:00:00Z"
+  },
+  {
+   "kind": "dropped",
+   "id": "1534401",
+   "tour": "t8859",
+   "what": "Middlesex 2nd XI v Sussex 2nd XI",
+   "from": "2026-08-18T10:00:00Z"
+  },
+  {
+   "kind": "dropped",
+   "id": "1513582",
+   "tour": "t23080",
+   "what": "Surrey Women v Hampshire Women",
+   "from": "2026-08-19T09:30:00Z"
+  },
+  {
+   "kind": "dropped",
+   "id": "1513586",
+   "tour": "t23080",
+   "what": "Warwickshire Women v The Blaze Women",
+   "from": "2026-08-26T09:30:00Z"
+  },
+  {
+   "kind": "dropped",
+   "id": "1513592",
+   "tour": "t23080",
+   "what": "Yorkshire Women v Somerset Women",
+   "from": "2026-09-03T09:30:00Z"
+  },
+  {
+   "kind": "dropped",
+   "id": "1513594",
+   "tour": "t23080",
+   "what": "Essex Women v Surrey Women",
+   "from": "2026-09-06T09:30:00Z"
+  },
+  {
+   "kind": "dropped",
+   "id": "1513597",
+   "tour": "t23080",
+   "what": "Hampshire Women v Yorkshire Women",
+   "from": "2026-09-06T09:30:00Z"
+  },
+  {
+   "kind": "dropped",
+   "id": "1540215",
+   "tour": "t20898",
+   "what": "Jamaica Empress Women v Trinbago Knight Riders Women",
+   "from": "2026-09-10T14:00:00Z"
+  },
+  {
+   "kind": "dropped",
+   "id": "1513606",
+   "tour": "t23080",
+   "what": "Hampshire Women v Surrey Women",
+   "from": "2026-09-16T09:30:00Z"
+  },
+  {
+   "kind": "dropped",
+   "id": "1554534",
+   "tour": "t1554524",
+   "what": "Bahrain v Thailand",
+   "from": "2026-10-05T01:15:00Z"
+  },
+  {
+   "kind": "dropped",
+   "id": "1554541",
+   "tour": "t1554524",
+   "what": "Bahrain v Myanmar",
+   "from": "2026-10-08T01:15:00Z"
+  },
+  {
+   "kind": "dropped",
+   "id": "1554542",
+   "tour": "t1554524",
+   "what": "Mongolia v Thailand",
+   "from": "2026-10-09T01:15:00Z"
+  },
+  {
+   "kind": "dropped",
+   "id": "1554546",
+   "tour": "t1554524",
+   "what": "Bhutan v Qatar",
+   "from": "2026-10-11T06:00:00Z"
+  },
+  {
+   "kind": "dropped",
+   "id": "1558391",
+   "tour": "t22804",
+   "what": "Sydney Thunder Women v Melbourne Stars Women",
+   "from": "2026-10-12T03:30:00Z"
+  },
+  {
+   "kind": "dropped",
+   "id": "1557522",
+   "tour": "t23028",
+   "what": "Nigeria v Gambia",
+   "from": "2026-10-20T13:00:00Z"
   }
  ],
  "counts": {
   "tournaments": 144,
-  "fixtures": 2574,
+  "fixtures": 2586,
   "india": 67,
   "major": 42,
   "projected": 4,
   "projected_matches": 141,
-  "failures": 1
+  "failures": 0
  },
  "projection_horizon": "2027-03-31",
  "unpublished": [
@@ -60485,8 +60063,8 @@
   {
    "id": "24256",
    "name": "West Indies Women tour of Ireland 2026",
-   "matches": 5,
-   "last_seen": "2026-05-29 to 2026-07-15"
+   "matches": 7,
+   "last_seen": "2026-05-28 to 2026-07-15"
   },
   {
    "id": "24356",
@@ -60515,12 +60093,10 @@
   {
    "id": "20978",
    "name": "SLC Major League Tournament",
-   "matches": 42,
+   "matches": 43,
    "last_seen": "2026-01-02 to 2026-03-28"
   }
  ],
- "failures": [
-  "Sheffield Shield 2027: giving up on https://site.api.espn.com/apis/site/v2/sports/cricket/8043/scoreboard?dates=2027: HTTP Error 502: Bad Gateway"
- ],
+ "failures": [],
  "warnings": []
 }
