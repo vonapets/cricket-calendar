@@ -1142,5 +1142,13 @@
   "short": "Bhutan Tri-Nation ",
   "group": "Discovered",
   "color": "#7a8899"
+ },
+ "22574": {
+  "id": "22574",
+  "key": "t22574",
+  "name": "Quadrangular Twenty20 Series (Thailand)",
+  "short": "Quadrangular T20 (Thailand)",
+  "group": "Discovered",
+  "color": "#7a8899"
  }
 }
