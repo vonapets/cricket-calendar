@@ -1158,5 +1158,13 @@
   "short": "National T20 Silve",
   "group": "Discovered",
   "color": "#7a8899"
+ },
+ "1566840": {
+  "id": "1566840",
+  "key": "t1566840",
+  "name": "Thailand Tri-Nation T20I Series 2026/27",
+  "short": "Thailand Tri-Natio",
+  "group": "Discovered",
+  "color": "#7a8899"
  }
 }
