@@ -1150,5 +1150,13 @@
   "short": "Quadrangular T20 (Thailand)",
   "group": "Discovered",
   "color": "#7a8899"
+ },
+ "1567215": {
+  "id": "1567215",
+  "key": "t1567215",
+  "name": "National T20 Silver League 2026/27",
+  "short": "National T20 Silve",
+  "group": "Discovered",
+  "color": "#7a8899"
  }
 }
