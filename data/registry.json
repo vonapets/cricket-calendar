@@ -1166,5 +1166,13 @@
   "short": "Thailand Tri-Natio",
   "group": "Discovered",
   "color": "#7a8899"
+ },
+ "8674": {
+  "id": "8674",
+  "key": "t8674",
+  "name": "ICC Women's Championship",
+  "short": "ICC Women's Champ",
+  "group": "Discovered",
+  "color": "#7a8899"
  }
 }
