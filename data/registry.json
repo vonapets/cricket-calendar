@@ -1174,5 +1174,13 @@
   "short": "ICC Women's Champ",
   "group": "Discovered",
   "color": "#7a8899"
+ },
+ "24937": {
+  "id": "24937",
+  "key": "t24937",
+  "name": "Philippines in Thailand T20I Match 2026/27",
+  "short": "Philippines in Thailand T20I Match 2026-27",
+  "group": "Discovered",
+  "color": "#7a8899"
  }
 }
