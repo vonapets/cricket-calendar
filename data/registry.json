@@ -1182,5 +1182,13 @@
   "short": "Philippines in Thailand T20I Match 2026-27",
   "group": "Discovered",
   "color": "#7a8899"
+ },
+ "1568023": {
+  "id": "1568023",
+  "key": "t1568023",
+  "name": "Uzbekistan in Thailand T20I Series 2026/27",
+  "short": "Uzbekistan in Thailand T20Is 2026-27",
+  "group": "Discovered",
+  "color": "#7a8899"
  }
 }
