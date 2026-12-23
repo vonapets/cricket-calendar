@@ -1,1 +1,170 @@
-[]
+[
+ {
+  "kind": "dropped",
+  "id": "1513582",
+  "tour": "t23080",
+  "what": "Surrey Women v Hampshire Women",
+  "from": "2026-08-19T09:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1513584",
+  "tour": "t23080",
+  "what": "Essex Women v Somerset Women",
+  "from": "2026-08-19T09:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1513590",
+  "tour": "t23080",
+  "what": "Durham Women v Hampshire Women",
+  "from": "2026-09-03T09:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1513592",
+  "tour": "t23080",
+  "what": "Yorkshire Women v Somerset Women",
+  "from": "2026-09-03T09:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1551334",
+  "tour": "t18479",
+  "what": "Maiwand Champions v Mah-e-Par Stars",
+  "from": "2026-09-04T05:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1513594",
+  "tour": "t23080",
+  "what": "Essex Women v Surrey Women",
+  "from": "2026-09-06T09:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1513596",
+  "tour": "t23080",
+  "what": "The Blaze Women v Somerset Women",
+  "from": "2026-09-06T09:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1513597",
+  "tour": "t23080",
+  "what": "Hampshire Women v Yorkshire Women",
+  "from": "2026-09-06T09:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1551337",
+  "tour": "t18479",
+  "what": "Pamir Legends v Mah-e-Par Stars",
+  "from": "2026-09-10T05:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1513602",
+  "tour": "t23080",
+  "what": "The Blaze Women v Essex Women",
+  "from": "2026-09-11T09:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1552913",
+  "tour": "t1552900",
+  "what": "Botswana v Kenya",
+  "from": "2026-09-11T11:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1513604",
+  "tour": "t23080",
+  "what": "Yorkshire Women v Lancashire Women",
+  "from": "2026-09-12T09:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1551338",
+  "tour": "t18479",
+  "what": "Maiwand Champions v Hindukush Strikers",
+  "from": "2026-09-16T05:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1551339",
+  "tour": "t18479",
+  "what": "Pamir Legends v Mah-e-Par Stars",
+  "from": "2026-09-16T05:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1513607",
+  "tour": "t23080",
+  "what": "Hampshire Women v The Blaze Women",
+  "from": "2026-09-19T09:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1551341",
+  "tour": "t18479",
+  "what": "Mah-e-Par Stars v Hindukush Strikers",
+  "from": "2026-09-22T05:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1554591",
+  "tour": "t1554562",
+  "what": "Nigeria A v Sierra Leone",
+  "from": "2026-09-26T09:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1551343",
+  "tour": "t18479",
+  "what": "Mah-e-Par Stars v Hindukush Strikers",
+  "from": "2026-09-28T05:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1555137",
+  "tour": "t24803",
+  "what": "South Korea v Indonesia",
+  "from": "2026-10-05T01:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1557256",
+  "tour": "t24276",
+  "what": "Queensland Women v Bangladesh Women",
+  "from": "2026-10-06T00:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1535675",
+  "tour": "t24375",
+  "what": "India A v Australia A",
+  "from": "2026-10-09T04:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1559688",
+  "tour": "t8838",
+  "what": "Mashonaland Eagles v Matabeleland Tuskers",
+  "from": "2026-11-01T07:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1559690",
+  "tour": "t8838",
+  "what": "Matabeleland Tuskers v Mid West Rhinos",
+  "from": "2026-11-06T07:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1560720",
+  "tour": "t21353",
+  "what": "Namibia Women v United States of America Women",
+  "from": "2026-11-07T06:30:00Z"
+ }
+]
