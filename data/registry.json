@@ -1190,5 +1190,13 @@
   "short": "Uzbekistan in Thailand T20Is 2026-27",
   "group": "Discovered",
   "color": "#7a8899"
+ },
+ "1568149": {
+  "id": "1568149",
+  "key": "t1568149",
+  "name": "BCB D3 Trophy T20 2026/27",
+  "short": "BCB D3 Trophy T20 ",
+  "group": "Discovered",
+  "color": "#7a8899"
  }
 }
