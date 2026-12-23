@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T20:31:43Z",
+ "generated_at": "2026-12-23T03:44:14Z",
  "source": "ESPN public cricket feed (site.api.espn.com)",
  "window_start": "2026-08-01",
  "window_end": "2027-12-31",
@@ -2855,7 +2855,7 @@
    "color": "#7a8899",
    "start": "2027-08-03",
    "end": "2027-09-18",
-   "matches": 76,
+   "matches": 77,
    "india": false,
    "world": false,
    "formats": [],
@@ -46985,8 +46985,8 @@
    "round": "Group B",
    "home": "Hyderabad Hawks",
    "away": "Rawalpindi Rams",
-   "home_score": "",
-   "away_score": "",
+   "home_score": "134 (19.3/20 ov, target 210)",
+   "away_score": "209/5",
    "venue": "National Ground, Islamabad",
    "city": "Islamabad",
    "country": "Pakistan",
@@ -47007,8 +47007,8 @@
    "round": "Group A",
    "home": "Islamabad Leopards",
    "away": "Larkana Bulls",
-   "home_score": "",
-   "away_score": "",
+   "home_score": "211/4",
+   "away_score": "148/9 (20 ov, target 212)",
    "venue": "Hayatabad Sports Complex, Peshawar",
    "city": "Peshawar",
    "country": "Pakistan",
@@ -47029,8 +47029,8 @@
    "round": "Group A",
    "home": "Lahore Eagles",
    "away": "Sialkot Bisons",
-   "home_score": "",
-   "away_score": "",
+   "home_score": "151/4 (15.1/20 ov, target 151)",
+   "away_score": "150/7",
    "venue": "Imran Khan Cricket Stadium, Peshawar",
    "city": "Peshawar",
    "country": "Pakistan",
@@ -47178,18 +47178,18 @@
    "tour": "t24465",
    "utc": "2026-12-22T22:00:00Z",
    "ts": 1797976800,
-   "status": "Schedu",
-   "status_long": "Scheduled",
+   "status": "Live",
+   "status_long": "Live",
    "round": "3rd ODI",
    "home": "New Zealand Women",
    "away": "Bangladesh Women",
    "home_score": "",
-   "away_score": "",
+   "away_score": "162 (49.4/50 ov)",
    "venue": "Bay Oval, Mount Maunganui",
    "city": "Mount Maunganui",
    "country": "New Zealand",
    "format": "ODI",
-   "note": "Scheduled",
+   "note": "Live",
    "tbd": false,
    "disrupted": false,
    "finished": false,
@@ -59208,6 +59208,28 @@
    "india": false
   },
   {
+   "id": "1565055",
+   "tour": "t8335",
+   "utc": "2027-08-03T10:00:00Z",
+   "ts": 1817287200,
+   "status": "Schedu",
+   "status_long": "Scheduled",
+   "round": "Group B",
+   "home": "Worcestershire",
+   "away": "Lancashire",
+   "home_score": "",
+   "away_score": "",
+   "venue": "County Ground, New Road, Worcester",
+   "city": "Worcester",
+   "country": "England",
+   "format": "ODI",
+   "note": "Scheduled",
+   "tbd": true,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
    "id": "1565058",
    "tour": "t8335",
    "utc": "2027-08-04T10:00:00Z",
@@ -61653,169 +61675,15 @@
  "changes": [
   {
    "kind": "added",
-   "id": "1513582",
-   "tour": "t23080",
-   "what": "Surrey Women v Hampshire Women",
-   "to": "2026-08-19T09:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1513584",
-   "tour": "t23080",
-   "what": "Essex Women v Somerset Women",
-   "to": "2026-08-19T09:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1513590",
-   "tour": "t23080",
-   "what": "Durham Women v Hampshire Women",
-   "to": "2026-09-03T09:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1513592",
-   "tour": "t23080",
-   "what": "Yorkshire Women v Somerset Women",
-   "to": "2026-09-03T09:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1513594",
-   "tour": "t23080",
-   "what": "Essex Women v Surrey Women",
-   "to": "2026-09-06T09:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1513596",
-   "tour": "t23080",
-   "what": "The Blaze Women v Somerset Women",
-   "to": "2026-09-06T09:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1513597",
-   "tour": "t23080",
-   "what": "Hampshire Women v Yorkshire Women",
-   "to": "2026-09-06T09:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1513602",
-   "tour": "t23080",
-   "what": "The Blaze Women v Essex Women",
-   "to": "2026-09-11T09:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1513604",
-   "tour": "t23080",
-   "what": "Yorkshire Women v Lancashire Women",
-   "to": "2026-09-12T09:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1513607",
-   "tour": "t23080",
-   "what": "Hampshire Women v The Blaze Women",
-   "to": "2026-09-19T09:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1561014",
-   "tour": "t1561011",
-   "what": "Karachi Region Blues v Sialkot Region Blues",
-   "to": "2026-11-03T05:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1546543",
-   "tour": "t8050",
-   "what": "Baroda v Bihar",
-   "to": "2026-10-18T04:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1546553",
-   "tour": "t8050",
-   "what": "Services v Bengal",
-   "to": "2026-10-18T04:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1565094",
-   "tour": "t8335",
-   "what": "Worcestershire v Glamorgan",
-   "to": "2027-08-15T10:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1565107",
-   "tour": "t8335",
-   "what": "Durham v Lancashire",
-   "to": "2027-08-20T10:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1565112",
-   "tour": "t8335",
-   "what": "Derbyshire v Nottinghamshire",
-   "to": "2027-08-22T10:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1551066",
-   "tour": "t24741",
-   "what": "Serbia Women v Croatia Women",
-   "to": "2026-09-04T08:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1558401",
-   "tour": "t22804",
-   "what": "Sydney Sixers Women v Adelaide Strikers Women",
-   "to": "2026-10-17T03:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1568024",
-   "tour": "t1568023",
-   "what": "Thailand v Uzbekistan",
-   "to": "2026-12-23T02:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1568025",
-   "tour": "t1568023",
-   "what": "Thailand v Uzbekistan",
-   "to": "2026-12-23T06:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1568026",
-   "tour": "t1568023",
-   "what": "Thailand v Uzbekistan",
-   "to": "2026-12-25T02:30:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1568027",
-   "tour": "t1568023",
-   "what": "Thailand v Uzbekistan",
-   "to": "2026-12-25T06:30:00Z"
-  },
-  {
-   "kind": "dropped",
    "id": "1565055",
    "tour": "t8335",
    "what": "Worcestershire v Lancashire",
-   "from": "2027-08-03T10:00:00Z"
+   "to": "2027-08-03T10:00:00Z"
   }
  ],
  "counts": {
   "tournaments": 149,
-  "fixtures": 2672,
+  "fixtures": 2673,
   "india": 67,
   "major": 42,
   "projected": 4,
