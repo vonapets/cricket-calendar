@@ -1198,5 +1198,21 @@
   "short": "BCB D3 Trophy T20 ",
   "group": "Discovered",
   "color": "#7a8899"
+ },
+ "8819": {
+  "id": "8819",
+  "key": "t8819",
+  "name": "New Zealand Cricket Women's Twenty20",
+  "short": "New Zealand Cricket Women's Twenty20",
+  "group": "Discovered",
+  "color": "#7a8899"
+ },
+ "8654": {
+  "id": "8654",
+  "key": "t8654",
+  "name": "New Zealand Domestic Twenty20",
+  "short": "NZ Twenty20",
+  "group": "Discovered",
+  "color": "#7a8899"
  }
 }
