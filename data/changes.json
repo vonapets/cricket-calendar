@@ -1,23 +1,30 @@
 [
  {
-  "kind": "dropped",
+  "kind": "added",
   "id": "1552911",
   "tour": "t1552900",
   "what": "Rwanda v Sierra Leone",
-  "from": "2026-09-10T11:30:00Z"
+  "to": "2026-09-10T11:30:00Z"
  },
  {
-  "kind": "dropped",
+  "kind": "added",
   "id": "1554585",
   "tour": "t1554562",
   "what": "Ghana v Sierra Leone",
-  "from": "2026-09-22T09:00:00Z"
+  "to": "2026-09-22T09:00:00Z"
  },
  {
-  "kind": "dropped",
+  "kind": "added",
   "id": "1554586",
   "tour": "t1554562",
   "what": "Nigeria v Nigeria A",
-  "from": "2026-09-22T13:00:00Z"
+  "to": "2026-09-22T13:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1559968",
+  "tour": "t1559944",
+  "what": "Montreal Warriors v Brampton Blazers",
+  "from": "2026-11-02T00:00:00Z"
  }
 ]
