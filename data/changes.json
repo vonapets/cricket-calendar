@@ -1,1 +1,94 @@
-[]
+[
+ {
+  "kind": "moved",
+  "id": "1528713",
+  "tour": "t24270",
+  "what": "Australia v New Zealand",
+  "from": "2026-12-25T23:30:00Z",
+  "to": "2026-12-25T23:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1554712",
+  "tour": "t1554704",
+  "what": "Pakistan Women Under-19s v Sri Lanka Women Under-19s",
+  "to": "2026-10-09T05:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1553803",
+  "tour": "t8836",
+  "what": "Pakistan Television v Markhor IT Solutions",
+  "to": "2026-10-19T05:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1537349",
+  "tour": "lpl",
+  "what": "Colombo Kaps v Galle Gallants",
+  "from": "2026-08-01T14:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1537350",
+  "tour": "lpl",
+  "what": "Dambulla Sixers v Jaffna Kings",
+  "from": "2026-08-02T14:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1537351",
+  "tour": "lpl",
+  "what": "Galle Gallants v Jaffna Kings",
+  "from": "2026-08-05T09:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1537352",
+  "tour": "lpl",
+  "what": "Colombo Kaps v Kandy Royals",
+  "from": "2026-08-05T14:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1537353",
+  "tour": "lpl",
+  "what": "Colombo Kaps v Galle Gallants",
+  "from": "2026-08-07T14:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1537354",
+  "tour": "lpl",
+  "what": "Galle Gallants v Jaffna Kings",
+  "from": "2026-08-08T14:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1548897",
+  "tour": "asia_w",
+  "what": "Hong Kong Women v India Women",
+  "from": "2026-09-03T14:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1546870",
+  "tour": "t8890",
+  "what": "Uttar Pradesh v Odisha",
+  "from": "2026-12-21T03:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1546864",
+  "tour": "t8890",
+  "what": "Gujarat v Haryana",
+  "from": "2026-12-21T03:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1546874",
+  "tour": "t8890",
+  "what": "Nagaland v Manipur",
+  "from": "2026-12-21T03:30:00Z"
+ }
+]
