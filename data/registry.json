@@ -1230,5 +1230,13 @@
   "short": "President's Cup GI (1-Day)",
   "group": "Discovered",
   "color": "#7a8899"
+ },
+ "24936": {
+  "id": "24936",
+  "key": "t24936",
+  "name": "Philippines Women tour Indonesia 2026/27",
+  "short": "Philippines Women in Indonesia 2026-27",
+  "group": "Discovered",
+  "color": "#7a8899"
  }
 }
