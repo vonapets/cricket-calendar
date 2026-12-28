@@ -1214,5 +1214,21 @@
   "short": "NZ Twenty20",
   "group": "Discovered",
   "color": "#7a8899"
+ },
+ "23118": {
+  "id": "23118",
+  "key": "t23118",
+  "name": "Jay Trophy (Men's Elite Cup)",
+  "short": "Jay Trophy (Men's Elite Cup)",
+  "group": "Discovered",
+  "color": "#7a8899"
+ },
+ "22581": {
+  "id": "22581",
+  "key": "t22581",
+  "name": "President's Cup Grade-I (1-Day)",
+  "short": "President's Cup GI (1-Day)",
+  "group": "Discovered",
+  "color": "#7a8899"
  }
 }
