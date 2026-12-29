@@ -1,402 +1,291 @@
 [
  {
-  "kind": "added",
-  "id": "1551717",
-  "tour": "t1551603",
-  "what": "KwaZulu-Natal Inland v South Western Districts",
-  "to": "2027-01-07T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551718",
-  "tour": "t1551603",
-  "what": "Limpopo v Northern Cape",
-  "to": "2027-01-07T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551719",
-  "tour": "t1551603",
-  "what": "Border v Mpumalanga",
-  "to": "2027-01-14T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551721",
-  "tour": "t1551603",
-  "what": "Easterns v KwaZulu-Natal Inland",
-  "to": "2027-01-14T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551720",
-  "tour": "t1551603",
-  "what": "Northern Cape v South Western Districts",
-  "to": "2027-01-14T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551723",
-  "tour": "t1551603",
-  "what": "Border v Northern Cape",
-  "to": "2027-01-21T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551724",
-  "tour": "t1551603",
-  "what": "KwaZulu-Natal Inland v Limpopo",
-  "to": "2027-01-21T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551722",
-  "tour": "t1551603",
-  "what": "South Western Districts v Mpumalanga",
-  "to": "2027-01-21T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551726",
-  "tour": "t1551603",
-  "what": "Border v KwaZulu-Natal Inland",
-  "to": "2027-02-04T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551727",
-  "tour": "t1551603",
-  "what": "Northern Cape v Mpumalanga",
-  "to": "2027-02-04T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551725",
-  "tour": "t1551603",
-  "what": "South Western Districts v Easterns",
-  "to": "2027-02-04T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551729",
-  "tour": "t1551603",
-  "what": "Easterns v Limpopo",
-  "to": "2027-02-11T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551728",
-  "tour": "t1551603",
-  "what": "KwaZulu-Natal Inland v Border",
-  "to": "2027-02-11T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551730",
-  "tour": "t1551603",
-  "what": "Mpumalanga v Northern Cape",
-  "to": "2027-02-11T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551731",
-  "tour": "t1551603",
-  "what": "Border v South Western Districts",
-  "to": "2027-02-18T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551733",
-  "tour": "t1551603",
-  "what": "Limpopo v Mpumalanga",
-  "to": "2027-02-18T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551732",
-  "tour": "t1551603",
-  "what": "Northern Cape v Easterns",
-  "to": "2027-02-18T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551734",
-  "tour": "t1551603",
-  "what": "KwaZulu-Natal Inland v Easterns",
-  "to": "2027-03-04T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551736",
-  "tour": "t1551603",
-  "what": "Limpopo v South Western Districts",
-  "to": "2027-03-04T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551735",
-  "tour": "t1551603",
-  "what": "Northern Cape v Border",
-  "to": "2027-03-04T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551738",
-  "tour": "t1551603",
-  "what": "Border v Limpopo",
-  "to": "2027-03-11T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551739",
-  "tour": "t1551603",
-  "what": "Easterns v Mpumalanga",
-  "to": "2027-03-11T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551737",
-  "tour": "t1551603",
-  "what": "South Western Districts v KwaZulu-Natal Inland",
-  "to": "2027-03-11T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551740",
-  "tour": "t1551603",
-  "what": "Mpumalanga v Easterns",
-  "to": "2027-03-18T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551742",
-  "tour": "t1551603",
-  "what": "KwaZulu-Natal Inland v Northern Cape",
-  "to": "2027-03-25T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551743",
-  "tour": "t1551603",
-  "what": "Mpumalanga v Border",
-  "to": "2027-03-25T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551741",
-  "tour": "t1551603",
-  "what": "South Western Districts v Limpopo",
-  "to": "2027-03-25T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1551744",
-  "tour": "t1551603",
-  "what": "TBA v TBA",
-  "to": "2027-04-08T08:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556685",
-  "tour": "t24139",
-  "what": "Brampton Blitz v White Rock Warriors",
-  "to": "2026-09-29T23:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556686",
-  "tour": "t24139",
-  "what": "Montreal Royal Tigers v Toronto Sixers",
-  "to": "2026-09-30T01:45:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556687",
-  "tour": "t24139",
-  "what": "Vancouver Anchors v Mississauga Masters",
-  "to": "2026-09-30T05:45:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556688",
-  "tour": "t24139",
-  "what": "Brampton Blitz v Toronto Sixers",
-  "to": "2026-09-30T20:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556689",
-  "tour": "t24139",
-  "what": "Vancouver Anchors v Montreal Royal Tigers",
-  "to": "2026-09-30T23:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556690",
-  "tour": "t24139",
-  "what": "Mississauga Masters v White Rock Warriors",
-  "to": "2026-10-01T01:45:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556691",
-  "tour": "t24139",
-  "what": "Vancouver Anchors v Brampton Blitz",
-  "to": "2026-10-01T23:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556692",
-  "tour": "t24139",
-  "what": "Toronto Sixers v White Rock Warriors",
-  "to": "2026-10-02T01:45:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556693",
-  "tour": "t24139",
-  "what": "Mississauga Masters v Montreal Royal Tigers",
-  "to": "2026-10-02T05:45:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556694",
-  "tour": "t24139",
-  "what": "Vancouver Anchors v Toronto Sixers",
-  "to": "2026-10-02T23:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556695",
-  "tour": "t24139",
-  "what": "Montreal Royal Tigers v White Rock Warriors",
-  "to": "2026-10-03T01:45:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556696",
-  "tour": "t24139",
-  "what": "Brampton Blitz v Mississauga Masters",
-  "to": "2026-10-03T05:45:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556697",
-  "tour": "t24139",
-  "what": "Vancouver Anchors v White Rock Warriors",
-  "to": "2026-10-03T20:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556698",
-  "tour": "t24139",
-  "what": "Mississauga Masters v Toronto Sixers",
-  "to": "2026-10-03T23:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556699",
-  "tour": "t24139",
-  "what": "Brampton Blitz v Montreal Royal Tigers",
-  "to": "2026-10-04T05:45:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556700",
-  "tour": "t24139",
-  "what": "Mississauga Masters v Toronto Sixers",
-  "to": "2026-10-04T20:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556701",
-  "tour": "t24139",
-  "what": "Vancouver Anchors v Brampton Blitz",
-  "to": "2026-10-04T23:00:00Z"
- },
- {
-  "kind": "added",
-  "id": "1556702",
-  "tour": "t24139",
-  "what": "Toronto Sixers v Vancouver Anchors",
-  "to": "2026-10-05T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1552910",
-  "tour": "t1552900",
-  "what": "Botswana v Uganda",
-  "to": "2026-09-10T07:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1552913",
-  "tour": "t1552900",
-  "what": "Botswana v Kenya",
-  "to": "2026-09-11T11:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1552918",
-  "tour": "t1552900",
-  "what": "Sierra Leone v Uganda",
-  "to": "2026-09-15T07:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1552919",
-  "tour": "t1552900",
-  "what": "Rwanda v Kenya",
-  "to": "2026-09-15T11:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1552922",
-  "tour": "t1552900",
-  "what": "Rwanda v Uganda",
-  "to": "2026-09-17T07:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1552924",
-  "tour": "t1552900",
-  "what": "Kenya v Uganda",
-  "to": "2026-09-18T07:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1552926",
-  "tour": "t1552900",
-  "what": "Kenya v Uganda",
-  "to": "2026-09-19T11:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1535506",
-  "tour": "slt20",
-  "what": "Kurunegala Youth Cricket Club v Colombo Cricket Club",
-  "to": "2026-09-05T04:15:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546873",
-  "tour": "t8890",
-  "what": "Arunachal Pradesh v Mizoram",
-  "to": "2026-12-21T03:30:00Z"
- },
- {
-  "kind": "added",
-  "id": "1546862",
-  "tour": "t8890",
-  "what": "Services v Jharkhand",
-  "to": "2026-12-21T03:30:00Z"
+  "kind": "moved",
+  "id": "1545774",
+  "tour": "t8897",
+  "what": "Victoria Women v South Australia Women",
+  "from": "2026-09-29T03:30:00Z",
+  "to": "2026-09-29T04:00:00Z"
  },
  {
   "kind": "moved",
-  "id": "1545775",
+  "id": "1545776",
   "tour": "t8897",
-  "what": "New South Wales Women v Queensland Women",
-  "from": "2026-09-29T00:00:00Z",
-  "to": "2026-09-28T23:00:00Z"
+  "what": "Western Australia Women v Tasmania Women",
+  "from": "2026-09-29T05:30:00Z",
+  "to": "2026-09-29T06:00:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1549955",
+  "tour": "acc_pc",
+  "what": "Malaysia v Nepal",
+  "from": "2026-09-03T01:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1513591",
+  "tour": "t23080",
+  "what": "Lancashire Women v Surrey Women",
+  "from": "2026-09-03T09:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565330",
+  "tour": "t19990",
+  "what": "Gandaki Province Women v Lumbini Province Women",
+  "from": "2026-12-03T03:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565331",
+  "tour": "t19990",
+  "what": "Koshi Province Women v Madhesh Province Women",
+  "from": "2026-12-03T03:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565332",
+  "tour": "t19990",
+  "what": "Armed Police Force Women v Bagmati Province Women",
+  "from": "2026-12-03T07:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565333",
+  "tour": "t19990",
+  "what": "Sudur Paschim Province Women v Tribhuwan Army Club Women",
+  "from": "2026-12-03T07:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565334",
+  "tour": "t19990",
+  "what": "Karnali Province Women v Lumbini Province Women",
+  "from": "2026-12-04T03:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565335",
+  "tour": "t19990",
+  "what": "Koshi Province Women v Sudur Paschim Province Women",
+  "from": "2026-12-04T03:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565336",
+  "tour": "t19990",
+  "what": "Bagmati Province Women v Gandaki Province Women",
+  "from": "2026-12-04T07:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565337",
+  "tour": "t19990",
+  "what": "Madhesh Province Women v Tribhuwan Army Club Women",
+  "from": "2026-12-04T07:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565338",
+  "tour": "t19990",
+  "what": "Armed Police Force Women v Karnali Province Women",
+  "from": "2026-12-05T07:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565339",
+  "tour": "t19990",
+  "what": "Gandaki Province Women v Koshi Province Women",
+  "from": "2026-12-06T03:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565340",
+  "tour": "t19990",
+  "what": "Lumbini Province Women v Madhesh Province Women",
+  "from": "2026-12-06T03:45:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565341",
+  "tour": "t19990",
+  "what": "Armed Police Force Women v Tribhuwan Army Club Women",
+  "from": "2026-12-06T07:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565342",
+  "tour": "t19990",
+  "what": "Bagmati Province Women v Sudur Paschim Province Women",
+  "from": "2026-12-06T07:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565343",
+  "tour": "t19990",
+  "what": "Gandaki Province Women v Tribhuwan Army Club Women",
+  "from": "2026-12-07T03:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565344",
+  "tour": "t19990",
+  "what": "Lumbini Province Women v Sudur Paschim Province Women",
+  "from": "2026-12-07T03:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565345",
+  "tour": "t19990",
+  "what": "Karnali Province Women v Koshi Province Women",
+  "from": "2026-12-07T07:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565346",
+  "tour": "t19990",
+  "what": "Bagmati Province Women v Madhesh Province Women",
+  "from": "2026-12-07T07:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565347",
+  "tour": "t19990",
+  "what": "Karnali Province Women v Tribhuwan Army Club Women",
+  "from": "2026-12-09T03:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565348",
+  "tour": "t19990",
+  "what": "Bagmati Province Women v Lumbini Province Women",
+  "from": "2026-12-09T03:45:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565349",
+  "tour": "t19990",
+  "what": "Madhesh Province Women v Sudur Paschim Province Women",
+  "from": "2026-12-09T07:30:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565350",
+  "tour": "t19990",
+  "what": "Armed Police Force Women v Gandaki Province Women",
+  "from": "2026-12-09T07:45:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565351",
+  "tour": "t19990",
+  "what": "Karnali Province Women v Sudur Paschim Province Women",
+  "from": "2026-12-10T03:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565352",
+  "tour": "t19990",
+  "what": "Koshi Province Women v Tribhuwan Army Club Women",
+  "from": "2026-12-10T07:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565353",
+  "tour": "t19990",
+  "what": "Armed Police Force Women v Lumbini Province Women",
+  "from": "2026-12-10T07:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565354",
+  "tour": "t19990",
+  "what": "Armed Police Force Women v Madhesh Province Women",
+  "from": "2026-12-12T03:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565355",
+  "tour": "t19990",
+  "what": "Koshi Province Women v Lumbini Province Women",
+  "from": "2026-12-12T07:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565356",
+  "tour": "t19990",
+  "what": "Bagmati Province Women v Karnali Province Women",
+  "from": "2026-12-12T07:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565357",
+  "tour": "t19990",
+  "what": "Lumbini Province Women v Tribhuwan Army Club Women",
+  "from": "2026-12-13T03:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565358",
+  "tour": "t19990",
+  "what": "Armed Police Force Women v Koshi Province Women",
+  "from": "2026-12-13T07:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565359",
+  "tour": "t19990",
+  "what": "Gandaki Province Women v Karnali Province Women",
+  "from": "2026-12-13T07:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565360",
+  "tour": "t19990",
+  "what": "Armed Police Force Women v Sudur Paschim Province Women",
+  "from": "2026-12-14T03:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565361",
+  "tour": "t19990",
+  "what": "Gandaki Province Women v Madhesh Province Women",
+  "from": "2026-12-14T03:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565362",
+  "tour": "t19990",
+  "what": "Bagmati Province Women v Tribhuwan Army Club Women",
+  "from": "2026-12-14T07:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565363",
+  "tour": "t19990",
+  "what": "Bagmati Province Women v Koshi Province Women",
+  "from": "2026-12-15T03:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565364",
+  "tour": "t19990",
+  "what": "Gandaki Province Women v Sudur Paschim Province Women",
+  "from": "2026-12-15T07:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565365",
+  "tour": "t19990",
+  "what": "Karnali Province Women v Madhesh Province Women",
+  "from": "2026-12-15T07:15:00Z"
+ },
+ {
+  "kind": "dropped",
+  "id": "1565366",
+  "tour": "t19990",
+  "what": "Armed Police Force Women v Tribhuwan Army Club Women",
+  "from": "2026-12-17T04:15:00Z"
  }
 ]
