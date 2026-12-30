@@ -1,60 +1,52 @@
 [
  {
-  "kind": "moved",
-  "id": "1545777",
-  "tour": "t8897",
-  "what": "Victoria Women v South Australia Women",
-  "from": "2026-10-01T03:30:00Z",
-  "to": "2026-10-01T04:00:00Z"
+  "kind": "added",
+  "id": "1554535",
+  "tour": "t1554524",
+  "what": "Kuwait v Qatar",
+  "to": "2026-10-05T06:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1554539",
+  "tour": "t1554524",
+  "what": "Kuwait v Thailand",
+  "to": "2026-10-08T01:15:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1554540",
+  "tour": "t1554524",
+  "what": "Bhutan v Mongolia",
+  "to": "2026-10-08T01:15:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1554550",
+  "tour": "t1554524",
+  "what": "Bhutan v Kuwait",
+  "to": "2026-10-12T06:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1554552",
+  "tour": "t1554524",
+  "what": "Bahrain v Qatar",
+  "to": "2026-10-14T01:15:00Z"
  },
  {
   "kind": "moved",
-  "id": "1545778",
+  "id": "1545779",
   "tour": "t8897",
-  "what": "New South Wales Women v Queensland Women",
-  "from": "2026-10-01T00:00:00Z",
+  "what": "Western Australia Women v Tasmania Women",
+  "from": "2026-10-01T05:30:00Z",
   "to": "2026-10-01T06:00:00Z"
  },
  {
   "kind": "dropped",
-  "id": "1554535",
+  "id": "1554546",
   "tour": "t1554524",
-  "what": "Kuwait v Qatar",
-  "from": "2026-10-05T06:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1554538",
-  "tour": "t1554524",
-  "what": "Kuwait v Mongolia",
-  "from": "2026-10-06T06:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1554539",
-  "tour": "t1554524",
-  "what": "Kuwait v Thailand",
-  "from": "2026-10-08T01:15:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1554540",
-  "tour": "t1554524",
-  "what": "Bhutan v Mongolia",
-  "from": "2026-10-08T01:15:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1554550",
-  "tour": "t1554524",
-  "what": "Bhutan v Kuwait",
-  "from": "2026-10-12T06:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1554552",
-  "tour": "t1554524",
-  "what": "Bahrain v Qatar",
-  "from": "2026-10-14T01:15:00Z"
+  "what": "Bhutan v Qatar",
+  "from": "2026-10-11T06:00:00Z"
  }
 ]
