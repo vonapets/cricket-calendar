@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T16:53:00Z",
+ "generated_at": "2026-12-30T20:55:27Z",
  "source": "ESPN public cricket feed (site.api.espn.com)",
  "window_start": "2026-08-01",
  "window_end": "2027-12-31",
@@ -686,7 +686,7 @@
    "color": "#7a8899",
    "start": "2026-09-13",
    "end": "2027-03-28",
-   "matches": 41,
+   "matches": 42,
    "india": false,
    "world": false,
    "formats": [
@@ -1380,7 +1380,7 @@
    "color": "#7a8899",
    "start": "2026-10-15",
    "end": "2026-10-18",
-   "matches": 7,
+   "matches": 8,
    "india": false,
    "world": false,
    "formats": [
@@ -2558,7 +2558,7 @@
    "color": "#7a8899",
    "start": "2026-12-14",
    "end": "2027-01-08",
-   "matches": 130,
+   "matches": 127,
    "india": true,
    "world": false,
    "formats": [
@@ -2969,7 +2969,7 @@
    "color": "#7a8899",
    "start": "2027-08-03",
    "end": "2027-09-18",
-   "matches": 76,
+   "matches": 77,
    "india": false,
    "world": false,
    "formats": [],
@@ -12748,6 +12748,28 @@
    "india": false
   },
   {
+   "id": "1551793",
+   "tour": "t20676",
+   "utc": "2026-09-20T08:00:00Z",
+   "ts": 1789891200,
+   "status": "Final",
+   "status_long": "Final",
+   "round": "5th Match",
+   "home": "Easterns",
+   "away": "Border",
+   "home_score": "280/3 (47.5/50 ov, target 278)",
+   "away_score": "277/9",
+   "venue": "Willowmoore Park, Benoni",
+   "city": "Benoni",
+   "country": "South Africa",
+   "format": "ODI",
+   "note": "Final",
+   "tbd": false,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
    "id": "1552024",
    "tour": "t24725",
    "utc": "2026-09-20T08:30:00Z",
@@ -19209,6 +19231,28 @@
    "city": "Al Amarat",
    "country": "Oman",
    "format": "ODI",
+   "note": "Final",
+   "tbd": false,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
+   "id": "1558244",
+   "tour": "t1558221",
+   "utc": "2026-10-15T07:00:00Z",
+   "ts": 1792047600,
+   "status": "Final",
+   "status_long": "Final",
+   "round": "1st Match",
+   "home": "Austria Women",
+   "away": "Sweden Women",
+   "home_score": "91/9",
+   "away_score": "92/1 (9.4/20 ov, target 92)",
+   "venue": "Moara Vlasiei Cricket Ground",
+   "city": "Ilfov County",
+   "country": "Romania",
+   "format": "T20",
    "note": "Final",
    "tbd": false,
    "disrupted": false,
@@ -45286,28 +45330,6 @@
    "india": false
   },
   {
-   "id": "1546841",
-   "tour": "t8890",
-   "utc": "2026-12-19T03:30:00Z",
-   "ts": 1797651000,
-   "status": "Final",
-   "status_long": "Final",
-   "round": "Elite, Group A",
-   "home": "Andhra",
-   "away": "Bihar",
-   "home_score": "375/5",
-   "away_score": "286 (45.3/50 ov, target 376)",
-   "venue": "Sanosara Cricket Ground B, Rajkot",
-   "city": "Rajkot",
-   "country": "India",
-   "format": "ODI",
-   "note": "Final",
-   "tbd": false,
-   "disrupted": false,
-   "finished": false,
-   "india": false
-  },
-  {
    "id": "1546846",
    "tour": "t8890",
    "utc": "2026-12-19T03:30:00Z",
@@ -45387,50 +45409,6 @@
    "away_score": "309/7",
    "venue": "ADSA Railways Cricket Ground, Ahmedabad",
    "city": "Ahmedabad",
-   "country": "India",
-   "format": "ODI",
-   "note": "Final",
-   "tbd": false,
-   "disrupted": false,
-   "finished": false,
-   "india": false
-  },
-  {
-   "id": "1546855",
-   "tour": "t8890",
-   "utc": "2026-12-19T03:30:00Z",
-   "ts": 1797651000,
-   "status": "Final",
-   "status_long": "Final",
-   "round": "Plate Group",
-   "home": "Mizoram",
-   "away": "Manipur",
-   "home_score": "228/4 (44.1/50 ov, target 226)",
-   "away_score": "225/8",
-   "venue": "Emerald High School Ground, Indore",
-   "city": "Indore",
-   "country": "India",
-   "format": "ODI",
-   "note": "Final",
-   "tbd": false,
-   "disrupted": false,
-   "finished": false,
-   "india": false
-  },
-  {
-   "id": "1546854",
-   "tour": "t8890",
-   "utc": "2026-12-19T03:30:00Z",
-   "ts": 1797651000,
-   "status": "Final",
-   "status_long": "Final",
-   "round": "Plate Group",
-   "home": "Nagaland",
-   "away": "Sikkim",
-   "home_score": "227 (46.5/50 ov, target 275)",
-   "away_score": "274/6",
-   "venue": "Holkar Cricket Stadium, Indore",
-   "city": "Indore",
    "country": "India",
    "format": "ODI",
    "note": "Final",
@@ -50038,28 +50016,6 @@
    "india": false
   },
   {
-   "id": "1568439",
-   "tour": "t22581",
-   "utc": "2026-12-30T05:00:00Z",
-   "ts": 1798606800,
-   "status": "Final",
-   "status_long": "Final",
-   "round": "5th Match",
-   "home": "Hyderabad Kingsmen Academy",
-   "away": "State Bank of Pakistan",
-   "home_score": "256/5 (39.5/50 ov, target 254)",
-   "away_score": "253",
-   "venue": "State Bank of Pakistan Sports Complex, Karachi",
-   "city": "Karachi",
-   "country": "Pakistan",
-   "format": "ODI",
-   "note": "Final",
-   "tbd": false,
-   "disrupted": false,
-   "finished": false,
-   "india": false
-  },
-  {
    "id": "1568442",
    "tour": "t22581",
    "utc": "2026-12-30T05:00:00Z",
@@ -50072,6 +50028,28 @@
    "home_score": "233",
    "away_score": "236/5 (48.2/50 ov, target 234)",
    "venue": "Karachi City C.A. Stadium",
+   "city": "Karachi",
+   "country": "Pakistan",
+   "format": "ODI",
+   "note": "Final",
+   "tbd": false,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
+   "id": "1568439",
+   "tour": "t22581",
+   "utc": "2026-12-30T05:00:00Z",
+   "ts": 1798606800,
+   "status": "Final",
+   "status_long": "Final",
+   "round": "5th Match",
+   "home": "Hyderabad Kingsmen Academy",
+   "away": "State Bank of Pakistan",
+   "home_score": "256/5 (39.5/50 ov, target 254)",
+   "away_score": "253",
+   "venue": "State Bank of Pakistan Sports Complex, Karachi",
    "city": "Karachi",
    "country": "Pakistan",
    "format": "ODI",
@@ -50218,18 +50196,18 @@
    "tour": "t24559",
    "utc": "2026-12-30T16:00:00Z",
    "ts": 1798646400,
-   "status": "Live",
-   "status_long": "Live",
+   "status": "Final",
+   "status_long": "Final",
    "round": "3rd T20I",
    "home": "South Africa Women",
    "away": "India Women",
-   "home_score": "",
-   "away_score": "65/4 (10.2/20 ov)",
+   "home_score": "136/3 (17.2/20 ov, target 135)",
+   "away_score": "134/7",
    "venue": "Senwes Park, Potchefstroom",
    "city": "Potchefstroom",
    "country": "South Africa",
    "format": "T20",
-   "note": "Live",
+   "note": "Final",
    "tbd": false,
    "disrupted": false,
    "finished": false,
@@ -62798,6 +62776,28 @@
    "india": false
   },
   {
+   "id": "1565085",
+   "tour": "t8335",
+   "utc": "2027-08-13T10:00:00Z",
+   "ts": 1818151200,
+   "status": "Schedu",
+   "status_long": "Scheduled",
+   "round": "Group A",
+   "home": "Somerset",
+   "away": "Sussex",
+   "home_score": "",
+   "away_score": "",
+   "venue": "The Cooper Associates County Ground, Taunton",
+   "city": "Taunton",
+   "country": "England",
+   "format": "ODI",
+   "note": "Scheduled",
+   "tbd": true,
+   "disrupted": false,
+   "finished": false,
+   "india": false
+  },
+  {
    "id": "1565086",
    "tour": "t8335",
    "utc": "2027-08-13T10:00:00Z",
@@ -64605,73 +64605,45 @@
  "changes": [
   {
    "kind": "added",
-   "id": "1554538",
-   "tour": "t1554524",
-   "what": "Kuwait v Mongolia",
-   "to": "2026-10-06T06:00:00Z"
-  },
-  {
-   "kind": "added",
-   "id": "1554546",
-   "tour": "t1554524",
-   "what": "Bhutan v Qatar",
-   "to": "2026-10-11T06:00:00Z"
-  },
-  {
-   "kind": "dropped",
    "id": "1551793",
    "tour": "t20676",
    "what": "Easterns v Border",
-   "from": "2026-09-20T08:00:00Z"
+   "to": "2026-09-20T08:00:00Z"
   },
   {
-   "kind": "dropped",
+   "kind": "added",
    "id": "1558244",
    "tour": "t1558221",
    "what": "Austria Women v Sweden Women",
-   "from": "2026-10-15T07:00:00Z"
+   "to": "2026-10-15T07:00:00Z"
   },
   {
-   "kind": "dropped",
-   "id": "1546853",
-   "tour": "t8890",
-   "what": "Bengal v Odisha",
-   "from": "2026-12-19T03:15:00Z"
-  },
-  {
-   "kind": "dropped",
-   "id": "1546851",
-   "tour": "t8890",
-   "what": "Karnataka v Assam",
-   "from": "2026-12-19T03:15:00Z"
-  },
-  {
-   "kind": "dropped",
-   "id": "1546843",
-   "tour": "t8890",
-   "what": "Jammu & Kashmir v Haryana",
-   "from": "2026-12-19T03:30:00Z"
-  },
-  {
-   "kind": "dropped",
-   "id": "1546856",
-   "tour": "t8890",
-   "what": "Meghalaya v Arunachal Pradesh",
-   "from": "2026-12-19T03:30:00Z"
-  },
-  {
-   "kind": "dropped",
-   "id": "1546845",
-   "tour": "t8890",
-   "what": "Mumbai v Jharkhand",
-   "from": "2026-12-19T03:30:00Z"
-  },
-  {
-   "kind": "dropped",
+   "kind": "added",
    "id": "1565085",
    "tour": "t8335",
    "what": "Somerset v Sussex",
-   "from": "2027-08-13T10:00:00Z"
+   "to": "2027-08-13T10:00:00Z"
+  },
+  {
+   "kind": "dropped",
+   "id": "1546841",
+   "tour": "t8890",
+   "what": "Andhra v Bihar",
+   "from": "2026-12-19T03:30:00Z"
+  },
+  {
+   "kind": "dropped",
+   "id": "1546855",
+   "tour": "t8890",
+   "what": "Mizoram v Manipur",
+   "from": "2026-12-19T03:30:00Z"
+  },
+  {
+   "kind": "dropped",
+   "id": "1546854",
+   "tour": "t8890",
+   "what": "Nagaland v Sikkim",
+   "from": "2026-12-19T03:30:00Z"
   }
  ],
  "counts": {
@@ -64730,8 +64702,8 @@
   {
    "id": "24382",
    "name": "New Zealand A Women tour of Sri Lanka 2026",
-   "matches": 6,
-   "last_seen": "2026-05-12 to 2026-05-25"
+   "matches": 5,
+   "last_seen": "2026-05-12 to 2026-05-23"
   },
   {
    "id": "24294",
@@ -64808,18 +64780,18 @@
   {
    "id": "22574",
    "name": "Quadrangular Twenty20 Series (Thailand)",
-   "matches": 8,
+   "matches": 4,
    "last_seen": "2026-02-25 to 2026-02-28"
   },
   {
    "id": "20978",
    "name": "SLC Major League Tournament",
-   "matches": 43,
+   "matches": 34,
    "last_seen": "2026-01-02 to 2026-03-28"
   }
  ],
  "failures": [
-  "Australia Under-19s tour of India 2026/27 2027: giving up on https://site.api.espn.com/apis/site/v2/sports/cricket/24377/scoreboard?dates=2027: HTTP Error 502: Bad Gateway"
+  "Asian Cricket Council Under-19s Asia Cup 2026/27 2027: giving up on https://site.api.espn.com/apis/site/v2/sports/cricket/1558428/scoreboard?dates=2027: HTTP Error 502: Bad Gateway"
  ],
  "warnings": []
 }
