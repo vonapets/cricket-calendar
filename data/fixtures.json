@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T16:35:22Z",
+ "generated_at": "2026-12-31T20:58:53Z",
  "source": "ESPN public cricket feed (site.api.espn.com)",
  "window_start": "2026-08-01",
  "window_end": "2027-12-31",
@@ -64690,36 +64690,7 @@
    "india": false
   }
  ],
- "changes": [
-  {
-   "kind": "dropped",
-   "id": "1546847",
-   "tour": "t8890",
-   "what": "Punjab v Maharashtra",
-   "from": "2026-12-19T03:30:00Z"
-  },
-  {
-   "kind": "dropped",
-   "id": "1546839",
-   "tour": "t8890",
-   "what": "Railways v Baroda",
-   "from": "2026-12-19T03:30:00Z"
-  },
-  {
-   "kind": "dropped",
-   "id": "1546838",
-   "tour": "t8890",
-   "what": "Tamil Nadu v Madhya Pradesh",
-   "from": "2026-12-19T03:30:00Z"
-  },
-  {
-   "kind": "dropped",
-   "id": "1546840",
-   "tour": "t8890",
-   "what": "Uttarakhand v Vidarbha",
-   "from": "2026-12-19T03:30:00Z"
-  }
- ],
+ "changes": [],
  "counts": {
   "tournaments": 155,
   "fixtures": 2805,
