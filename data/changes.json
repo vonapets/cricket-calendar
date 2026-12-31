@@ -1,44 +1,58 @@
 [
  {
   "kind": "added",
-  "id": "1551793",
-  "tour": "t20676",
-  "what": "Easterns v Border",
-  "to": "2026-09-20T08:00:00Z"
+  "id": "1546853",
+  "tour": "t8890",
+  "what": "Bengal v Odisha",
+  "to": "2026-12-19T03:15:00Z"
  },
  {
   "kind": "added",
-  "id": "1558244",
-  "tour": "t1558221",
-  "what": "Austria Women v Sweden Women",
-  "to": "2026-10-15T07:00:00Z"
+  "id": "1546851",
+  "tour": "t8890",
+  "what": "Karnataka v Assam",
+  "to": "2026-12-19T03:15:00Z"
  },
  {
   "kind": "added",
-  "id": "1565085",
-  "tour": "t8335",
-  "what": "Somerset v Sussex",
-  "to": "2027-08-13T10:00:00Z"
- },
- {
-  "kind": "dropped",
   "id": "1546841",
   "tour": "t8890",
   "what": "Andhra v Bihar",
-  "from": "2026-12-19T03:30:00Z"
+  "to": "2026-12-19T03:30:00Z"
  },
  {
-  "kind": "dropped",
+  "kind": "added",
+  "id": "1546843",
+  "tour": "t8890",
+  "what": "Jammu & Kashmir v Haryana",
+  "to": "2026-12-19T03:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1546856",
+  "tour": "t8890",
+  "what": "Meghalaya v Arunachal Pradesh",
+  "to": "2026-12-19T03:30:00Z"
+ },
+ {
+  "kind": "added",
   "id": "1546855",
   "tour": "t8890",
   "what": "Mizoram v Manipur",
-  "from": "2026-12-19T03:30:00Z"
+  "to": "2026-12-19T03:30:00Z"
  },
  {
-  "kind": "dropped",
+  "kind": "added",
+  "id": "1546845",
+  "tour": "t8890",
+  "what": "Mumbai v Jharkhand",
+  "to": "2026-12-19T03:30:00Z"
+ },
+ {
+  "kind": "added",
   "id": "1546854",
   "tour": "t8890",
   "what": "Nagaland v Sikkim",
-  "from": "2026-12-19T03:30:00Z"
+  "to": "2026-12-19T03:30:00Z"
  }
 ]
