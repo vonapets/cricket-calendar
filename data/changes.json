@@ -1,58 +1,44 @@
 [
  {
-  "kind": "dropped",
-  "id": "1549952",
-  "tour": "acc_pc",
-  "what": "Bahrain v Hong Kong",
-  "from": "2026-09-02T01:30:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1513592",
-  "tour": "t23080",
-  "what": "Yorkshire Women v Somerset Women",
-  "from": "2026-09-03T09:30:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1551077",
-  "tour": "t24742",
-  "what": "Czech Republic Women v Portugal Women",
-  "from": "2026-09-05T14:30:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1552897",
-  "tour": "t24681",
-  "what": "Malaysia v United Arab Emirates",
-  "from": "2026-09-17T02:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1550480",
-  "tour": "t22546",
-  "what": "Bangladesh Women v Pakistan Women",
-  "from": "2026-09-22T00:00:00Z"
- },
- {
-  "kind": "dropped",
-  "id": "1554709",
-  "tour": "t1554704",
-  "what": "Bangladesh Women Under-19s v Sri Lanka Women Under-19s",
-  "from": "2026-10-05T05:00:00Z"
- },
- {
-  "kind": "dropped",
+  "kind": "added",
   "id": "1558437",
   "tour": "t1558428",
   "what": "India Under-19s v Pakistan Under-19s",
-  "from": "2026-11-08T05:00:00Z"
+  "to": "2026-11-08T05:00:00Z"
  },
  {
-  "kind": "dropped",
+  "kind": "added",
   "id": "1558444",
   "tour": "t1558428",
   "what": "India Under-19s v Pakistan Under-19s",
-  "from": "2026-11-14T05:00:00Z"
+  "to": "2026-11-14T05:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1550480",
+  "tour": "t22546",
+  "what": "Bangladesh Women v Pakistan Women",
+  "to": "2026-09-22T00:00:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1551077",
+  "tour": "t24742",
+  "what": "Czech Republic Women v Portugal Women",
+  "to": "2026-09-05T14:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1513592",
+  "tour": "t23080",
+  "what": "Yorkshire Women v Somerset Women",
+  "to": "2026-09-03T09:30:00Z"
+ },
+ {
+  "kind": "added",
+  "id": "1554709",
+  "tour": "t1554704",
+  "what": "Bangladesh Women Under-19s v Sri Lanka Women Under-19s",
+  "to": "2026-10-05T05:00:00Z"
  }
 ]
